@@ -338,13 +338,20 @@ function showResultsStatus(message) {
   byId('result-actions').hidden = true;
 }
 
+function setValidationBusy(busy, lockTask = false) {
+  mappingForm.disabled = busy;
+  taskInput.disabled = busy && lockTask;
+  byId('run-validation').setAttribute('aria-busy', String(busy));
+  byId('validation-spinner').hidden = !busy;
+  byId('validation-label').textContent = busy ? 'Running validation…' : 'Run validation';
+}
+
 function openFile(file, sample = null) {
   worker?.terminate();
   worker = undefined;
   header = undefined;
   mappingForm.hidden = true;
-  mappingForm.disabled = false;
-  taskInput.disabled = false;
+  setValidationBusy(false);
   byId('upload-status').hidden = true;
   if (!file) return;
   uploadStatus('Reading column headers…');
@@ -360,8 +367,7 @@ function openFile(file, sample = null) {
   const current = worker;
   current.onmessage = ({ data }) => {
     if (worker !== current) return;
-    mappingForm.disabled = false;
-    taskInput.disabled = false;
+    setValidationBusy(false);
     if (data.type === 'columns') {
       header = data.header;
       mapColumns();
@@ -382,7 +388,7 @@ function openFile(file, sample = null) {
   current.onerror = () => {
     if (worker !== current) return;
     mappingForm.hidden = true;
-    taskInput.disabled = false;
+    setValidationBusy(false);
     const message = 'The local validator could not start. Reload the page to try again.';
     uploadStatus(message, true);
     if (sample) showResultsStatus(message);
@@ -403,8 +409,7 @@ function runValidation(lockTask = true) {
     name: row.querySelector('input').value.trim(), column: columnIndex(row.querySelector('select')),
   })) : [];
   mapping.features = byId('include-features').checked;
-  mappingForm.disabled = true;
-  taskInput.disabled = lockTask;
+  setValidationBusy(true, lockTask);
   uploadStatus('Running validation…');
   worker.postMessage({ type: 'validate', mapping });
 }

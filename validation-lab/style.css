@@ -86,6 +86,9 @@ button.button { cursor: pointer; }
 .check-control { display: flex; align-items: center; gap: 6px; margin-top: 16px; font-size: .875rem; }
 .check-control input { accent-color: var(--accent); width: 16px; height: 16px; }
 #run-validation { margin-top: 14px; }
+.button-spinner { width: 1em; height: 1em; margin-right: 8px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .75s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .button-spinner { animation: none; } }
 .upload-panel .upload-status { margin-top: 14px; color: #b5f47e; }
 .upload-panel .error-text { color: #ffc2a8; }
 .controls { display: grid; grid-template-columns: minmax(155px, 240px) minmax(0, 1fr); gap: 34px; align-items: start; background: #101b2c; border: 1px solid #293a52; border-radius: 11px; padding: 17px 21px; margin-bottom: 15px; }
