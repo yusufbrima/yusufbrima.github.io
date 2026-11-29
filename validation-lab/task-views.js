@@ -99,12 +99,26 @@ function calibrationSeries(records, label, colorIndex) {
   return { label, colorIndex, type: 'markers', points: records.map(({ predicted, observed, n }) => [predicted, observed, n]) };
 }
 
-function taskPlot(task, chart, cohort) {
+function taskPlot(task, chart, cohort, sites) {
+  const cohorts = cohort.id === 'all' ? [cohort, ...sites] : [cohort];
+  const comparingSites = cohorts.length > 1;
+  const cohortStyle = (entry) => ({
+    label: entry.name,
+    colorIndex: entry.id === 'all' ? 0 : entry.colorIndex + 1,
+    lineWidth: comparingSites && entry.id === 'all' ? 3.5 : undefined,
+  });
   if (task === 'multiclass') {
     const series = chart === 'roc' ? cohort.perClass.map((entry, index) => ({
       label: `${entry.name} · ${decimal(entry.auroc)}`, colorIndex: index, points: entry.roc,
-    })) : [calibrationSeries(cohort.calibration, cohort.name, 0)];
-    return probabilityPlot(chart, series.filter(({ points }) => points.length), true);
+    })) : cohorts.map((entry) => {
+      const { label, colorIndex, lineWidth } = cohortStyle(entry);
+      return { ...calibrationSeries(entry.calibration, label, colorIndex), lineWidth };
+    });
+    const config = probabilityPlot(chart, series.filter(({ points }) => points.length), true);
+    if (chart === 'calibration' && comparingSites && config.series.length) {
+      config.note += ' All records pools the sites. Each curve omits bins with fewer than five records.';
+    }
+    return config;
   }
   if (task === 'regression') {
     const residual = chart === 'residual';
@@ -126,14 +140,14 @@ function taskPlot(task, chart, cohort) {
   const series = (risk ? [
     { label: 'Lower risk', colorIndex: 0, points: cohort.lowerRisk },
     { label: 'Higher risk', colorIndex: 2, points: cohort.higherRisk },
-  ] : [{ label: cohort.name, colorIndex: 0, points: cohort.overall }])
+  ] : cohorts.map((entry) => ({ ...cohortStyle(entry), points: entry.overall })))
     .filter(({ points }) => points.length).map((line) => ({ ...line, type: 'step' }));
   const end = cohort.overall.at(-1)[0];
   return {
     title: risk ? 'Kaplan–Meier by predicted risk' : 'Kaplan–Meier survival',
     description: 'Estimate the probability of remaining event-free over follow-up.',
     note: risk ? `The higher-risk group starts at the cohort median risk score (${axisNumber(cohort.riskMedian)}). Equal scores stay in the same group.`
-      : 'The curve drops at observed events. Censored records contribute until their recorded follow-up ends.',
+      : `${comparingSites ? 'All records pools the sites. ' : ''}Survival estimates drop at observed events. Censored records contribute until their recorded follow-up ends.`,
     series, xLabel: 'Follow-up time', yLabel: 'Event-free probability', formatX: axisNumber, formatY: axisPercent,
     xDomain: [0, end || 1], describe: ([x, y]) => [`Follow-up ${axisNumber(x)}`, `Event-free ${exactPercent(y)}`],
   };

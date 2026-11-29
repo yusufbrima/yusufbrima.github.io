@@ -130,7 +130,8 @@ function renderMetrics() {
 }
 
 function plotConfig(chart) {
-  if (active.task !== 'binary') return taskPlot(active.task, chart, selectedCohort());
+  const { task, sites } = active;
+  if (task !== 'binary') return taskPlot(task, chart, selectedCohort(), sites);
   const series = chartCohorts().map((site) => chart === 'roc' ? {
     label: `${site.name} · ${decimal(site.auroc)}`, colorIndex: site.colorIndex, points: site.roc,
   } : calibrationSeries(site.calibration, site.name, site.colorIndex));
@@ -247,9 +248,11 @@ const uploadCopy = {
   regression: ['Observed value', 'Predicted value', 'Include one numeric observed value and one numeric prediction per row.'],
   survival: ['Event status', 'Risk score', 'Include follow-up time, event status (1 observed, 0 censored), and a risk score. Higher scores should indicate earlier events.'],
 };
+const minimumValidationBusyMs = 1250;
 let worker;
 let header;
 let sourceRequest = 0;
+let validationStartedAt = null;
 
 function uploadStatus(text, error = false) {
   const status = byId('upload-status');
@@ -339,6 +342,7 @@ function showResultsStatus(message) {
 }
 
 function setValidationBusy(busy, lockTask = false) {
+  validationStartedAt = busy ? performance.now() : null;
   mappingForm.disabled = busy;
   taskInput.disabled = busy && lockTask;
   byId('run-validation').setAttribute('aria-busy', String(busy));
@@ -365,8 +369,15 @@ function openFile(file, sample = null) {
     return;
   }
   const current = worker;
-  current.onmessage = ({ data }) => {
+  current.onmessage = async ({ data }) => {
     if (worker !== current) return;
+    if (validationStartedAt !== null) {
+      const remaining = minimumValidationBusyMs - (performance.now() - validationStartedAt);
+      if (remaining > 0) {
+        await new Promise((resolve) => setTimeout(resolve, remaining));
+        if (worker !== current) return;
+      }
+    }
     setValidationBusy(false);
     if (data.type === 'columns') {
       header = data.header;

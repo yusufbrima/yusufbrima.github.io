@@ -64,10 +64,10 @@ function drawPlot(canvas, config, { printable = false, width = canvas.clientWidt
 
   const targets = [];
   for (const series of config.series) {
-    const { points, colorIndex, label, type } = series;
+    const { points, colorIndex, label, type, lineWidth = 2.25 } = series;
     const color = colors[colorIndex % colors.length];
     const dash = colorIndex < colors.length ? [] : colorIndex < 2 * colors.length ? [7, 3] : [2, 3];
-    if (type !== 'scatter') line(points, color, 2.25, dash, type === 'step');
+    if (type !== 'scatter') line(points, color, lineWidth, dash, type === 'step');
     context.fillStyle = color;
     for (const point of points) {
       const screenX = x(point[0]);

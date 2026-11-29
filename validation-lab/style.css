@@ -33,6 +33,19 @@ nav { display: flex; gap: 26px; font-size: .875rem; color: #d4e1f3; }
 nav a { text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 
+@media screen and (prefers-reduced-motion: no-preference) {
+  .header, .hero > div, .hero .finding, .hero + .section {
+    animation: page-enter .55s cubic-bezier(.2, .75, .3, 1) both;
+  }
+  .hero > div { animation-delay: .06s; }
+  .hero .finding { animation-delay: .13s; }
+  .hero + .section { animation-delay: .19s; }
+}
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 .hero { position: relative; isolation: isolate; display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: clamp(30px, 7vw, 114px); padding: 64px 0 54px; }
 .hero::before { content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none; background-image: linear-gradient(#32627b32 1px, transparent 1px), linear-gradient(90deg, #32627b32 1px, transparent 1px); background-size: 34px 34px; mask-image: radial-gradient(ellipse at 70% 42%, #000, transparent 68%); }
 .eyebrow { font: 650 .875rem/1.3 var(--mono); color: var(--accent); }
@@ -86,7 +99,7 @@ button.button { cursor: pointer; }
 .check-control { display: flex; align-items: center; gap: 6px; margin-top: 16px; font-size: .875rem; }
 .check-control input { accent-color: var(--accent); width: 16px; height: 16px; }
 #run-validation { margin-top: 14px; }
-.button-spinner { width: 1em; height: 1em; margin-right: 8px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .75s linear infinite; }
+.button-spinner { width: 1em; height: 1em; margin-right: 8px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin 1.2s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .button-spinner { animation: none; } }
 .upload-panel .upload-status { margin-top: 14px; color: #b5f47e; }
