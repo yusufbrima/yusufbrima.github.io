@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Validate classification, regression, and survival models across cohorts, explore interactive plots, and generate a report from your own predictions.">
+  <meta name="theme-color" content="#090e18">
+  <title>Validation Lab</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./plots.js" defer></script>
+  <script src="./task-views.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Validation Lab</a>
+      <nav aria-label="Page navigation"><a href="#upload">Upload</a><a href="#results">Results</a><a href="#methodology">Methods</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">Model evaluation</p>
+        <h1 id="title">Find model<br class="desktop"> <em>failure points.</em></h1>
+        <p class="hero-copy">Validate classification, regression, and survival models across sites and subgroups. Explore performance with interactive plots and export the results.</p>
+        <div class="hero-actions"><a class="button primary" href="#upload">Validate your scores</a><a class="button secondary" href="#results" id="hero-example">Explore the example</a></div>
+      </div>
+      <aside class="finding" aria-labelledby="finding-title">
+        <p class="eyebrow">Synthetic case study</p>
+        <h2 id="finding-title">Discrimination falls at the external site</h2>
+        <p class="finding-number" id="auc-drop">&mdash;<span> AUROC change</span></p>
+        <div id="finding-bars" class="finding-bars"></div>
+      </aside>
+    </section>
+
+    <section id="upload" class="section" aria-labelledby="upload-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Your data</p><h2 id="upload-title">Upload prediction scores</h2></div>
+        <div class="sample-actions"><button id="sample-run" type="button" class="button secondary">Run example</button><a id="sample-download" class="text-link" href="./synthetic-predictions.csv" download>Download example CSV</a></div>
+      </div>
+      <form id="upload-form" class="panel upload-panel">
+        <div class="task-control"><label for="task">Model task</label><select id="task">
+          <option value="binary">Binary classification</option><option value="multiclass">Multiclass classification</option><option value="regression">Regression</option><option value="survival">Survival analysis</option>
+        </select></div>
+        <div class="upload-start">
+          <div><label for="csv-file">Choose a CSV</label><p id="file-help">Include a binary outcome (0 or 1) and a predicted probability (0 to 1). A site and subgroup column are optional.</p></div>
+          <input type="file" id="csv-file" accept=".csv,text/csv" aria-describedby="file-help upload-limits">
+        </div>
+        <p id="upload-limits" class="upload-limits">Up to 50,000 rows and 10 MB. Processing happens in this browser.</p>
+        <fieldset id="mapping" hidden>
+          <legend>Map columns</legend>
+          <div class="mapping-grid">
+            <label><span id="truth-label">Outcome</span> <select id="truth-column" required></select></label>
+            <label id="score-field"><span id="score-label">Probability</span> <select id="score-column" required></select></label>
+            <label id="time-field" hidden>Follow-up time <select id="time-column"></select></label>
+            <label>Site <select id="site-column"></select></label>
+            <label>Subgroup <select id="subgroup-column"></select></label>
+          </div>
+          <div id="class-mapping" class="class-mapping" hidden>
+            <p>Map each outcome label to its probability column. The labels must match the values in the outcome column.</p>
+            <div id="class-columns"></div>
+            <button id="add-class" type="button" class="button secondary">Add class</button>
+          </div>
+          <label class="check-control"><input type="checkbox" id="include-features"> Compare drift in numeric features</label>
+          <p>Uses the first site in the file as the reference and up to eight complete numeric columns outside the mapping.</p>
+          <button type="submit" id="run-validation" class="button primary">Run validation</button>
+        </fieldset>
+        <p id="upload-status" class="upload-status" role="status" aria-live="polite" hidden></p>
+      </form>
+    </section>
+
+    <section id="results" class="section" aria-labelledby="results-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Interactive analysis</p><h2 id="results-title" tabindex="-1">Model validation</h2><p class="meta" id="cohort-size">3 hospitals · Synthetic data</p></div>
+        <div class="result-actions" id="result-actions" hidden><button id="load-example" class="button secondary" type="button" hidden>Load example</button><button id="download-report" class="button primary" type="button">Download report</button></div>
+      </div>
+      <p id="load-status" role="status">Loading evaluation results…</p>
+      <div id="dashboard" hidden>
+        <div class="controls">
+          <div class="cohort-control"><label for="cohort">Evaluation cohort</label><select id="cohort"></select></div>
+          <div class="threshold-control" id="threshold-control">
+            <div class="threshold-label"><label for="threshold">Decision threshold</label><output id="threshold-value" for="threshold">25%</output></div>
+            <input type="range" id="threshold" min="5" max="60" value="25" aria-describedby="threshold-help">
+            <div class="range-labels" id="threshold-help"><span id="range-min">5% · More alerts</span><span id="range-max">60% · Fewer alerts</span></div>
+          </div>
+        </div>
+        <dl class="stats" id="stats"></dl>
+        <div class="results-grid">
+          <article class="panel chart-panel">
+            <div class="panel-heading">
+              <div><h3 id="chart-title">ROC curve</h3><p id="chart-description">Compare how well each hospital’s scores rank positive cases.</p></div>
+              <div class="switch" role="group" aria-label="Chart type"><button type="button" data-chart="roc" aria-pressed="true">ROC</button><button type="button" data-chart="calibration" aria-pressed="false">Calibration</button></div>
+            </div>
+            <div class="plot"><canvas id="curve" role="img" tabindex="0" aria-labelledby="chart-title" aria-describedby="chart-description chart-summary plot-instructions"></canvas><div id="plot-marker" class="plot-marker" aria-hidden="true" hidden></div><div id="plot-tooltip" class="plot-tooltip" role="status" hidden></div></div>
+            <div id="chart-legend" class="legend"></div>
+            <p class="chart-summary" id="chart-summary"></p>
+            <p id="plot-instructions" class="plot-instructions">Hover or tap near points to inspect them. With the chart focused, use the left and right arrow keys.</p>
+          </article>
+          <article id="matrix-panel" class="panel confusion-panel">
+            <h3>Confusion matrix</h3><p id="matrix-caption"></p>
+            <div class="scroll-table" tabindex="0" role="region" aria-label="Confusion matrix"><table class="matrix" aria-label="Confusion matrix"><thead id="matrix-heading"></thead><tbody id="matrix"></tbody></table></div>
+            <p id="matrix-summary" class="chart-summary"></p>
+          </article>
+        </div>
+        <article id="class-panel" class="panel table-panel" hidden>
+          <h3>Class performance</h3><p id="class-caption"></p>
+          <div class="scroll-table" tabindex="0" role="region" aria-label="Class performance"><table class="data-table"><thead><tr><th scope="col">Class</th><th scope="col">Observed</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">F1</th><th scope="col">AUROC</th></tr></thead><tbody id="class-rows"></tbody></table></div>
+        </article>
+        <article id="sites-panel" class="panel table-panel">
+          <h3>Compare sites</h3><p id="site-description"></p>
+          <div class="scroll-table" tabindex="0" role="region" aria-label="Site comparison"><table class="data-table"><thead id="site-heading"></thead><tbody id="site-rows"></tbody></table></div>
+        </article>
+        <div class="results-grid lower-grid" id="detail-panels">
+          <article class="panel table-panel" id="groups-panel"><h3 id="group-title">Subgroup performance</h3><p id="group-caption"></p><div class="scroll-table" tabindex="0" role="region" aria-label="Subgroup performance"><table class="data-table"><thead id="group-heading"></thead><tbody id="group-rows"></tbody></table></div></article>
+          <article class="panel table-panel" id="drift-panel"><h3>Feature drift</h3><p id="drift-caption"></p><div class="scroll-table" tabindex="0" role="region" aria-label="Feature drift"><table class="data-table"><thead id="drift-header"></thead><tbody id="drift-rows"></tbody></table></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="methodology" class="section methods" aria-labelledby="methods-title">
+      <div class="section-heading"><div><p class="eyebrow">Experimental design</p><h2 id="methods-title">Methodology</h2></div></div>
+      <div class="method-grid">
+        <article><h3>Example model</h3><p>A scikit-learn pipeline standardizes age, lactate, heart rate and respiratory rate, then fits logistic regression on a stratified 70% split of Hospital A (1,400 records).</p></article>
+        <article><h3>External validation</h3><p>The example uses Hospital A’s held-out 30% and all records from Hospitals B and C. For your CSV, the lab evaluates the supplied predictions as-is. Use held-out records to measure generalization.</p></article>
+        <article><h3>Measure what changes</h3><p>Classification uses ranking and calibration metrics. Regression compares predicted and observed values and plots residuals. Survival uses Harrell’s concordance and Kaplan–Meier estimates with right-censoring.</p></article>
+      </div>
+      <p class="method-note">The example hospitals and their records are synthetic. A report reflects the submitted outcomes and scores, cohort definitions, and selected threshold.</p>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div><p class="footer-brand">Validation Lab</p><p class="footer-meta">Portfolio project · Python, scikit-learn and JavaScript</p></div>
+      <p class="footer-meta footer-details">© 2026 <a href="https://yusufbrima.github.io/">Yusuf Brima</a>. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

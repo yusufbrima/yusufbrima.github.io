@@ -1,0 +1,1301 @@
+site,echo_vendor,sex,bmi_group,image_quality,lvef_true,lvef_pred
+Hospital A (reference),VendorA,F,normal,0.83,58.9,56.7
+Hospital A (reference),VendorA,M,normal,0.8,71.6,69.8
+Hospital A (reference),VendorA,M,normal,1.0,35.4,36.9
+Hospital A (reference),VendorA,M,normal,0.75,73.6,68.4
+Hospital A (reference),VendorA,M,normal,0.84,54.5,56.3
+Hospital A (reference),VendorA,M,obese,0.94,46.2,56.8
+Hospital A (reference),VendorA,M,obese,0.83,46.2,49.9
+Hospital A (reference),VendorA,F,normal,0.88,43.1,40.2
+Hospital A (reference),VendorA,M,overweight,0.88,52.5,52.5
+Hospital A (reference),VendorA,M,obese,0.63,64.2,67.7
+Hospital A (reference),VendorA,M,obese,0.96,61.4,56.1
+Hospital A (reference),VendorA,F,normal,0.76,62.0,67.0
+Hospital A (reference),VendorA,F,overweight,0.8,36.4,38.2
+Hospital A (reference),VendorA,F,overweight,0.96,37.7,32.2
+Hospital A (reference),VendorA,F,normal,0.79,72.1,78.5
+Hospital A (reference),VendorA,F,normal,0.8,65.7,57.9
+Hospital A (reference),VendorA,F,overweight,0.86,79.0,81.5
+Hospital A (reference),VendorA,M,overweight,0.73,68.3,73.4
+Hospital A (reference),VendorA,F,overweight,0.87,43.7,41.0
+Hospital A (reference),VendorA,F,normal,0.81,69.1,68.9
+Hospital A (reference),VendorA,M,normal,0.77,61.9,61.6
+Hospital A (reference),VendorA,M,overweight,0.72,57.4,53.0
+Hospital A (reference),VendorA,M,normal,0.85,46.0,47.4
+Hospital A (reference),VendorA,F,overweight,0.59,55.0,51.3
+Hospital A (reference),VendorA,M,overweight,0.74,53.4,54.6
+Hospital A (reference),VendorA,M,normal,0.72,64.8,67.2
+Hospital A (reference),VendorA,F,normal,0.85,56.4,60.6
+Hospital A (reference),VendorA,F,overweight,1.0,72.4,77.7
+Hospital A (reference),VendorA,M,overweight,0.85,46.5,48.1
+Hospital A (reference),VendorA,F,normal,0.92,60.2,62.1
+Hospital A (reference),VendorA,M,overweight,0.68,60.5,59.6
+Hospital A (reference),VendorA,F,overweight,0.92,45.5,45.2
+Hospital A (reference),VendorA,F,obese,0.69,42.0,41.9
+Hospital A (reference),VendorA,F,normal,0.73,66.1,69.2
+Hospital A (reference),VendorA,F,overweight,0.77,60.7,62.5
+Hospital A (reference),VendorA,M,normal,0.66,53.2,53.2
+Hospital A (reference),VendorA,F,overweight,0.86,59.3,63.4
+Hospital A (reference),VendorA,F,overweight,0.9,47.6,43.2
+Hospital A (reference),VendorA,M,normal,0.87,57.6,55.6
+Hospital A (reference),VendorA,M,overweight,0.65,48.3,49.2
+Hospital A (reference),VendorA,M,normal,0.61,57.1,61.5
+Hospital A (reference),VendorA,M,overweight,0.75,65.8,61.0
+Hospital A (reference),VendorA,F,overweight,0.97,51.3,47.1
+Hospital A (reference),VendorA,F,normal,0.6,64.3,59.7
+Hospital A (reference),VendorA,M,normal,0.69,43.6,46.5
+Hospital A (reference),VendorA,M,normal,0.95,51.8,55.0
+Hospital A (reference),VendorA,F,overweight,0.87,40.0,46.0
+Hospital A (reference),VendorA,M,normal,0.89,53.9,62.8
+Hospital A (reference),VendorA,M,overweight,0.81,55.9,51.2
+Hospital A (reference),VendorA,M,obese,0.83,52.8,56.3
+Hospital A (reference),VendorA,M,obese,0.82,52.1,55.5
+Hospital A (reference),VendorA,F,overweight,0.77,69.7,65.5
+Hospital A (reference),VendorA,M,overweight,0.58,70.7,70.8
+Hospital A (reference),VendorA,M,overweight,0.77,41.6,39.5
+Hospital A (reference),VendorA,F,overweight,0.91,67.9,68.5
+Hospital A (reference),VendorA,F,obese,0.7,36.0,33.6
+Hospital A (reference),VendorA,F,overweight,0.87,46.9,41.3
+Hospital A (reference),VendorA,M,overweight,0.78,53.1,55.4
+Hospital A (reference),VendorA,F,overweight,0.73,56.2,58.4
+Hospital A (reference),VendorA,M,normal,0.9,43.5,41.8
+Hospital A (reference),VendorA,F,normal,0.78,47.1,38.6
+Hospital A (reference),VendorA,M,obese,0.66,55.8,44.1
+Hospital A (reference),VendorA,F,normal,0.66,47.4,42.0
+Hospital A (reference),VendorA,F,overweight,0.91,47.9,49.4
+Hospital A (reference),VendorA,F,overweight,0.83,62.3,64.9
+Hospital A (reference),VendorA,F,overweight,0.7,65.2,65.5
+Hospital A (reference),VendorA,M,normal,0.86,54.3,54.6
+Hospital A (reference),VendorA,F,normal,0.78,55.2,45.3
+Hospital A (reference),VendorA,M,normal,0.96,54.8,56.2
+Hospital A (reference),VendorA,F,overweight,0.72,50.0,47.3
+Hospital A (reference),VendorA,M,normal,0.67,49.4,48.3
+Hospital A (reference),VendorA,M,obese,0.66,43.6,44.5
+Hospital A (reference),VendorA,M,obese,0.7,62.1,43.7
+Hospital A (reference),VendorA,M,obese,0.73,54.1,56.2
+Hospital A (reference),VendorA,M,normal,0.72,53.5,54.9
+Hospital A (reference),VendorA,F,normal,0.74,57.2,53.0
+Hospital A (reference),VendorA,F,overweight,0.69,60.8,54.8
+Hospital A (reference),VendorA,M,overweight,0.88,70.6,68.1
+Hospital A (reference),VendorA,M,normal,0.92,52.0,55.3
+Hospital A (reference),VendorA,M,normal,0.69,50.6,52.6
+Hospital A (reference),VendorA,M,normal,0.94,57.2,57.3
+Hospital A (reference),VendorA,M,obese,0.9,45.7,51.5
+Hospital A (reference),VendorA,M,normal,0.93,69.0,70.3
+Hospital A (reference),VendorA,M,obese,0.74,65.2,58.3
+Hospital A (reference),VendorA,M,overweight,0.7,62.6,65.1
+Hospital A (reference),VendorA,M,overweight,0.93,53.7,53.4
+Hospital A (reference),VendorA,M,normal,0.58,63.1,59.8
+Hospital A (reference),VendorA,F,overweight,0.76,66.6,70.9
+Hospital A (reference),VendorA,M,overweight,0.75,60.5,62.1
+Hospital A (reference),VendorA,F,overweight,0.74,51.9,46.2
+Hospital A (reference),VendorA,F,normal,0.71,36.5,39.4
+Hospital A (reference),VendorA,M,obese,0.78,65.4,65.0
+Hospital A (reference),VendorA,F,obese,0.77,51.1,55.0
+Hospital A (reference),VendorA,F,normal,0.82,45.7,43.9
+Hospital A (reference),VendorA,F,normal,0.7,64.8,60.7
+Hospital A (reference),VendorA,M,overweight,0.79,58.7,53.0
+Hospital A (reference),VendorA,F,normal,0.85,39.4,40.4
+Hospital A (reference),VendorA,M,overweight,0.81,53.9,55.7
+Hospital A (reference),VendorA,M,obese,0.7,52.0,55.3
+Hospital A (reference),VendorA,F,overweight,0.73,65.9,66.8
+Hospital A (reference),VendorA,F,overweight,0.85,34.2,32.6
+Hospital A (reference),VendorA,F,obese,0.77,50.8,49.8
+Hospital A (reference),VendorA,M,overweight,0.77,53.5,55.4
+Hospital A (reference),VendorA,F,normal,0.78,70.6,72.4
+Hospital A (reference),VendorA,F,normal,0.88,43.1,48.5
+Hospital A (reference),VendorA,F,normal,0.84,22.7,20.8
+Hospital A (reference),VendorA,M,overweight,1.0,39.8,41.1
+Hospital A (reference),VendorA,M,normal,0.95,57.9,57.2
+Hospital A (reference),VendorA,F,normal,0.87,63.9,64.7
+Hospital A (reference),VendorA,M,overweight,0.88,74.1,78.9
+Hospital A (reference),VendorA,F,obese,0.74,59.4,73.2
+Hospital A (reference),VendorA,F,normal,0.81,46.2,43.1
+Hospital A (reference),VendorA,F,obese,0.88,64.7,67.5
+Hospital A (reference),VendorA,F,overweight,0.94,54.9,52.5
+Hospital A (reference),VendorA,M,normal,0.79,52.8,51.7
+Hospital A (reference),VendorA,M,overweight,0.75,55.2,52.6
+Hospital A (reference),VendorA,M,normal,0.82,69.0,67.0
+Hospital A (reference),VendorA,F,overweight,0.77,45.1,44.4
+Hospital A (reference),VendorA,F,obese,0.76,43.7,47.5
+Hospital A (reference),VendorA,M,overweight,0.85,54.3,50.9
+Hospital A (reference),VendorA,F,normal,0.93,54.3,54.5
+Hospital A (reference),VendorA,M,obese,0.74,46.0,37.7
+Hospital A (reference),VendorA,M,normal,0.97,45.3,48.5
+Hospital A (reference),VendorA,M,overweight,0.8,59.2,60.1
+Hospital A (reference),VendorA,F,normal,0.65,69.7,71.7
+Hospital A (reference),VendorA,F,normal,0.85,62.8,63.8
+Hospital A (reference),VendorA,F,normal,0.82,62.5,66.9
+Hospital A (reference),VendorA,F,normal,0.85,68.7,68.1
+Hospital A (reference),VendorA,F,overweight,0.64,33.1,27.3
+Hospital A (reference),VendorA,F,overweight,0.86,38.4,39.7
+Hospital A (reference),VendorA,F,overweight,0.89,47.2,43.4
+Hospital A (reference),VendorA,M,normal,0.69,41.9,33.2
+Hospital A (reference),VendorA,M,obese,0.7,44.1,47.0
+Hospital A (reference),VendorA,M,overweight,0.89,55.8,55.5
+Hospital A (reference),VendorA,M,overweight,1.0,40.9,41.5
+Hospital A (reference),VendorA,F,normal,0.96,50.1,51.7
+Hospital A (reference),VendorA,M,obese,0.66,32.5,19.8
+Hospital A (reference),VendorA,F,overweight,0.97,44.3,48.3
+Hospital A (reference),VendorA,F,overweight,0.69,69.8,69.9
+Hospital A (reference),VendorA,F,normal,0.79,49.0,47.7
+Hospital A (reference),VendorA,M,overweight,0.77,58.6,58.5
+Hospital A (reference),VendorA,F,normal,0.93,62.8,54.8
+Hospital A (reference),VendorA,M,normal,0.92,49.6,51.4
+Hospital A (reference),VendorA,F,overweight,0.8,61.4,55.6
+Hospital A (reference),VendorA,M,normal,0.85,57.4,58.7
+Hospital A (reference),VendorA,F,obese,0.71,62.7,59.9
+Hospital A (reference),VendorA,M,obese,0.82,48.0,43.5
+Hospital A (reference),VendorA,F,normal,0.95,39.2,35.9
+Hospital A (reference),VendorA,F,normal,0.82,43.8,50.0
+Hospital A (reference),VendorA,M,overweight,0.75,48.9,40.9
+Hospital A (reference),VendorA,M,overweight,0.93,60.9,60.2
+Hospital A (reference),VendorA,F,obese,0.77,52.8,41.5
+Hospital A (reference),VendorA,F,obese,0.82,50.6,40.8
+Hospital A (reference),VendorA,F,obese,0.84,53.0,64.1
+Hospital A (reference),VendorA,F,overweight,0.83,67.1,67.6
+Hospital A (reference),VendorA,F,normal,0.75,48.7,57.7
+Hospital A (reference),VendorA,M,normal,0.8,71.6,74.4
+Hospital A (reference),VendorA,F,normal,0.77,41.5,43.2
+Hospital A (reference),VendorA,F,overweight,0.78,48.5,50.5
+Hospital A (reference),VendorA,M,normal,0.58,64.4,59.4
+Hospital A (reference),VendorA,M,normal,0.76,60.7,55.5
+Hospital A (reference),VendorA,F,normal,0.77,45.6,50.9
+Hospital A (reference),VendorA,F,normal,0.93,53.8,56.7
+Hospital A (reference),VendorA,M,overweight,0.92,47.2,44.3
+Hospital A (reference),VendorA,F,normal,0.64,64.4,64.6
+Hospital A (reference),VendorA,F,overweight,0.68,60.9,61.4
+Hospital A (reference),VendorA,M,normal,0.86,47.2,51.7
+Hospital A (reference),VendorA,F,overweight,0.81,59.4,60.6
+Hospital A (reference),VendorA,F,obese,0.73,51.0,52.8
+Hospital A (reference),VendorA,M,normal,0.71,54.2,57.2
+Hospital A (reference),VendorA,M,normal,0.75,55.7,53.6
+Hospital A (reference),VendorA,F,obese,0.75,48.8,61.5
+Hospital A (reference),VendorA,F,normal,0.67,59.7,57.4
+Hospital A (reference),VendorA,F,overweight,0.85,60.1,48.1
+Hospital A (reference),VendorA,F,obese,0.95,59.7,73.8
+Hospital A (reference),VendorA,M,normal,0.79,67.2,63.6
+Hospital A (reference),VendorA,F,normal,0.83,52.0,55.8
+Hospital A (reference),VendorA,F,overweight,0.6,38.7,41.1
+Hospital A (reference),VendorA,F,overweight,0.7,49.6,47.6
+Hospital A (reference),VendorA,M,normal,0.63,57.2,52.8
+Hospital A (reference),VendorA,F,normal,0.86,55.2,62.5
+Hospital A (reference),VendorA,M,normal,0.9,61.4,62.3
+Hospital A (reference),VendorA,M,overweight,0.69,63.9,68.8
+Hospital A (reference),VendorA,F,overweight,0.75,53.7,55.0
+Hospital A (reference),VendorA,M,normal,0.7,53.8,57.4
+Hospital A (reference),VendorA,M,normal,0.76,44.1,45.1
+Hospital A (reference),VendorA,F,overweight,0.66,66.4,61.5
+Hospital A (reference),VendorA,F,overweight,0.88,52.1,49.2
+Hospital A (reference),VendorA,F,overweight,0.72,43.1,44.6
+Hospital A (reference),VendorA,F,normal,0.69,42.7,38.3
+Hospital A (reference),VendorA,F,normal,0.69,50.4,49.2
+Hospital A (reference),VendorA,F,normal,0.76,72.1,71.8
+Hospital A (reference),VendorA,F,overweight,0.92,63.5,67.8
+Hospital A (reference),VendorA,F,overweight,0.82,36.4,42.6
+Hospital A (reference),VendorA,M,normal,0.81,53.6,45.9
+Hospital A (reference),VendorA,F,normal,0.73,57.9,59.6
+Hospital A (reference),VendorA,M,overweight,0.71,61.9,68.8
+Hospital A (reference),VendorA,M,overweight,0.83,58.8,53.7
+Hospital A (reference),VendorA,F,overweight,0.89,48.0,43.9
+Hospital A (reference),VendorA,M,obese,0.91,59.5,62.8
+Hospital A (reference),VendorA,F,normal,0.8,48.9,49.6
+Hospital A (reference),VendorA,M,overweight,0.68,30.4,28.3
+Hospital A (reference),VendorA,M,obese,0.74,47.2,59.5
+Hospital A (reference),VendorA,M,obese,0.8,47.5,56.3
+Hospital A (reference),VendorA,M,normal,0.83,65.5,65.9
+Hospital A (reference),VendorA,F,overweight,0.81,66.6,68.2
+Hospital A (reference),VendorA,M,normal,0.9,43.5,44.4
+Hospital A (reference),VendorA,M,normal,0.86,56.9,58.6
+Hospital A (reference),VendorA,M,obese,0.87,56.0,62.7
+Hospital A (reference),VendorA,M,overweight,0.92,39.2,41.0
+Hospital A (reference),VendorA,M,overweight,0.83,32.4,32.1
+Hospital A (reference),VendorA,F,normal,0.92,54.0,58.5
+Hospital A (reference),VendorA,F,obese,0.77,56.5,55.7
+Hospital A (reference),VendorA,M,overweight,0.76,48.5,46.8
+Hospital A (reference),VendorA,M,obese,0.97,25.2,22.2
+Hospital A (reference),VendorA,M,obese,0.8,54.7,59.3
+Hospital A (reference),VendorA,F,obese,1.0,48.6,45.1
+Hospital A (reference),VendorA,F,normal,0.61,45.2,44.9
+Hospital A (reference),VendorA,M,normal,0.83,51.4,54.0
+Hospital A (reference),VendorA,M,obese,0.86,42.6,29.5
+Hospital A (reference),VendorA,M,normal,1.0,61.2,59.1
+Hospital A (reference),VendorA,M,obese,0.91,55.1,40.0
+Hospital A (reference),VendorA,F,normal,0.76,48.8,48.1
+Hospital A (reference),VendorA,M,overweight,0.83,58.1,62.0
+Hospital A (reference),VendorA,M,normal,0.73,54.6,56.7
+Hospital A (reference),VendorA,M,overweight,0.74,38.3,37.1
+Hospital A (reference),VendorA,F,normal,0.86,53.4,55.5
+Hospital A (reference),VendorA,F,obese,0.83,50.0,53.1
+Hospital A (reference),VendorA,M,overweight,0.99,35.9,32.7
+Hospital A (reference),VendorA,M,overweight,0.53,47.8,44.2
+Hospital A (reference),VendorA,F,overweight,0.79,59.7,56.4
+Hospital A (reference),VendorA,M,obese,0.88,48.2,49.8
+Hospital A (reference),VendorA,M,normal,0.94,70.5,72.9
+Hospital A (reference),VendorA,F,overweight,0.82,73.7,75.4
+Hospital A (reference),VendorA,F,obese,0.81,51.6,39.6
+Hospital A (reference),VendorA,F,normal,0.86,61.1,68.5
+Hospital A (reference),VendorA,M,overweight,1.0,76.9,76.4
+Hospital A (reference),VendorA,F,normal,0.89,51.4,53.4
+Hospital A (reference),VendorA,M,overweight,0.7,45.1,46.0
+Hospital A (reference),VendorA,F,normal,0.73,50.4,54.5
+Hospital A (reference),VendorA,F,normal,0.84,39.9,33.7
+Hospital A (reference),VendorA,M,overweight,0.72,40.2,42.4
+Hospital A (reference),VendorA,F,normal,0.89,57.3,56.8
+Hospital A (reference),VendorA,M,overweight,0.82,50.4,50.3
+Hospital A (reference),VendorA,M,normal,0.79,57.7,54.0
+Hospital A (reference),VendorA,M,normal,0.83,60.4,57.8
+Hospital A (reference),VendorA,F,overweight,0.67,46.6,51.4
+Hospital A (reference),VendorA,M,overweight,0.73,52.9,56.4
+Hospital A (reference),VendorA,M,overweight,0.78,52.0,46.8
+Hospital A (reference),VendorA,M,normal,0.8,47.6,48.8
+Hospital A (reference),VendorA,F,overweight,0.81,45.8,44.2
+Hospital A (reference),VendorA,F,obese,0.81,58.5,64.3
+Hospital A (reference),VendorA,F,obese,1.0,53.5,66.2
+Hospital A (reference),VendorA,F,overweight,0.64,58.7,61.8
+Hospital A (reference),VendorA,M,normal,0.93,66.0,66.0
+Hospital A (reference),VendorA,F,obese,0.86,66.2,64.7
+Hospital A (reference),VendorA,F,normal,0.73,42.8,40.5
+Hospital A (reference),VendorA,F,obese,0.82,45.6,44.7
+Hospital A (reference),VendorA,F,normal,0.74,52.2,50.3
+Hospital A (reference),VendorA,M,overweight,0.78,56.4,61.2
+Hospital A (reference),VendorA,M,normal,0.84,65.3,70.6
+Hospital A (reference),VendorA,F,normal,0.86,44.4,41.3
+Hospital A (reference),VendorA,F,overweight,0.83,50.2,47.2
+Hospital A (reference),VendorA,M,normal,0.91,57.7,55.1
+Hospital A (reference),VendorA,F,normal,0.67,68.5,65.7
+Hospital A (reference),VendorA,M,overweight,0.93,70.2,65.9
+Hospital A (reference),VendorA,F,overweight,0.82,43.9,41.5
+Hospital A (reference),VendorA,M,normal,0.71,52.7,55.3
+Hospital A (reference),VendorA,M,obese,0.92,46.1,53.8
+Hospital A (reference),VendorA,M,overweight,0.82,64.3,70.8
+Hospital A (reference),VendorA,F,obese,0.78,59.9,67.4
+Hospital A (reference),VendorA,F,overweight,0.79,51.1,43.0
+Hospital A (reference),VendorA,F,obese,0.75,48.3,46.3
+Hospital A (reference),VendorA,F,normal,0.65,58.2,54.2
+Hospital A (reference),VendorA,M,overweight,0.81,65.8,64.5
+Hospital A (reference),VendorA,M,normal,0.84,46.6,43.8
+Hospital A (reference),VendorA,M,overweight,0.74,51.4,55.1
+Hospital A (reference),VendorA,M,obese,0.78,56.2,49.8
+Hospital A (reference),VendorA,F,obese,0.55,55.2,62.5
+Hospital A (reference),VendorA,M,obese,0.91,58.7,63.3
+Hospital A (reference),VendorA,M,overweight,0.73,44.0,44.0
+Hospital A (reference),VendorA,F,obese,0.69,48.5,39.9
+Hospital A (reference),VendorA,M,overweight,0.87,31.9,35.3
+Hospital A (reference),VendorA,M,overweight,0.91,55.6,57.4
+Hospital A (reference),VendorA,F,normal,0.84,66.8,68.8
+Hospital A (reference),VendorA,F,overweight,0.89,32.4,35.0
+Hospital A (reference),VendorA,M,obese,0.8,48.1,43.5
+Hospital A (reference),VendorA,F,normal,0.76,64.9,61.1
+Hospital A (reference),VendorA,F,normal,0.95,53.4,54.0
+Hospital A (reference),VendorA,F,obese,0.56,34.2,32.9
+Hospital A (reference),VendorA,F,overweight,0.68,67.9,64.7
+Hospital A (reference),VendorA,M,overweight,0.78,39.3,43.7
+Hospital A (reference),VendorA,M,overweight,0.89,70.1,65.3
+Hospital A (reference),VendorA,M,normal,0.84,48.6,49.9
+Hospital A (reference),VendorA,F,overweight,0.78,47.2,51.2
+Hospital A (reference),VendorA,M,overweight,0.79,55.3,55.0
+Hospital A (reference),VendorA,M,obese,0.87,54.8,61.7
+Hospital A (reference),VendorA,M,overweight,0.77,61.6,66.5
+Hospital A (reference),VendorA,F,overweight,0.82,60.5,55.3
+Hospital A (reference),VendorA,M,overweight,0.83,53.4,59.6
+Hospital A (reference),VendorA,M,normal,0.69,69.5,66.1
+Hospital A (reference),VendorA,M,normal,0.72,62.8,62.9
+Hospital A (reference),VendorA,F,overweight,0.76,58.0,53.8
+Hospital A (reference),VendorA,M,normal,0.83,56.5,52.4
+Hospital A (reference),VendorA,M,obese,0.91,54.0,55.6
+Hospital A (reference),VendorA,M,obese,0.73,54.1,60.2
+Hospital A (reference),VendorA,M,normal,0.61,62.3,64.2
+Hospital A (reference),VendorA,F,normal,0.91,60.2,55.3
+Hospital A (reference),VendorA,F,obese,0.66,55.4,62.0
+Hospital A (reference),VendorA,M,normal,0.9,66.2,61.4
+Hospital A (reference),VendorA,F,overweight,0.72,52.1,52.0
+Hospital A (reference),VendorA,M,overweight,0.73,59.8,61.5
+Hospital A (reference),VendorA,F,obese,0.79,64.5,60.7
+Hospital A (reference),VendorA,M,normal,0.71,42.7,44.6
+Hospital A (reference),VendorA,F,overweight,0.89,52.1,49.6
+Hospital A (reference),VendorA,M,obese,0.86,73.4,78.9
+Hospital A (reference),VendorA,M,obese,0.55,44.5,47.3
+Hospital A (reference),VendorA,F,overweight,0.79,67.7,72.8
+Hospital A (reference),VendorA,F,overweight,0.65,43.3,42.7
+Hospital A (reference),VendorA,M,overweight,0.81,59.5,64.0
+Hospital A (reference),VendorA,F,overweight,0.85,43.3,41.9
+Hospital A (reference),VendorA,F,overweight,0.72,48.2,50.7
+Hospital A (reference),VendorA,M,overweight,0.81,50.9,51.7
+Hospital A (reference),VendorA,M,normal,0.79,49.0,43.4
+Hospital A (reference),VendorA,F,overweight,0.84,66.1,68.6
+Hospital A (reference),VendorA,M,overweight,0.8,64.2,60.7
+Hospital A (reference),VendorA,M,obese,0.71,64.6,61.5
+Hospital A (reference),VendorA,M,obese,0.86,57.1,54.3
+Hospital A (reference),VendorA,M,normal,0.83,73.0,77.3
+Hospital A (reference),VendorA,F,normal,0.61,66.3,69.1
+Hospital A (reference),VendorA,F,overweight,0.76,58.6,55.3
+Hospital A (reference),VendorA,M,normal,0.7,43.5,36.9
+Hospital A (reference),VendorA,M,normal,0.78,62.5,52.3
+Hospital A (reference),VendorA,M,normal,0.54,62.2,59.7
+Hospital A (reference),VendorA,M,overweight,0.74,56.0,54.0
+Hospital A (reference),VendorA,M,normal,0.99,62.8,62.2
+Hospital A (reference),VendorA,F,overweight,0.66,63.5,68.1
+Hospital A (reference),VendorA,M,overweight,0.8,51.7,50.9
+Hospital A (reference),VendorA,M,normal,0.98,61.2,57.1
+Hospital A (reference),VendorA,M,overweight,0.84,58.8,54.5
+Hospital A (reference),VendorA,F,normal,0.9,58.4,54.8
+Hospital A (reference),VendorA,M,normal,0.78,51.2,48.6
+Hospital A (reference),VendorA,F,normal,0.66,49.9,51.1
+Hospital A (reference),VendorA,F,obese,0.7,56.3,58.4
+Hospital A (reference),VendorA,M,obese,0.85,70.7,66.7
+Hospital A (reference),VendorA,F,overweight,0.71,80.0,80.3
+Hospital A (reference),VendorA,F,normal,0.78,50.9,51.7
+Hospital A (reference),VendorA,M,normal,0.72,43.4,45.8
+Hospital A (reference),VendorA,F,normal,0.62,51.2,55.6
+Hospital A (reference),VendorA,F,obese,0.52,45.8,42.2
+Hospital A (reference),VendorA,F,normal,0.88,50.4,49.3
+Hospital A (reference),VendorA,M,overweight,0.66,59.4,58.9
+Hospital A (reference),VendorA,M,overweight,0.68,44.9,44.3
+Hospital A (reference),VendorA,M,obese,0.8,61.7,69.1
+Hospital A (reference),VendorA,M,obese,0.78,63.7,64.5
+Hospital A (reference),VendorA,M,normal,0.76,71.7,69.3
+Hospital A (reference),VendorA,M,obese,0.84,75.0,76.6
+Hospital A (reference),VendorA,F,normal,0.85,66.0,67.9
+Hospital A (reference),VendorA,M,overweight,0.76,79.9,82.6
+Hospital A (reference),VendorA,M,obese,0.71,49.5,43.4
+Hospital A (reference),VendorA,M,normal,0.89,58.0,61.0
+Hospital A (reference),VendorA,F,normal,0.79,56.9,55.7
+Hospital A (reference),VendorA,M,normal,0.75,59.8,56.2
+Hospital A (reference),VendorA,F,overweight,0.77,66.3,66.7
+Hospital A (reference),VendorA,F,overweight,0.92,51.4,47.6
+Hospital A (reference),VendorA,M,overweight,1.0,73.8,69.7
+Hospital A (reference),VendorA,M,normal,0.78,69.0,70.8
+Hospital A (reference),VendorA,F,overweight,0.76,58.9,61.9
+Hospital A (reference),VendorA,F,normal,0.86,60.2,57.6
+Hospital A (reference),VendorA,M,overweight,0.86,44.4,48.0
+Hospital A (reference),VendorA,F,overweight,0.9,27.8,32.2
+Hospital A (reference),VendorA,M,overweight,0.8,54.1,58.5
+Hospital A (reference),VendorA,M,overweight,0.72,58.6,59.9
+Hospital A (reference),VendorA,M,normal,0.92,57.6,56.5
+Hospital A (reference),VendorA,M,normal,0.72,43.0,48.9
+Hospital A (reference),VendorA,M,overweight,0.74,50.1,48.7
+Hospital A (reference),VendorA,M,obese,0.72,74.4,77.5
+Hospital A (reference),VendorA,F,overweight,0.82,63.1,67.4
+Hospital A (reference),VendorA,M,normal,0.66,61.9,68.4
+Hospital A (reference),VendorA,F,overweight,0.72,51.7,52.9
+Hospital A (reference),VendorA,F,overweight,0.98,63.2,64.3
+Hospital A (reference),VendorA,M,normal,0.9,69.2,71.3
+Hospital A (reference),VendorA,F,overweight,0.89,63.4,64.4
+Hospital A (reference),VendorA,M,normal,0.9,50.7,55.0
+Hospital A (reference),VendorA,F,overweight,1.0,58.2,62.5
+Hospital A (reference),VendorA,M,obese,0.73,45.5,49.4
+Hospital A (reference),VendorA,F,overweight,0.81,51.8,51.8
+Hospital A (reference),VendorA,M,obese,0.89,61.6,64.6
+Hospital A (reference),VendorA,M,overweight,0.77,49.3,46.8
+Hospital A (reference),VendorA,F,normal,0.84,52.6,51.3
+Hospital A (reference),VendorA,F,obese,0.75,70.8,83.0
+Hospital A (reference),VendorA,M,normal,0.83,53.3,52.5
+Hospital A (reference),VendorA,F,normal,0.85,63.5,56.6
+Hospital A (reference),VendorA,F,obese,0.89,51.9,43.4
+Hospital A (reference),VendorA,F,normal,0.88,42.7,40.9
+Hospital A (reference),VendorA,F,obese,0.86,55.2,42.9
+Hospital A (reference),VendorA,F,overweight,0.58,51.2,52.2
+Hospital A (reference),VendorA,M,normal,0.83,33.2,36.6
+Hospital A (reference),VendorA,M,overweight,0.79,42.0,40.2
+Hospital A (reference),VendorA,F,normal,0.8,50.6,54.5
+Hospital A (reference),VendorA,M,normal,0.72,71.3,63.6
+Hospital A (reference),VendorA,M,overweight,0.87,48.9,51.9
+Hospital A (reference),VendorA,F,normal,0.82,54.8,54.9
+Hospital A (reference),VendorA,M,normal,0.76,62.0,70.8
+Hospital A (reference),VendorA,F,normal,0.81,58.3,58.6
+Hospital A (reference),VendorA,F,normal,0.86,51.5,51.6
+Hospital A (reference),VendorA,F,overweight,0.71,73.7,73.8
+Hospital A (reference),VendorA,F,overweight,0.89,69.8,68.7
+Hospital A (reference),VendorA,F,overweight,0.83,28.5,27.3
+Hospital A (reference),VendorA,M,normal,0.87,65.6,68.5
+Hospital A (reference),VendorA,M,obese,0.76,61.1,65.7
+Hospital A (reference),VendorA,M,normal,0.76,65.9,67.2
+Hospital A (reference),VendorA,F,overweight,0.7,56.1,57.4
+Hospital A (reference),VendorA,M,normal,0.74,64.2,61.8
+Hospital A (reference),VendorA,M,normal,0.83,76.2,83.5
+Hospital A (reference),VendorA,F,obese,0.81,73.8,69.1
+Hospital A (reference),VendorA,F,normal,0.83,74.7,78.4
+Hospital A (reference),VendorA,M,normal,0.66,66.7,66.2
+Hospital A (reference),VendorA,F,obese,0.79,65.2,81.2
+Hospital A (reference),VendorA,F,normal,0.93,65.4,64.8
+Hospital A (reference),VendorA,M,normal,0.78,43.0,47.3
+Hospital A (reference),VendorA,M,obese,0.84,80.0,85.0
+Hospital A (reference),VendorA,F,obese,0.75,57.8,68.2
+Hospital A (reference),VendorA,F,obese,0.9,58.7,70.0
+Hospital A (reference),VendorA,M,normal,0.8,56.5,57.5
+Hospital A (reference),VendorA,F,overweight,0.84,60.3,61.2
+Hospital A (reference),VendorA,F,obese,0.82,32.0,25.3
+Hospital A (reference),VendorA,F,normal,1.0,57.7,58.0
+Hospital A (reference),VendorA,F,normal,0.76,41.3,45.0
+Hospital A (reference),VendorA,M,normal,0.98,44.4,43.8
+Hospital A (reference),VendorA,F,obese,0.67,34.9,31.3
+Hospital A (reference),VendorA,M,normal,0.82,36.4,36.1
+Hospital A (reference),VendorA,M,normal,0.88,61.6,54.6
+Hospital A (reference),VendorA,M,normal,0.77,49.8,53.3
+Hospital A (reference),VendorA,M,overweight,0.91,54.0,51.6
+Hospital A (reference),VendorA,M,overweight,0.95,53.3,48.5
+Hospital A (reference),VendorA,F,normal,0.8,42.5,46.4
+Hospital A (reference),VendorA,F,obese,0.8,47.4,50.1
+Hospital A (reference),VendorA,F,obese,0.76,41.4,47.9
+Hospital A (reference),VendorA,M,normal,0.65,51.7,52.5
+Hospital A (reference),VendorA,M,overweight,0.75,30.9,28.7
+Hospital A (reference),VendorA,M,obese,0.84,50.8,57.0
+Hospital A (reference),VendorA,F,overweight,0.87,65.0,62.1
+Hospital A (reference),VendorA,F,normal,0.79,68.3,69.5
+Hospital A (reference),VendorA,M,normal,0.75,67.6,64.2
+Hospital A (reference),VendorA,M,normal,0.78,60.5,56.7
+Hospital A (reference),VendorA,F,normal,0.76,44.1,47.5
+Hospital A (reference),VendorA,F,overweight,0.9,65.0,62.4
+Hospital A (reference),VendorA,F,obese,0.83,60.7,64.0
+Hospital A (reference),VendorA,M,obese,0.58,58.0,52.2
+Hospital A (reference),VendorA,F,obese,0.79,41.8,53.2
+Hospital A (reference),VendorA,M,overweight,0.87,59.3,58.5
+Hospital A (reference),VendorA,M,overweight,0.57,70.5,73.7
+Hospital A (reference),VendorA,M,normal,0.84,63.1,66.1
+Hospital A (reference),VendorA,F,normal,0.79,52.5,46.1
+Hospital A (reference),VendorA,M,obese,0.91,61.0,56.2
+Hospital A (reference),VendorA,M,normal,0.75,55.1,54.2
+Hospital A (reference),VendorA,M,obese,0.77,57.0,57.4
+Hospital A (reference),VendorA,F,overweight,0.76,64.3,68.5
+Hospital A (reference),VendorA,M,overweight,0.81,58.8,60.5
+Hospital A (reference),VendorA,F,obese,0.91,55.8,51.4
+Hospital A (reference),VendorA,M,overweight,0.83,59.2,64.8
+Hospital A (reference),VendorA,F,overweight,0.91,46.1,50.2
+Hospital A (reference),VendorA,F,overweight,0.78,44.1,44.9
+Hospital A (reference),VendorA,M,overweight,0.8,60.3,57.7
+Hospital A (reference),VendorA,F,normal,0.83,48.5,54.4
+Hospital A (reference),VendorA,F,overweight,0.87,61.1,59.1
+Hospital A (reference),VendorA,F,normal,0.86,34.9,29.3
+Hospital A (reference),VendorA,F,normal,0.96,68.1,75.6
+Hospital A (reference),VendorA,M,overweight,0.73,53.9,62.1
+Hospital A (reference),VendorA,F,overweight,0.78,73.2,67.5
+Hospital A (reference),VendorA,M,obese,0.84,27.9,27.3
+Hospital A (reference),VendorA,M,overweight,0.94,36.6,31.7
+Hospital A (reference),VendorA,M,overweight,0.84,70.4,73.1
+Hospital A (reference),VendorA,M,normal,0.72,56.7,55.4
+Hospital A (reference),VendorA,M,normal,0.9,58.4,53.5
+Hospital A (reference),VendorA,M,obese,0.75,56.4,54.9
+Hospital A (reference),VendorA,M,normal,0.78,56.8,53.9
+Hospital A (reference),VendorA,M,obese,0.93,60.9,59.4
+Hospital A (reference),VendorA,F,normal,0.91,44.0,41.9
+Hospital A (reference),VendorA,M,obese,0.67,53.2,57.8
+Hospital A (reference),VendorA,M,normal,0.97,69.3,73.7
+Hospital A (reference),VendorA,M,normal,0.84,57.0,55.8
+Hospital A (reference),VendorA,F,normal,0.85,48.3,40.6
+Hospital A (reference),VendorA,M,obese,0.48,56.1,57.9
+Hospital A (reference),VendorA,M,overweight,0.73,66.5,63.4
+Hospital A (reference),VendorA,M,overweight,0.78,52.9,57.7
+Hospital A (reference),VendorA,F,normal,0.73,53.1,59.4
+Hospital A (reference),VendorA,M,overweight,0.73,60.4,60.9
+Hospital A (reference),VendorA,F,normal,0.8,64.4,68.1
+Hospital A (reference),VendorA,F,normal,0.83,71.2,66.7
+Hospital A (reference),VendorA,M,obese,0.84,53.7,56.7
+Hospital A (reference),VendorA,F,normal,0.67,58.9,65.4
+Hospital A (reference),VendorA,M,overweight,0.8,66.5,61.7
+Hospital A (reference),VendorA,F,normal,0.75,34.3,37.4
+Hospital A (reference),VendorA,M,obese,1.0,56.7,49.6
+Hospital A (reference),VendorA,M,normal,0.82,60.2,63.7
+Hospital A (reference),VendorA,F,normal,0.73,54.2,54.7
+Hospital A (reference),VendorA,F,overweight,0.78,45.8,45.8
+Hospital A (reference),VendorA,M,obese,0.63,61.5,66.9
+Hospital A (reference),VendorA,M,obese,0.8,68.7,72.4
+Hospital A (reference),VendorA,M,normal,0.9,54.2,56.2
+Hospital A (reference),VendorA,F,normal,0.91,49.9,45.0
+Hospital A (reference),VendorA,F,overweight,1.0,52.8,54.5
+Hospital A (reference),VendorA,F,normal,0.75,72.2,75.0
+Hospital A (reference),VendorA,M,normal,0.69,68.8,68.5
+Hospital A (reference),VendorA,F,obese,0.8,55.7,47.4
+Hospital A (reference),VendorA,F,overweight,0.82,43.2,36.0
+Hospital A (reference),VendorA,F,obese,0.79,41.4,39.8
+Hospital A (reference),VendorA,M,obese,0.92,51.7,51.2
+Hospital A (reference),VendorA,F,normal,0.76,51.8,50.8
+Hospital A (reference),VendorA,F,overweight,0.82,58.2,66.5
+Hospital A (reference),VendorA,M,obese,0.9,42.9,36.9
+Hospital A (reference),VendorA,F,normal,0.83,53.9,49.6
+Hospital A (reference),VendorA,M,normal,0.94,61.1,69.8
+Hospital A (reference),VendorA,F,normal,0.99,36.8,31.8
+Hospital A (reference),VendorA,M,normal,0.85,80.0,75.9
+Hospital A (reference),VendorA,F,overweight,0.71,61.6,58.5
+Hospital A (reference),VendorA,M,normal,0.95,61.1,61.0
+Hospital A (reference),VendorA,M,overweight,0.72,41.0,50.9
+Hospital A (reference),VendorA,F,overweight,0.78,44.1,43.3
+Hospital A (reference),VendorA,F,overweight,0.67,66.5,68.7
+Hospital A (reference),VendorA,M,normal,0.72,65.0,59.8
+Hospital A (reference),VendorA,F,normal,0.69,28.6,27.2
+Hospital A (reference),VendorA,M,normal,0.8,68.0,77.9
+Hospital A (reference),VendorA,M,overweight,0.65,63.3,68.5
+Hospital A (reference),VendorA,M,normal,0.71,62.2,65.9
+Hospital A (reference),VendorA,F,obese,0.77,43.2,41.7
+Hospital A (reference),VendorA,F,normal,0.94,58.2,60.6
+Hospital A (reference),VendorA,M,normal,0.76,48.7,51.0
+Hospital A (reference),VendorA,M,normal,0.66,61.5,57.7
+Hospital A (reference),VendorA,M,obese,0.71,75.6,66.9
+Hospital A (reference),VendorA,M,overweight,1.0,62.4,60.2
+Hospital A (reference),VendorA,M,normal,0.67,66.6,65.6
+Hospital A (reference),VendorA,F,obese,0.66,52.0,48.6
+Hospital A (reference),VendorA,M,normal,0.82,44.2,47.2
+Hospital A (reference),VendorA,M,obese,0.82,55.6,56.2
+Hospital A (reference),VendorA,M,obese,0.87,66.8,57.6
+Hospital A (reference),VendorA,M,obese,0.65,71.6,64.0
+Hospital A (reference),VendorA,M,normal,0.79,54.8,50.4
+Hospital A (reference),VendorA,F,obese,0.76,58.3,57.3
+Hospital A (reference),VendorA,F,obese,0.95,51.1,53.3
+Hospital A (reference),VendorA,F,normal,0.92,36.6,37.8
+Hospital A (reference),VendorA,F,overweight,0.61,56.4,59.2
+Hospital A (reference),VendorA,M,normal,0.9,59.3,63.9
+Hospital A (reference),VendorA,M,normal,0.76,50.9,51.4
+Hospital A (reference),VendorA,M,obese,0.78,53.6,66.5
+Hospital A (reference),VendorA,F,normal,0.75,35.7,34.7
+Hospital A (reference),VendorA,F,obese,0.62,56.1,38.3
+Hospital A (reference),VendorA,M,obese,0.77,70.7,66.7
+Hospital A (reference),VendorA,F,obese,0.68,55.3,57.0
+Hospital A (reference),VendorA,M,normal,0.82,62.1,63.8
+Hospital A (reference),VendorA,F,normal,0.74,60.4,58.5
+Hospital A (reference),VendorA,M,overweight,0.82,47.2,49.0
+Hospital A (reference),VendorA,F,overweight,0.69,57.8,59.5
+Hospital A (reference),VendorA,M,overweight,0.66,46.5,45.1
+Hospital A (reference),VendorA,F,overweight,0.87,80.0,76.4
+Hospital A (reference),VendorA,M,normal,0.63,57.8,55.3
+Hospital A (reference),VendorA,F,overweight,0.89,43.6,45.0
+Hospital A (reference),VendorA,M,normal,0.88,38.7,42.2
+Hospital A (reference),VendorA,M,overweight,0.78,71.9,79.1
+Hospital A (reference),VendorA,F,obese,0.81,62.3,64.3
+Hospital A (reference),VendorA,F,obese,0.71,59.9,62.7
+Hospital A (reference),VendorA,M,overweight,0.8,40.6,45.4
+Hospital A (reference),VendorA,M,obese,0.6,49.3,50.2
+Hospital A (reference),VendorA,M,normal,0.83,42.2,44.8
+Hospital A (reference),VendorA,M,normal,0.75,67.6,66.0
+Hospital A (reference),VendorA,M,obese,0.78,49.7,38.6
+Hospital A (reference),VendorA,F,overweight,0.62,76.7,79.8
+Hospital A (reference),VendorA,M,obese,0.88,61.2,64.3
+Hospital A (reference),VendorA,M,obese,0.97,52.0,56.7
+Hospital A (reference),VendorA,M,overweight,0.79,70.2,66.2
+Hospital A (reference),VendorA,M,overweight,0.78,32.5,32.4
+Hospital A (reference),VendorA,F,normal,0.98,46.4,43.2
+Hospital A (reference),VendorA,F,normal,0.82,51.1,50.1
+Hospital A (reference),VendorA,M,normal,0.76,67.2,78.4
+Hospital A (reference),VendorA,M,obese,0.58,67.3,68.3
+Hospital A (reference),VendorA,M,obese,0.92,59.4,55.0
+Hospital A (reference),VendorA,F,overweight,0.75,36.0,34.7
+Hospital A (reference),VendorA,M,overweight,0.86,49.7,46.9
+Hospital A (reference),VendorA,F,normal,0.9,43.4,50.6
+Hospital A (reference),VendorA,F,normal,0.84,69.2,66.7
+Hospital A (reference),VendorA,F,normal,0.83,50.7,60.1
+Hospital A (reference),VendorA,F,normal,0.75,62.0,61.3
+Hospital A (reference),VendorA,F,overweight,0.82,75.9,80.9
+Hospital A (reference),VendorA,F,overweight,0.81,54.7,55.4
+Hospital A (reference),VendorA,F,normal,0.82,63.2,60.9
+Hospital A (reference),VendorA,F,overweight,0.66,51.3,50.8
+Hospital A (reference),VendorA,M,overweight,0.69,56.0,61.4
+Hospital A (reference),VendorA,F,overweight,0.71,56.0,55.5
+Hospital A (reference),VendorA,M,normal,0.91,55.7,48.3
+Hospital A (reference),VendorA,M,normal,0.82,56.2,63.8
+Hospital A (reference),VendorA,F,obese,0.61,51.2,49.9
+Hospital A (reference),VendorA,M,normal,0.9,76.0,74.9
+Hospital A (reference),VendorA,F,overweight,0.92,48.4,54.3
+Hospital A (reference),VendorA,F,obese,0.81,58.2,46.7
+Hospital A (reference),VendorA,M,normal,1.0,52.2,50.5
+Hospital A (reference),VendorA,M,overweight,0.87,30.6,33.3
+Hospital A (reference),VendorA,M,overweight,0.9,66.2,68.8
+Hospital A (reference),VendorA,F,overweight,0.96,58.0,60.5
+Hospital B,VendorA,F,obese,0.87,61.0,63.2
+Hospital B,VendorA,F,overweight,0.84,48.4,58.1
+Hospital B,VendorA,M,overweight,0.99,45.9,49.2
+Hospital B,VendorA,F,normal,0.79,44.7,52.3
+Hospital B,VendorA,M,obese,0.82,53.3,57.0
+Hospital B,VendorA,M,overweight,0.62,52.6,52.1
+Hospital B,VendorA,F,obese,0.86,47.4,52.9
+Hospital B,VendorA,F,overweight,0.84,75.3,76.3
+Hospital B,VendorA,M,normal,0.79,62.7,54.9
+Hospital B,VendorA,F,overweight,0.81,62.8,61.8
+Hospital B,VendorA,M,overweight,0.61,55.6,55.2
+Hospital B,VendorA,M,overweight,0.87,60.7,56.2
+Hospital B,VendorA,F,overweight,0.8,56.4,61.5
+Hospital B,VendorA,M,obese,0.78,50.1,46.0
+Hospital B,VendorA,F,overweight,0.84,56.7,59.7
+Hospital B,VendorA,M,obese,0.77,37.8,37.6
+Hospital B,VendorA,F,overweight,0.8,52.5,53.7
+Hospital B,VendorA,M,normal,0.77,56.3,57.8
+Hospital B,VendorA,F,normal,0.92,56.2,55.8
+Hospital B,VendorA,F,overweight,0.68,49.7,43.8
+Hospital B,VendorA,M,overweight,0.9,52.8,53.9
+Hospital B,VendorA,M,normal,0.98,62.5,57.0
+Hospital B,VendorA,M,obese,0.81,48.1,37.8
+Hospital B,VendorA,F,normal,0.84,46.7,48.0
+Hospital B,VendorA,M,overweight,0.94,72.4,66.6
+Hospital B,VendorA,M,normal,0.74,49.8,48.4
+Hospital B,VendorA,M,normal,0.75,52.1,50.6
+Hospital B,VendorA,F,overweight,0.74,52.3,56.9
+Hospital B,VendorA,F,obese,0.87,62.6,60.9
+Hospital B,VendorA,F,normal,0.91,53.9,53.1
+Hospital B,VendorA,M,normal,0.92,43.3,43.5
+Hospital B,VendorA,M,obese,0.83,42.4,47.4
+Hospital B,VendorA,M,normal,0.76,38.7,44.4
+Hospital B,VendorA,F,normal,0.78,57.9,62.3
+Hospital B,VendorA,F,overweight,0.88,50.2,46.9
+Hospital B,VendorA,F,overweight,0.69,61.9,64.4
+Hospital B,VendorA,F,normal,0.71,60.2,61.6
+Hospital B,VendorA,M,normal,0.68,47.8,49.7
+Hospital B,VendorA,F,overweight,0.76,62.9,63.7
+Hospital B,VendorA,F,overweight,0.7,52.6,54.4
+Hospital B,VendorA,M,overweight,0.84,68.7,68.9
+Hospital B,VendorA,F,normal,0.93,61.6,63.9
+Hospital B,VendorA,M,overweight,0.69,60.2,68.4
+Hospital B,VendorA,M,overweight,0.88,70.5,72.7
+Hospital B,VendorA,F,overweight,0.85,53.7,59.2
+Hospital B,VendorA,M,overweight,0.83,46.5,50.5
+Hospital B,VendorA,F,overweight,0.82,57.2,54.3
+Hospital B,VendorA,M,overweight,0.65,50.1,53.1
+Hospital B,VendorA,F,normal,0.76,80.0,81.9
+Hospital B,VendorA,F,overweight,0.65,50.3,52.4
+Hospital B,VendorA,M,overweight,0.83,49.6,44.0
+Hospital B,VendorA,M,obese,0.74,46.3,45.4
+Hospital B,VendorA,F,normal,0.81,74.4,73.8
+Hospital B,VendorA,F,overweight,0.54,38.2,35.1
+Hospital B,VendorA,M,normal,0.77,50.1,45.4
+Hospital B,VendorA,M,normal,0.78,51.4,53.5
+Hospital B,VendorA,M,obese,0.73,49.5,41.4
+Hospital B,VendorA,M,overweight,0.87,52.9,48.1
+Hospital B,VendorA,F,overweight,0.82,63.7,62.6
+Hospital B,VendorA,F,obese,0.78,39.0,38.1
+Hospital B,VendorA,M,normal,0.83,48.9,45.8
+Hospital B,VendorA,M,overweight,0.79,60.5,58.0
+Hospital B,VendorA,F,overweight,0.88,62.0,57.8
+Hospital B,VendorA,F,normal,0.63,67.7,67.7
+Hospital B,VendorA,F,overweight,0.66,49.6,52.2
+Hospital B,VendorA,F,normal,0.73,32.9,39.4
+Hospital B,VendorA,F,obese,0.9,57.1,58.8
+Hospital B,VendorA,M,overweight,0.86,70.7,66.4
+Hospital B,VendorA,F,obese,0.95,55.3,55.4
+Hospital B,VendorA,F,overweight,0.96,61.5,61.0
+Hospital B,VendorA,F,overweight,0.68,49.8,63.3
+Hospital B,VendorA,F,overweight,0.8,47.8,56.5
+Hospital B,VendorA,F,overweight,0.76,59.5,57.9
+Hospital B,VendorA,F,obese,0.79,35.4,36.5
+Hospital B,VendorA,F,overweight,0.81,58.9,49.0
+Hospital B,VendorA,M,normal,0.8,56.3,55.2
+Hospital B,VendorA,F,normal,0.78,63.7,69.3
+Hospital B,VendorA,F,obese,0.81,49.5,38.7
+Hospital B,VendorA,F,overweight,0.73,65.2,66.8
+Hospital B,VendorA,F,overweight,0.91,61.3,61.3
+Hospital B,VendorA,M,normal,0.77,61.9,69.3
+Hospital B,VendorA,F,normal,0.83,43.1,50.7
+Hospital B,VendorA,M,normal,0.81,42.3,46.2
+Hospital B,VendorA,F,overweight,0.7,37.5,35.3
+Hospital B,VendorA,F,obese,0.75,54.7,53.7
+Hospital B,VendorA,F,normal,0.86,44.1,42.2
+Hospital B,VendorA,M,overweight,0.98,60.5,71.7
+Hospital B,VendorA,M,normal,0.77,49.5,51.3
+Hospital B,VendorA,M,overweight,0.79,41.2,45.3
+Hospital B,VendorA,F,normal,0.76,49.3,40.5
+Hospital B,VendorA,F,normal,0.61,58.5,56.7
+Hospital B,VendorA,M,obese,0.76,51.0,63.3
+Hospital B,VendorA,F,overweight,0.76,52.8,56.8
+Hospital B,VendorA,M,obese,0.96,56.4,68.2
+Hospital B,VendorA,F,overweight,0.86,50.8,54.8
+Hospital B,VendorA,F,overweight,0.81,47.2,61.1
+Hospital B,VendorA,F,obese,0.75,55.7,56.7
+Hospital B,VendorA,F,normal,0.76,34.8,44.1
+Hospital B,VendorA,F,normal,0.82,48.6,47.5
+Hospital B,VendorA,F,obese,0.77,44.7,59.3
+Hospital B,VendorA,M,normal,0.85,53.1,52.2
+Hospital B,VendorA,F,overweight,0.92,57.5,61.8
+Hospital B,VendorA,F,overweight,0.61,53.5,42.8
+Hospital B,VendorA,M,normal,0.82,57.4,53.5
+Hospital B,VendorA,F,normal,0.98,51.8,52.0
+Hospital B,VendorA,M,overweight,0.59,51.4,50.9
+Hospital B,VendorA,M,overweight,0.91,62.1,64.6
+Hospital B,VendorA,M,overweight,0.98,42.9,42.0
+Hospital B,VendorA,F,normal,0.91,48.3,47.5
+Hospital B,VendorA,F,normal,0.73,58.1,56.7
+Hospital B,VendorA,F,overweight,0.83,60.2,68.5
+Hospital B,VendorA,F,overweight,0.8,57.1,52.4
+Hospital B,VendorA,M,overweight,0.73,46.6,48.1
+Hospital B,VendorA,F,overweight,0.81,56.2,61.2
+Hospital B,VendorA,F,overweight,0.9,61.4,58.6
+Hospital B,VendorA,M,normal,0.89,44.2,39.8
+Hospital B,VendorA,F,normal,0.86,74.6,80.9
+Hospital B,VendorA,M,overweight,0.77,61.9,63.1
+Hospital B,VendorA,F,overweight,0.74,41.0,36.8
+Hospital B,VendorA,F,normal,0.98,76.0,85.0
+Hospital B,VendorA,M,normal,0.56,46.1,45.7
+Hospital B,VendorA,F,obese,0.73,66.5,71.5
+Hospital B,VendorA,M,normal,0.57,42.4,49.5
+Hospital B,VendorA,F,overweight,0.67,50.2,45.7
+Hospital B,VendorA,F,overweight,0.74,33.1,33.3
+Hospital B,VendorA,F,obese,0.72,44.4,46.5
+Hospital B,VendorA,M,obese,0.87,41.0,50.7
+Hospital B,VendorA,M,overweight,0.79,54.1,49.1
+Hospital B,VendorA,F,normal,0.79,67.7,71.3
+Hospital B,VendorA,F,normal,0.83,55.7,58.4
+Hospital B,VendorA,M,overweight,1.0,36.7,39.8
+Hospital B,VendorA,M,normal,0.75,74.1,69.7
+Hospital B,VendorA,F,obese,0.73,47.5,43.5
+Hospital B,VendorA,M,overweight,0.81,56.3,59.0
+Hospital B,VendorA,F,normal,0.72,63.2,69.8
+Hospital B,VendorA,F,overweight,0.62,65.4,71.3
+Hospital B,VendorA,F,normal,0.75,48.4,50.0
+Hospital B,VendorA,F,normal,1.0,70.4,75.6
+Hospital B,VendorA,F,normal,0.86,53.6,62.4
+Hospital B,VendorA,F,overweight,0.77,57.1,58.6
+Hospital B,VendorA,F,normal,0.63,27.2,30.8
+Hospital B,VendorA,F,normal,0.94,67.9,65.0
+Hospital B,VendorA,F,overweight,0.86,45.4,57.7
+Hospital B,VendorA,F,overweight,0.79,40.9,38.1
+Hospital B,VendorA,M,normal,0.89,68.1,71.7
+Hospital B,VendorA,F,overweight,0.76,53.8,54.0
+Hospital B,VendorA,M,overweight,0.75,45.4,51.8
+Hospital B,VendorA,F,normal,0.84,50.5,46.7
+Hospital B,VendorA,M,overweight,0.71,48.2,41.0
+Hospital B,VendorA,F,obese,0.8,46.6,49.5
+Hospital B,VendorA,M,normal,0.79,67.0,62.3
+Hospital B,VendorA,F,overweight,0.78,49.2,54.2
+Hospital B,VendorA,M,normal,0.93,54.9,56.2
+Hospital B,VendorA,M,obese,0.63,44.5,45.5
+Hospital B,VendorA,M,overweight,0.73,44.2,39.9
+Hospital B,VendorA,M,overweight,0.82,49.0,50.6
+Hospital B,VendorA,M,obese,0.87,45.5,56.2
+Hospital B,VendorA,F,normal,0.93,54.5,58.9
+Hospital B,VendorA,M,obese,0.88,69.3,78.0
+Hospital B,VendorA,F,normal,0.94,80.0,81.4
+Hospital B,VendorA,F,obese,0.9,47.3,50.7
+Hospital B,VendorA,F,obese,0.82,67.2,73.3
+Hospital B,VendorA,F,overweight,0.8,49.2,44.2
+Hospital B,VendorA,F,obese,0.75,64.6,65.1
+Hospital B,VendorA,F,overweight,0.76,53.9,57.2
+Hospital B,VendorA,M,overweight,0.74,50.7,50.0
+Hospital B,VendorA,F,overweight,0.96,55.4,51.4
+Hospital B,VendorA,F,obese,0.82,38.7,28.1
+Hospital B,VendorA,F,overweight,0.69,40.8,40.8
+Hospital B,VendorA,F,normal,0.73,27.2,27.6
+Hospital B,VendorA,M,overweight,0.73,73.5,72.7
+Hospital B,VendorA,F,normal,0.92,72.6,77.4
+Hospital B,VendorA,M,normal,0.78,55.5,60.4
+Hospital B,VendorA,F,obese,0.68,70.4,73.4
+Hospital B,VendorA,F,normal,0.8,56.3,52.3
+Hospital B,VendorA,M,obese,0.73,44.0,46.4
+Hospital B,VendorA,M,normal,0.69,52.4,47.9
+Hospital B,VendorA,M,overweight,0.93,38.4,48.0
+Hospital B,VendorA,F,normal,0.87,54.8,51.8
+Hospital B,VendorA,F,normal,0.92,60.4,56.8
+Hospital B,VendorA,M,overweight,0.72,58.3,58.0
+Hospital B,VendorA,M,normal,0.79,42.7,41.6
+Hospital B,VendorA,M,overweight,0.83,56.3,50.0
+Hospital B,VendorA,M,obese,0.67,41.6,48.2
+Hospital B,VendorA,M,normal,0.73,44.8,49.4
+Hospital B,VendorA,F,obese,0.82,34.5,37.1
+Hospital B,VendorA,M,overweight,0.77,59.2,59.5
+Hospital B,VendorA,F,overweight,0.88,55.6,52.6
+Hospital B,VendorA,F,normal,0.85,59.6,64.2
+Hospital B,VendorA,M,overweight,0.75,71.4,71.4
+Hospital B,VendorA,F,overweight,0.81,73.4,69.6
+Hospital B,VendorA,M,normal,0.83,51.0,46.3
+Hospital B,VendorA,F,overweight,0.82,68.1,69.0
+Hospital B,VendorA,F,normal,0.86,52.3,52.6
+Hospital B,VendorA,M,normal,0.87,50.8,58.6
+Hospital B,VendorA,M,normal,0.62,57.5,54.9
+Hospital B,VendorA,F,obese,0.66,56.2,53.3
+Hospital B,VendorA,M,overweight,0.59,55.7,54.3
+Hospital B,VendorA,M,overweight,0.88,52.2,47.5
+Hospital B,VendorA,F,normal,0.77,60.1,58.2
+Hospital B,VendorA,F,obese,0.95,34.9,36.3
+Hospital B,VendorA,M,overweight,0.87,66.0,63.1
+Hospital B,VendorA,F,overweight,0.74,48.8,51.3
+Hospital B,VendorA,M,normal,0.91,50.8,55.6
+Hospital B,VendorA,M,normal,0.71,49.1,51.6
+Hospital B,VendorA,M,normal,0.76,42.4,43.9
+Hospital B,VendorA,M,normal,0.66,64.4,70.6
+Hospital B,VendorA,M,normal,0.86,48.3,54.8
+Hospital B,VendorA,F,normal,0.63,50.5,44.2
+Hospital B,VendorA,M,obese,0.94,62.7,59.6
+Hospital B,VendorA,M,overweight,0.94,65.6,63.4
+Hospital B,VendorA,M,normal,0.97,52.8,51.3
+Hospital B,VendorA,F,overweight,0.76,54.9,51.1
+Hospital B,VendorA,M,obese,0.83,59.6,62.6
+Hospital B,VendorA,M,normal,0.7,56.9,66.1
+Hospital B,VendorA,F,normal,0.87,59.9,56.6
+Hospital B,VendorA,M,normal,0.66,47.9,52.1
+Hospital B,VendorA,F,overweight,0.76,54.7,57.9
+Hospital B,VendorA,F,normal,0.63,45.9,38.1
+Hospital B,VendorA,F,normal,0.84,66.8,71.0
+Hospital B,VendorA,F,overweight,0.72,61.9,67.4
+Hospital B,VendorA,M,obese,0.73,60.3,74.4
+Hospital B,VendorA,F,obese,0.8,57.6,51.6
+Hospital B,VendorA,M,normal,0.78,49.7,57.4
+Hospital B,VendorA,F,normal,0.74,40.7,42.3
+Hospital B,VendorA,F,normal,0.67,47.0,52.3
+Hospital B,VendorA,F,overweight,0.93,60.8,57.1
+Hospital B,VendorA,M,normal,0.84,46.0,43.4
+Hospital B,VendorA,F,overweight,0.85,70.9,74.5
+Hospital B,VendorA,F,normal,0.8,58.0,51.7
+Hospital B,VendorA,F,overweight,0.83,47.5,41.5
+Hospital B,VendorA,F,obese,0.81,58.4,63.1
+Hospital B,VendorA,M,overweight,0.8,77.5,77.8
+Hospital B,VendorA,F,obese,0.89,58.0,53.8
+Hospital B,VendorA,M,normal,0.69,77.4,76.1
+Hospital B,VendorA,F,normal,0.74,54.2,51.7
+Hospital B,VendorA,M,normal,0.59,47.5,44.8
+Hospital B,VendorA,M,overweight,0.94,59.5,57.1
+Hospital B,VendorA,M,normal,0.76,43.0,41.1
+Hospital B,VendorA,F,overweight,0.74,38.9,32.1
+Hospital B,VendorA,F,overweight,0.79,36.2,30.6
+Hospital B,VendorA,F,normal,0.73,69.5,70.9
+Hospital B,VendorA,F,obese,0.79,53.3,45.8
+Hospital B,VendorA,F,obese,0.83,33.6,24.5
+Hospital B,VendorA,F,normal,0.75,65.7,65.9
+Hospital B,VendorA,M,normal,0.68,39.7,42.1
+Hospital B,VendorA,F,overweight,0.79,47.0,49.2
+Hospital B,VendorA,M,overweight,0.84,69.3,67.4
+Hospital B,VendorA,F,overweight,0.88,45.0,46.3
+Hospital B,VendorA,F,obese,0.73,66.8,70.0
+Hospital B,VendorA,M,normal,0.6,48.6,50.7
+Hospital B,VendorA,M,normal,0.74,57.5,58.1
+Hospital B,VendorA,F,normal,0.87,66.0,63.5
+Hospital B,VendorA,M,overweight,0.75,56.8,57.9
+Hospital B,VendorA,M,normal,0.82,56.0,55.9
+Hospital B,VendorA,M,normal,0.81,58.6,63.2
+Hospital B,VendorA,F,normal,0.72,40.8,40.4
+Hospital B,VendorA,M,normal,0.94,57.1,57.8
+Hospital B,VendorA,M,normal,1.0,56.1,53.0
+Hospital B,VendorA,M,normal,0.75,72.6,75.5
+Hospital B,VendorA,F,normal,0.78,52.6,55.3
+Hospital B,VendorA,F,normal,0.82,64.6,63.2
+Hospital B,VendorA,M,normal,0.85,59.0,61.3
+Hospital B,VendorA,M,normal,0.78,38.9,39.3
+Hospital B,VendorA,F,overweight,0.65,48.8,46.0
+Hospital B,VendorA,F,overweight,0.95,55.5,50.8
+Hospital B,VendorA,F,overweight,0.78,60.2,61.1
+Hospital B,VendorA,M,overweight,0.79,48.6,45.3
+Hospital B,VendorA,F,normal,0.98,50.5,58.6
+Hospital B,VendorA,F,normal,0.83,61.1,66.0
+Hospital B,VendorA,M,normal,0.8,61.8,62.8
+Hospital B,VendorA,M,obese,0.79,50.3,48.1
+Hospital B,VendorA,M,obese,0.88,51.5,66.6
+Hospital B,VendorA,F,normal,0.83,62.4,52.3
+Hospital B,VendorA,F,normal,0.84,47.3,46.2
+Hospital B,VendorA,F,normal,0.89,59.5,55.7
+Hospital B,VendorA,F,obese,0.81,60.1,64.8
+Hospital B,VendorA,F,overweight,0.78,35.3,27.9
+Hospital B,VendorA,M,overweight,0.61,71.6,74.7
+Hospital B,VendorA,M,overweight,1.0,69.7,63.8
+Hospital B,VendorA,F,normal,0.79,63.4,65.3
+Hospital B,VendorA,F,overweight,0.77,66.4,69.4
+Hospital B,VendorA,M,overweight,0.83,56.0,52.2
+Hospital B,VendorA,F,overweight,0.8,65.6,64.4
+Hospital B,VendorA,F,normal,0.89,47.5,45.1
+Hospital B,VendorA,F,obese,0.72,40.3,27.1
+Hospital B,VendorA,M,obese,0.75,55.9,50.2
+Hospital B,VendorA,F,overweight,0.73,58.2,54.8
+Hospital B,VendorA,M,obese,0.9,54.5,53.2
+Hospital B,VendorA,F,overweight,0.78,49.5,44.1
+Hospital B,VendorA,F,obese,0.94,48.2,40.7
+Hospital B,VendorA,M,normal,0.91,48.7,52.4
+Hospital B,VendorA,F,obese,0.68,54.1,63.6
+Hospital B,VendorA,M,obese,0.72,37.6,42.7
+Hospital B,VendorA,M,normal,0.73,55.4,56.0
+Hospital B,VendorA,M,normal,0.76,51.6,53.8
+Hospital B,VendorA,M,overweight,0.82,63.1,59.0
+Hospital B,VendorA,M,normal,0.69,43.0,47.6
+Hospital B,VendorA,F,overweight,0.79,55.1,61.3
+Hospital B,VendorA,M,overweight,0.78,52.1,50.2
+Hospital B,VendorA,M,overweight,0.76,50.9,54.0
+Hospital B,VendorA,F,overweight,0.74,59.2,60.2
+Hospital B,VendorA,F,normal,0.87,59.7,57.4
+Hospital B,VendorA,F,normal,0.71,65.3,69.8
+Hospital B,VendorA,M,overweight,0.79,71.9,71.0
+Hospital B,VendorA,M,overweight,0.66,68.6,72.1
+Hospital B,VendorA,F,overweight,0.93,45.2,46.1
+Hospital B,VendorA,F,normal,0.76,26.1,23.3
+Hospital B,VendorA,M,normal,0.93,50.4,52.1
+Hospital B,VendorA,M,overweight,0.73,53.8,46.2
+Hospital B,VendorA,M,normal,0.87,63.3,66.6
+Hospital B,VendorA,F,normal,0.62,60.8,63.2
+Hospital B,VendorA,F,normal,0.91,61.7,65.6
+Hospital B,VendorA,M,normal,0.82,48.0,47.0
+Hospital B,VendorA,M,obese,0.69,43.3,42.9
+Hospital B,VendorA,F,overweight,0.68,56.4,58.3
+Hospital B,VendorA,F,overweight,0.78,77.9,82.1
+Hospital B,VendorA,F,overweight,0.81,51.0,57.1
+Hospital B,VendorA,M,overweight,0.68,40.7,42.1
+Hospital B,VendorA,F,normal,0.87,61.1,67.6
+Hospital B,VendorA,M,overweight,0.86,54.6,53.3
+Hospital B,VendorA,M,normal,0.84,55.2,49.7
+Hospital B,VendorA,M,normal,0.89,64.6,64.2
+Hospital B,VendorA,M,normal,0.61,53.5,49.6
+Hospital B,VendorA,F,overweight,0.94,32.5,32.2
+Hospital B,VendorA,M,normal,0.72,45.6,44.8
+Hospital B,VendorA,F,overweight,0.76,53.1,52.6
+Hospital B,VendorA,M,normal,0.76,64.8,64.0
+Hospital B,VendorA,F,normal,0.87,49.2,44.1
+Hospital B,VendorA,M,overweight,0.84,60.6,60.2
+Hospital B,VendorA,F,overweight,0.77,66.7,67.1
+Hospital B,VendorA,F,overweight,0.86,70.5,73.8
+Hospital B,VendorA,M,normal,0.74,47.2,54.0
+Hospital B,VendorA,F,normal,0.65,55.7,53.8
+Hospital B,VendorA,F,normal,0.84,56.7,49.3
+Hospital B,VendorA,F,normal,0.84,52.4,47.6
+Hospital B,VendorA,M,obese,0.89,71.7,67.6
+Hospital B,VendorA,M,overweight,0.76,51.2,49.5
+Hospital B,VendorA,M,normal,0.98,66.2,72.1
+Hospital B,VendorA,F,normal,0.68,49.4,51.2
+Hospital B,VendorA,M,normal,0.99,63.0,59.3
+Hospital B,VendorA,F,overweight,0.88,70.5,67.7
+Hospital B,VendorA,F,normal,0.77,70.3,66.5
+Hospital B,VendorA,F,normal,0.69,51.9,63.7
+Hospital B,VendorA,M,normal,0.7,52.3,48.6
+Hospital B,VendorA,M,overweight,0.83,60.7,58.0
+Hospital B,VendorA,F,obese,0.67,67.4,65.9
+Hospital B,VendorA,F,normal,0.75,53.4,51.1
+Hospital B,VendorA,F,overweight,0.83,64.9,61.5
+Hospital B,VendorA,F,normal,0.9,39.1,39.8
+Hospital B,VendorA,F,normal,0.86,59.1,57.1
+Hospital B,VendorA,F,normal,0.89,62.0,59.8
+Hospital B,VendorA,F,obese,0.84,43.2,46.7
+Hospital B,VendorA,M,normal,0.73,54.6,60.2
+Hospital B,VendorA,F,obese,0.8,65.7,62.8
+Hospital B,VendorA,F,normal,0.76,39.1,41.0
+Hospital B,VendorA,F,overweight,0.68,49.4,49.0
+Hospital B,VendorA,F,overweight,0.75,39.0,37.8
+Hospital B,VendorA,M,obese,0.67,76.5,85.0
+Hospital B,VendorA,F,normal,0.68,38.2,41.5
+Hospital B,VendorA,M,obese,0.97,36.7,31.5
+Hospital B,VendorA,M,normal,0.7,62.5,63.5
+Hospital B,VendorA,F,normal,0.99,61.0,62.0
+Hospital B,VendorA,M,normal,0.81,43.8,42.6
+Hospital B,VendorA,M,overweight,0.82,63.5,56.3
+Hospital B,VendorA,M,obese,0.78,67.1,69.9
+Hospital B,VendorA,F,obese,0.84,48.2,48.3
+Hospital B,VendorA,F,overweight,0.85,63.8,67.8
+Hospital B,VendorA,M,normal,0.68,76.9,73.5
+Hospital B,VendorA,M,normal,0.82,53.1,49.3
+Hospital B,VendorA,F,normal,0.75,35.0,39.1
+Hospital B,VendorA,M,overweight,0.76,50.7,53.0
+Hospital B,VendorA,F,normal,0.78,80.0,79.9
+Hospital B,VendorA,M,overweight,0.83,28.9,26.0
+Hospital B,VendorA,M,normal,1.0,58.1,63.5
+Hospital B,VendorA,M,normal,0.91,48.2,48.1
+Hospital B,VendorA,M,normal,0.73,65.9,73.3
+Hospital B,VendorA,M,normal,0.76,52.9,54.5
+Hospital B,VendorA,F,normal,0.69,56.8,60.6
+Hospital B,VendorA,M,overweight,0.83,48.1,48.5
+Hospital B,VendorA,M,overweight,0.6,50.2,47.9
+Hospital B,VendorA,F,normal,0.71,66.1,56.6
+Hospital B,VendorA,M,obese,0.8,72.8,59.3
+Hospital B,VendorA,F,overweight,1.0,68.4,75.0
+Hospital B,VendorA,F,obese,0.83,47.4,42.6
+Hospital B,VendorA,M,normal,0.94,47.7,56.2
+Hospital B,VendorA,M,obese,0.99,53.7,52.5
+Hospital B,VendorA,F,overweight,0.8,56.5,64.7
+Hospital B,VendorA,M,normal,0.89,42.3,40.2
+Hospital B,VendorA,F,overweight,0.72,47.4,49.4
+Hospital B,VendorA,F,overweight,0.88,47.5,50.5
+Hospital B,VendorA,F,overweight,0.75,47.7,47.3
+Hospital B,VendorA,F,obese,0.85,44.8,29.0
+Hospital B,VendorA,M,overweight,0.72,58.8,59.3
+Hospital B,VendorA,F,normal,0.76,41.0,48.2
+Hospital B,VendorA,F,normal,1.0,41.4,36.3
+Hospital B,VendorA,M,normal,0.76,65.2,64.7
+Hospital B,VendorA,F,normal,0.82,49.1,59.5
+Hospital B,VendorA,M,obese,0.83,45.6,36.1
+Hospital B,VendorA,M,normal,0.83,49.8,53.0
+Hospital C,VendorB,M,obese,0.66,70.1,81.2
+Hospital C,VendorB,M,normal,0.62,71.2,67.8
+Hospital C,VendorB,F,overweight,0.69,40.9,22.1
+Hospital C,VendorB,M,normal,0.7,51.9,47.0
+Hospital C,VendorB,M,normal,0.6,48.3,45.1
+Hospital C,VendorB,M,obese,0.54,67.9,58.4
+Hospital C,VendorB,M,normal,0.61,74.7,74.0
+Hospital C,VendorB,M,normal,0.57,50.7,45.4
+Hospital C,VendorB,M,overweight,0.73,49.5,33.9
+Hospital C,VendorB,M,obese,0.59,44.3,26.5
+Hospital C,VendorB,F,overweight,0.58,78.3,69.6
+Hospital C,VendorB,F,overweight,0.6,65.0,55.1
+Hospital C,VendorB,F,overweight,0.73,55.6,55.3
+Hospital C,VendorB,M,normal,0.52,58.7,57.2
+Hospital C,VendorB,M,overweight,0.58,54.6,37.2
+Hospital C,VendorB,M,normal,0.62,50.0,46.6
+Hospital C,VendorB,M,normal,0.81,50.2,55.0
+Hospital C,VendorB,M,obese,0.56,57.1,70.1
+Hospital C,VendorB,M,normal,0.58,52.2,45.0
+Hospital C,VendorB,F,normal,0.5,47.9,37.4
+Hospital C,VendorB,M,obese,0.76,48.9,30.0
+Hospital C,VendorB,M,obese,0.66,63.1,60.2
+Hospital C,VendorB,M,normal,0.64,76.5,72.8
+Hospital C,VendorB,F,normal,0.69,48.7,37.5
+Hospital C,VendorB,M,overweight,0.61,55.5,46.9
+Hospital C,VendorB,M,overweight,0.57,64.6,66.6
+Hospital C,VendorB,F,obese,0.45,47.9,53.3
+Hospital C,VendorB,F,overweight,0.6,69.9,69.3
+Hospital C,VendorB,M,overweight,0.53,64.3,58.1
+Hospital C,VendorB,F,normal,0.74,63.2,47.9
+Hospital C,VendorB,F,normal,0.55,53.4,52.1
+Hospital C,VendorB,F,overweight,0.52,71.8,66.5
+Hospital C,VendorB,M,obese,0.51,51.9,51.4
+Hospital C,VendorB,F,overweight,0.66,59.8,51.1
+Hospital C,VendorB,M,overweight,0.78,57.7,47.9
+Hospital C,VendorB,F,obese,0.7,67.5,70.7
+Hospital C,VendorB,M,normal,0.38,32.8,36.4
+Hospital C,VendorB,M,normal,0.62,38.8,36.8
+Hospital C,VendorB,F,normal,0.63,68.0,66.0
+Hospital C,VendorB,M,normal,0.84,36.4,26.5
+Hospital C,VendorB,M,overweight,0.65,57.2,60.9
+Hospital C,VendorB,M,normal,0.46,37.0,32.9
+Hospital C,VendorB,F,obese,0.54,62.7,55.9
+Hospital C,VendorB,F,normal,0.48,40.3,41.7
+Hospital C,VendorB,M,normal,0.68,68.8,57.6
+Hospital C,VendorB,F,obese,0.7,38.8,14.0
+Hospital C,VendorB,F,overweight,0.75,53.6,49.5
+Hospital C,VendorB,F,obese,0.71,64.4,56.0
+Hospital C,VendorB,M,obese,0.5,73.6,61.3
+Hospital C,VendorB,M,obese,0.54,55.8,35.6
+Hospital C,VendorB,F,normal,0.61,57.4,39.5
+Hospital C,VendorB,F,overweight,0.59,40.7,25.8
+Hospital C,VendorB,M,obese,0.62,45.6,32.4
+Hospital C,VendorB,M,normal,0.81,60.5,64.5
+Hospital C,VendorB,M,normal,0.54,48.2,43.5
+Hospital C,VendorB,M,normal,0.57,36.2,32.8
+Hospital C,VendorB,M,obese,0.56,50.2,67.5
+Hospital C,VendorB,M,normal,0.51,58.4,48.9
+Hospital C,VendorB,M,normal,0.47,42.8,29.0
+Hospital C,VendorB,M,normal,0.53,64.9,69.2
+Hospital C,VendorB,F,overweight,0.46,62.0,58.5
+Hospital C,VendorB,F,overweight,0.71,42.9,37.3
+Hospital C,VendorB,F,normal,0.47,59.5,53.5
+Hospital C,VendorB,M,overweight,0.51,31.0,33.0
+Hospital C,VendorB,F,overweight,0.44,37.9,29.0
+Hospital C,VendorB,F,normal,0.62,61.9,61.3
+Hospital C,VendorB,F,overweight,0.5,49.8,38.2
+Hospital C,VendorB,M,normal,0.71,43.3,27.6
+Hospital C,VendorB,F,normal,0.48,60.0,54.5
+Hospital C,VendorB,M,obese,0.65,57.7,54.0
+Hospital C,VendorB,M,normal,0.34,61.4,57.1
+Hospital C,VendorB,M,normal,0.52,60.0,48.2
+Hospital C,VendorB,F,overweight,0.52,65.8,52.6
+Hospital C,VendorB,F,overweight,0.57,57.7,50.3
+Hospital C,VendorB,M,overweight,0.48,66.5,67.4
+Hospital C,VendorB,F,normal,0.64,78.1,76.3
+Hospital C,VendorB,M,normal,0.51,46.5,42.5
+Hospital C,VendorB,M,overweight,0.58,59.1,56.0
+Hospital C,VendorB,M,obese,0.65,50.5,46.2
+Hospital C,VendorB,M,obese,0.61,68.3,60.7
+Hospital C,VendorB,F,normal,0.7,67.5,61.6
+Hospital C,VendorB,F,obese,0.56,60.7,69.3
+Hospital C,VendorB,M,normal,0.52,73.3,73.6
+Hospital C,VendorB,F,obese,0.65,61.4,57.3
+Hospital C,VendorB,M,normal,0.59,34.2,29.9
+Hospital C,VendorB,F,normal,0.54,53.0,39.4
+Hospital C,VendorB,M,normal,0.64,59.9,53.2
+Hospital C,VendorB,M,overweight,0.65,61.5,60.5
+Hospital C,VendorB,F,normal,0.67,57.2,46.1
+Hospital C,VendorB,M,normal,0.69,76.2,63.5
+Hospital C,VendorB,F,normal,0.52,49.9,33.7
+Hospital C,VendorB,M,overweight,0.58,69.4,64.9
+Hospital C,VendorB,F,overweight,0.54,60.5,53.9
+Hospital C,VendorB,F,normal,0.58,55.2,50.6
+Hospital C,VendorB,M,normal,0.47,57.7,65.1
+Hospital C,VendorB,M,overweight,0.61,70.1,70.2
+Hospital C,VendorB,F,normal,0.7,64.6,61.5
+Hospital C,VendorB,M,obese,0.64,37.4,47.4
+Hospital C,VendorB,F,overweight,0.49,70.8,65.1
+Hospital C,VendorB,F,obese,0.56,30.6,32.2
+Hospital C,VendorB,F,normal,0.63,56.6,50.5
+Hospital C,VendorB,M,overweight,0.76,57.8,54.5
+Hospital C,VendorB,F,normal,0.55,66.9,53.8
+Hospital C,VendorB,F,overweight,0.6,53.4,45.0
+Hospital C,VendorB,M,normal,0.55,38.6,27.4
+Hospital C,VendorB,F,normal,0.51,54.3,36.7
+Hospital C,VendorB,M,obese,0.61,46.8,36.6
+Hospital C,VendorB,F,normal,0.65,58.5,42.3
+Hospital C,VendorB,F,normal,0.58,40.0,23.3
+Hospital C,VendorB,M,normal,0.71,51.6,52.0
+Hospital C,VendorB,M,obese,0.57,52.3,59.1
+Hospital C,VendorB,M,overweight,0.57,80.0,83.4
+Hospital C,VendorB,F,obese,0.65,56.8,44.4
+Hospital C,VendorB,M,overweight,0.71,62.9,54.9
+Hospital C,VendorB,M,overweight,0.58,51.1,36.1
+Hospital C,VendorB,F,normal,0.72,67.2,55.8
+Hospital C,VendorB,F,obese,0.7,51.6,61.9
+Hospital C,VendorB,M,normal,0.6,60.3,50.4
+Hospital C,VendorB,M,overweight,0.75,51.5,38.7
+Hospital C,VendorB,M,obese,0.69,59.6,55.0
+Hospital C,VendorB,M,overweight,0.69,63.8,49.5
+Hospital C,VendorB,F,overweight,0.68,52.6,52.9
+Hospital C,VendorB,F,overweight,0.39,80.0,65.0
+Hospital C,VendorB,M,overweight,0.56,51.4,46.8
+Hospital C,VendorB,M,normal,0.81,50.0,37.4
+Hospital C,VendorB,F,obese,0.55,46.0,48.6
+Hospital C,VendorB,M,normal,0.71,55.3,51.2
+Hospital C,VendorB,F,obese,0.45,64.3,63.9
+Hospital C,VendorB,F,overweight,0.66,52.9,55.2
+Hospital C,VendorB,F,overweight,0.52,50.0,50.6
+Hospital C,VendorB,F,normal,0.57,46.2,44.9
+Hospital C,VendorB,F,normal,0.5,61.5,61.2
+Hospital C,VendorB,F,obese,0.62,54.5,56.8
+Hospital C,VendorB,M,normal,0.55,53.0,52.6
+Hospital C,VendorB,M,overweight,0.62,53.5,56.5
+Hospital C,VendorB,M,normal,0.58,50.1,41.3
+Hospital C,VendorB,M,normal,0.65,50.7,45.7
+Hospital C,VendorB,M,obese,0.53,45.9,34.1
+Hospital C,VendorB,M,normal,0.59,57.8,57.2
+Hospital C,VendorB,M,normal,0.37,49.1,38.9
+Hospital C,VendorB,F,obese,0.64,63.3,50.8
+Hospital C,VendorB,F,obese,0.56,57.7,56.4
+Hospital C,VendorB,M,normal,0.65,37.1,25.1
+Hospital C,VendorB,F,obese,0.64,71.5,66.2
+Hospital C,VendorB,F,overweight,0.72,50.6,48.3
+Hospital C,VendorB,F,normal,0.45,64.2,54.0
+Hospital C,VendorB,M,normal,0.53,52.9,57.6
+Hospital C,VendorB,F,normal,0.43,57.1,55.7
+Hospital C,VendorB,F,overweight,0.56,65.0,63.2
+Hospital C,VendorB,F,normal,0.64,50.9,44.8
+Hospital C,VendorB,M,normal,0.62,42.8,39.7
+Hospital C,VendorB,F,overweight,0.63,46.5,52.5
+Hospital C,VendorB,M,normal,0.7,70.0,63.0
+Hospital C,VendorB,M,overweight,0.57,53.1,51.0
+Hospital C,VendorB,F,normal,0.56,39.6,33.7
+Hospital C,VendorB,M,overweight,0.7,55.5,41.0
+Hospital C,VendorB,M,normal,0.7,43.7,27.8
+Hospital C,VendorB,F,obese,0.4,40.6,24.9
+Hospital C,VendorB,F,normal,0.63,62.8,50.8
+Hospital C,VendorB,F,obese,0.68,65.8,67.1
+Hospital C,VendorB,M,normal,0.56,52.5,43.6
+Hospital C,VendorB,M,normal,0.58,42.4,38.7
+Hospital C,VendorB,M,normal,0.64,33.1,25.4
+Hospital C,VendorB,M,overweight,0.48,58.3,53.2
+Hospital C,VendorB,F,normal,0.53,64.1,58.9
+Hospital C,VendorB,M,normal,0.55,41.1,21.5
+Hospital C,VendorB,M,normal,0.54,74.0,64.1
+Hospital C,VendorB,M,normal,0.7,23.1,5.0
+Hospital C,VendorB,M,normal,0.69,43.7,37.0
+Hospital C,VendorB,F,obese,0.53,69.9,71.9
+Hospital C,VendorB,M,obese,0.81,69.6,55.1
+Hospital C,VendorB,F,normal,0.44,37.0,30.9
+Hospital C,VendorB,F,obese,0.62,65.5,65.9
+Hospital C,VendorB,F,normal,0.53,70.9,59.8
+Hospital C,VendorB,F,normal,0.51,64.7,63.7
+Hospital C,VendorB,M,normal,0.57,55.9,44.8
+Hospital C,VendorB,M,normal,0.77,57.2,59.3
+Hospital C,VendorB,F,overweight,0.66,38.2,34.0
+Hospital C,VendorB,F,overweight,0.56,55.4,42.2
+Hospital C,VendorB,M,normal,0.53,53.9,42.3
+Hospital C,VendorB,F,overweight,0.59,43.0,44.1
+Hospital C,VendorB,F,normal,0.51,42.9,23.7
+Hospital C,VendorB,M,obese,0.75,47.6,35.0
+Hospital C,VendorB,M,overweight,0.49,51.9,44.6
+Hospital C,VendorB,M,normal,0.44,67.3,64.5
+Hospital C,VendorB,F,obese,0.64,57.1,41.5
+Hospital C,VendorB,M,obese,0.88,61.5,43.3
+Hospital C,VendorB,M,obese,0.58,68.3,72.9
+Hospital C,VendorB,M,obese,0.55,42.2,36.9
+Hospital C,VendorB,F,normal,0.61,55.2,41.3
+Hospital C,VendorB,F,overweight,0.58,50.4,54.1
+Hospital C,VendorB,M,normal,0.6,47.0,36.4
+Hospital C,VendorB,F,normal,0.68,63.6,55.8
+Hospital C,VendorB,M,overweight,0.68,54.3,47.9
+Hospital C,VendorB,M,obese,0.5,73.3,71.8
+Hospital C,VendorB,M,normal,0.57,50.2,47.1
+Hospital C,VendorB,M,overweight,0.71,70.7,66.1
+Hospital C,VendorB,M,normal,0.41,43.6,38.7
+Hospital C,VendorB,F,normal,0.5,63.3,58.8
+Hospital C,VendorB,F,normal,0.62,49.0,47.7
+Hospital C,VendorB,F,normal,0.59,63.9,63.2
+Hospital C,VendorB,M,overweight,0.78,64.3,52.2
+Hospital C,VendorB,M,normal,0.56,68.5,61.6
+Hospital C,VendorB,M,obese,0.74,50.0,53.6
+Hospital C,VendorB,F,normal,0.6,61.5,54.0
+Hospital C,VendorB,M,obese,0.53,47.2,47.6
+Hospital C,VendorB,M,obese,0.77,47.9,34.9
+Hospital C,VendorB,F,obese,0.54,54.5,44.1
+Hospital C,VendorB,M,obese,0.7,32.8,21.7
+Hospital C,VendorB,F,normal,0.68,61.9,56.5
+Hospital C,VendorB,M,obese,0.69,45.9,53.8
+Hospital C,VendorB,M,normal,0.61,59.7,56.9
+Hospital C,VendorB,F,obese,0.65,44.4,38.4
+Hospital C,VendorB,M,obese,0.66,56.0,54.3
+Hospital C,VendorB,M,obese,0.57,41.7,40.3
+Hospital C,VendorB,F,normal,0.58,64.5,45.8
+Hospital C,VendorB,M,normal,0.54,60.2,63.2
+Hospital C,VendorB,F,normal,0.6,53.1,54.7
+Hospital C,VendorB,F,overweight,0.78,53.2,53.7
+Hospital C,VendorB,F,obese,0.67,41.4,35.4
+Hospital C,VendorB,F,normal,0.62,50.4,37.6
+Hospital C,VendorB,M,normal,0.49,73.0,67.6
+Hospital C,VendorB,F,overweight,0.57,57.5,61.4
+Hospital C,VendorB,M,normal,0.49,70.9,65.3
+Hospital C,VendorB,M,overweight,0.56,71.9,61.6
+Hospital C,VendorB,M,normal,0.61,23.1,10.5
+Hospital C,VendorB,M,normal,0.48,59.9,51.7
+Hospital C,VendorB,F,obese,0.52,60.2,54.9
+Hospital C,VendorB,M,overweight,0.64,69.3,57.8
+Hospital C,VendorB,F,normal,0.59,57.0,44.1
+Hospital C,VendorB,F,obese,0.55,28.3,27.6
+Hospital C,VendorB,M,normal,0.67,60.5,48.2
+Hospital C,VendorB,M,overweight,0.67,78.3,77.7
+Hospital C,VendorB,F,overweight,0.36,49.7,40.6
+Hospital C,VendorB,F,obese,0.56,45.5,50.2
+Hospital C,VendorB,M,normal,0.79,58.0,47.2
+Hospital C,VendorB,M,normal,0.59,58.1,48.8
+Hospital C,VendorB,M,normal,0.44,41.5,44.4
+Hospital C,VendorB,F,obese,0.46,72.1,68.0
+Hospital C,VendorB,M,normal,0.49,80.0,76.1
+Hospital C,VendorB,F,normal,0.68,53.7,59.6
+Hospital C,VendorB,M,obese,0.66,42.0,24.2
+Hospital C,VendorB,F,obese,0.58,48.0,55.9
+Hospital C,VendorB,M,normal,0.52,63.0,52.9
+Hospital C,VendorB,F,normal,0.48,26.6,16.6
+Hospital C,VendorB,F,normal,0.68,55.6,46.0
+Hospital C,VendorB,F,overweight,0.7,42.7,40.3
+Hospital C,VendorB,M,normal,0.46,36.5,32.0
+Hospital C,VendorB,M,overweight,0.85,48.3,39.8
+Hospital C,VendorB,M,normal,0.7,61.6,51.7
+Hospital C,VendorB,F,obese,0.64,51.2,36.8
+Hospital C,VendorB,F,obese,0.23,55.7,51.5
+Hospital C,VendorB,M,normal,0.71,75.8,72.0
+Hospital C,VendorB,F,normal,0.62,52.8,45.8
+Hospital C,VendorB,M,overweight,0.71,42.8,42.5
+Hospital C,VendorB,F,overweight,0.54,55.0,64.9
+Hospital C,VendorB,F,normal,0.45,50.5,55.2
+Hospital C,VendorB,M,obese,0.55,66.7,72.8
+Hospital C,VendorB,F,overweight,0.78,44.0,37.0
+Hospital C,VendorB,M,overweight,0.6,43.0,32.3
+Hospital C,VendorB,M,normal,0.61,48.2,43.1
+Hospital C,VendorB,F,overweight,0.53,56.7,50.9
+Hospital C,VendorB,M,normal,0.65,65.0,60.0
+Hospital C,VendorB,M,obese,0.84,65.8,74.0
+Hospital C,VendorB,M,overweight,0.56,71.3,65.9
+Hospital C,VendorB,M,obese,0.55,59.7,60.1
+Hospital C,VendorB,F,normal,0.42,46.3,44.9
+Hospital C,VendorB,M,normal,0.63,56.4,47.5
+Hospital C,VendorB,M,overweight,0.62,73.1,70.7
+Hospital C,VendorB,M,obese,0.42,45.2,37.7
+Hospital C,VendorB,F,overweight,0.64,48.5,38.7
+Hospital C,VendorB,F,normal,0.5,41.6,34.2
+Hospital C,VendorB,F,overweight,0.74,52.0,55.2
+Hospital C,VendorB,F,normal,0.68,47.4,39.5
+Hospital C,VendorB,M,overweight,0.6,45.6,38.0
+Hospital C,VendorB,M,normal,0.47,49.5,41.3
+Hospital C,VendorB,M,normal,0.6,57.7,51.0
+Hospital C,VendorB,F,obese,0.52,68.6,67.5
+Hospital C,VendorB,M,normal,0.78,56.6,56.1
+Hospital C,VendorB,F,normal,0.69,56.6,56.6
+Hospital C,VendorB,M,overweight,0.63,55.2,51.2
+Hospital C,VendorB,M,obese,0.54,52.9,47.8
+Hospital C,VendorB,F,overweight,0.62,57.5,57.5
+Hospital C,VendorB,M,overweight,0.55,58.0,49.7
+Hospital C,VendorB,M,overweight,0.81,48.4,39.5
+Hospital C,VendorB,F,obese,0.65,53.4,46.7
+Hospital C,VendorB,F,obese,0.49,50.0,48.3
+Hospital C,VendorB,M,normal,0.48,61.5,48.6
+Hospital C,VendorB,F,obese,0.74,57.5,63.9
+Hospital C,VendorB,M,overweight,0.61,59.8,55.4
+Hospital C,VendorB,M,overweight,0.58,80.0,82.8
+Hospital C,VendorB,F,normal,0.41,46.9,43.5
+Hospital C,VendorB,M,normal,0.67,80.0,67.5
+Hospital C,VendorB,F,normal,0.46,66.6,54.6
+Hospital C,VendorB,M,normal,0.65,66.8,63.0
+Hospital C,VendorB,M,overweight,0.64,57.1,57.7
+Hospital C,VendorB,F,obese,0.68,67.2,55.1
+Hospital C,VendorB,M,overweight,0.63,66.3,51.7
+Hospital C,VendorB,F,normal,0.61,64.9,59.9
+Hospital C,VendorB,F,normal,0.4,29.0,22.7

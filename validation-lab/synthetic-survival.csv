@@ -1,0 +1,1601 @@
+site,ct_protocol,sex,age_group,months,death,risk_score
+Hospital A (reference),standard,F,65-75,28.8,1,-0.2399
+Hospital A (reference),standard,F,<65,35.4,0,-0.5114
+Hospital A (reference),standard,F,>75,32.3,1,-0.1914
+Hospital A (reference),standard,M,<65,0.7,1,-1.3528
+Hospital A (reference),standard,M,65-75,10.9,1,0.6657
+Hospital A (reference),standard,M,<65,26.1,0,0.3676
+Hospital A (reference),standard,F,>75,38.3,1,0.6675
+Hospital A (reference),standard,F,65-75,7.0,1,0.2145
+Hospital A (reference),standard,M,>75,0.7,1,1.5963
+Hospital A (reference),standard,F,65-75,6.4,1,-1.125
+Hospital A (reference),standard,M,<65,1.2,1,1.5691
+Hospital A (reference),standard,M,<65,22.2,1,0.4006
+Hospital A (reference),standard,F,65-75,51.0,0,-0.4729
+Hospital A (reference),standard,F,<65,3.0,1,1.1374
+Hospital A (reference),standard,M,<65,30.2,0,0.7376
+Hospital A (reference),standard,M,<65,5.7,1,-2.194
+Hospital A (reference),standard,F,65-75,15.1,1,1.1258
+Hospital A (reference),standard,F,<65,16.6,1,-0.7535
+Hospital A (reference),standard,M,<65,2.0,1,0.6126
+Hospital A (reference),standard,M,65-75,37.0,0,-0.4915
+Hospital A (reference),standard,M,<65,30.3,0,0.1537
+Hospital A (reference),standard,M,>75,47.0,1,0.1684
+Hospital A (reference),standard,F,<65,16.1,1,0.1503
+Hospital A (reference),standard,F,65-75,12.7,0,-1.9627
+Hospital A (reference),standard,M,65-75,58.4,0,-0.6505
+Hospital A (reference),standard,F,<65,41.6,0,-0.804
+Hospital A (reference),standard,M,>75,51.9,0,-1.7655
+Hospital A (reference),standard,F,65-75,49.1,1,0.4379
+Hospital A (reference),standard,F,65-75,28.4,1,-0.0443
+Hospital A (reference),standard,M,>75,12.2,1,0.589
+Hospital A (reference),standard,M,>75,31.2,0,-0.8859
+Hospital A (reference),standard,M,65-75,39.2,0,0.1351
+Hospital A (reference),standard,F,>75,7.4,1,-1.0896
+Hospital A (reference),standard,M,>75,52.3,0,-0.1018
+Hospital A (reference),standard,M,65-75,5.4,1,0.506
+Hospital A (reference),standard,M,>75,22.2,1,0.3371
+Hospital A (reference),standard,F,>75,7.7,0,0.5728
+Hospital A (reference),standard,F,65-75,8.2,1,0.2723
+Hospital A (reference),standard,F,<65,11.4,1,0.7111
+Hospital A (reference),standard,M,65-75,7.3,0,-2.1945
+Hospital A (reference),standard,F,>75,22.6,0,-2.3078
+Hospital A (reference),standard,M,<65,8.2,1,-0.555
+Hospital A (reference),standard,F,65-75,35.5,0,1.4806
+Hospital A (reference),standard,F,<65,45.6,0,0.7785
+Hospital A (reference),standard,F,>75,15.1,1,0.3632
+Hospital A (reference),standard,F,65-75,35.4,0,-1.4415
+Hospital A (reference),standard,F,<65,30.7,0,-0.9309
+Hospital A (reference),standard,F,65-75,11.6,1,-0.3392
+Hospital A (reference),standard,M,65-75,19.0,1,0.365
+Hospital A (reference),standard,F,65-75,21.5,1,0.9745
+Hospital A (reference),standard,F,65-75,42.2,1,-1.0005
+Hospital A (reference),standard,M,>75,6.3,0,-0.0432
+Hospital A (reference),standard,M,<65,17.0,1,-0.745
+Hospital A (reference),standard,F,65-75,18.3,0,0.4529
+Hospital A (reference),standard,F,65-75,36.2,0,-1.0558
+Hospital A (reference),standard,F,65-75,2.9,1,0.1287
+Hospital A (reference),standard,F,65-75,24.8,0,-0.6632
+Hospital A (reference),standard,F,65-75,0.3,1,-0.9522
+Hospital A (reference),standard,M,<65,14.2,0,0.0088
+Hospital A (reference),standard,F,65-75,39.8,0,-0.8714
+Hospital A (reference),standard,M,<65,11.1,1,-0.1616
+Hospital A (reference),standard,M,65-75,5.5,1,-0.8331
+Hospital A (reference),standard,M,>75,4.5,1,-0.6798
+Hospital A (reference),standard,F,65-75,34.2,0,-0.3144
+Hospital A (reference),standard,F,<65,8.8,1,1.1393
+Hospital A (reference),standard,F,<65,19.1,1,-0.8591
+Hospital A (reference),standard,F,65-75,3.6,1,0.5881
+Hospital A (reference),standard,M,>75,11.9,1,1.5061
+Hospital A (reference),standard,F,>75,4.2,1,-1.8811
+Hospital A (reference),standard,M,65-75,1.5,1,1.8076
+Hospital A (reference),standard,F,65-75,14.2,1,1.8104
+Hospital A (reference),standard,M,>75,8.3,1,0.7739
+Hospital A (reference),standard,M,65-75,29.3,0,-0.8022
+Hospital A (reference),standard,M,<65,14.8,0,-1.7608
+Hospital A (reference),standard,F,>75,21.0,0,-0.7789
+Hospital A (reference),standard,M,<65,3.0,1,2.1236
+Hospital A (reference),standard,F,65-75,21.3,0,0.5878
+Hospital A (reference),standard,M,<65,14.5,1,1.0609
+Hospital A (reference),standard,F,65-75,44.3,0,0.142
+Hospital A (reference),standard,F,<65,21.9,0,-0.7518
+Hospital A (reference),standard,F,65-75,12.5,1,0.0235
+Hospital A (reference),standard,M,<65,45.5,1,-0.9582
+Hospital A (reference),standard,F,<65,0.1,1,-0.1477
+Hospital A (reference),standard,F,65-75,0.8,1,1.2082
+Hospital A (reference),standard,F,<65,2.0,1,0.1158
+Hospital A (reference),standard,M,<65,2.8,1,1.1384
+Hospital A (reference),standard,F,<65,23.2,0,0.0189
+Hospital A (reference),standard,M,65-75,10.4,1,0.7051
+Hospital A (reference),standard,M,<65,59.8,0,-0.7445
+Hospital A (reference),standard,M,>75,41.1,0,-2.2061
+Hospital A (reference),standard,M,65-75,31.4,1,-0.6751
+Hospital A (reference),standard,M,>75,10.5,0,-0.2698
+Hospital A (reference),standard,M,>75,25.6,1,0.2918
+Hospital A (reference),standard,M,65-75,6.2,1,-0.5148
+Hospital A (reference),standard,F,65-75,17.1,1,1.4752
+Hospital A (reference),standard,F,<65,24.0,1,0.0925
+Hospital A (reference),standard,F,65-75,14.4,0,-0.3251
+Hospital A (reference),standard,F,>75,1.9,1,1.2004
+Hospital A (reference),standard,F,<65,16.2,1,0.2136
+Hospital A (reference),standard,M,>75,10.6,1,-2.6793
+Hospital A (reference),standard,M,65-75,3.4,1,0.7046
+Hospital A (reference),standard,F,<65,24.4,0,-0.4564
+Hospital A (reference),standard,F,65-75,37.2,0,0.0394
+Hospital A (reference),standard,F,<65,55.3,0,0.1519
+Hospital A (reference),standard,F,<65,18.5,0,-1.6075
+Hospital A (reference),standard,F,65-75,29.0,0,-2.0756
+Hospital A (reference),standard,M,<65,20.0,1,0.3392
+Hospital A (reference),standard,M,<65,14.1,1,1.5896
+Hospital A (reference),standard,M,65-75,30.9,0,1.4952
+Hospital A (reference),standard,M,<65,5.2,1,-0.3552
+Hospital A (reference),standard,M,65-75,10.9,1,0.8532
+Hospital A (reference),standard,M,>75,3.9,1,-0.7447
+Hospital A (reference),standard,M,65-75,3.3,1,0.0939
+Hospital A (reference),standard,F,<65,53.7,0,-0.6364
+Hospital A (reference),standard,M,>75,22.2,1,-0.6812
+Hospital A (reference),standard,F,65-75,14.0,0,0.9303
+Hospital A (reference),standard,F,65-75,42.8,0,1.7957
+Hospital A (reference),standard,F,<65,10.3,0,-2.2945
+Hospital A (reference),standard,M,>75,14.3,1,1.4357
+Hospital A (reference),standard,F,65-75,18.1,1,1.6536
+Hospital A (reference),standard,M,>75,22.4,1,-1.1521
+Hospital A (reference),standard,F,>75,37.6,0,1.153
+Hospital A (reference),standard,M,<65,26.7,0,1.0389
+Hospital A (reference),standard,F,<65,26.0,0,-0.7758
+Hospital A (reference),standard,F,65-75,22.4,1,-1.3268
+Hospital A (reference),standard,F,>75,53.0,0,-2.0461
+Hospital A (reference),standard,F,<65,4.0,1,0.9879
+Hospital A (reference),standard,M,>75,0.2,1,2.1037
+Hospital A (reference),standard,F,<65,5.1,1,2.537
+Hospital A (reference),standard,M,>75,45.0,1,-0.5047
+Hospital A (reference),standard,F,65-75,28.0,1,0.009
+Hospital A (reference),standard,F,>75,0.3,1,1.1593
+Hospital A (reference),standard,F,65-75,57.1,0,-0.9254
+Hospital A (reference),standard,F,<65,13.5,1,-0.01
+Hospital A (reference),standard,M,65-75,7.7,0,1.6057
+Hospital A (reference),standard,F,<65,42.1,0,-1.1561
+Hospital A (reference),standard,M,65-75,49.6,0,-2.3387
+Hospital A (reference),standard,M,65-75,22.7,0,-1.4078
+Hospital A (reference),standard,F,65-75,19.1,0,0.3573
+Hospital A (reference),standard,M,>75,34.3,0,-0.2829
+Hospital A (reference),standard,F,>75,40.6,0,-0.0353
+Hospital A (reference),standard,M,<65,5.8,1,0.7605
+Hospital A (reference),standard,M,<65,9.8,0,-0.1195
+Hospital A (reference),standard,M,<65,8.4,0,-1.3412
+Hospital A (reference),standard,M,65-75,21.7,0,-0.1317
+Hospital A (reference),standard,M,<65,0.9,1,2.4174
+Hospital A (reference),standard,M,>75,7.0,0,-0.8316
+Hospital A (reference),standard,M,65-75,6.3,1,1.9036
+Hospital A (reference),standard,M,<65,8.2,0,1.9935
+Hospital A (reference),standard,F,<65,3.5,1,-0.8744
+Hospital A (reference),standard,F,<65,14.5,1,-0.37
+Hospital A (reference),standard,M,65-75,24.1,1,1.6069
+Hospital A (reference),standard,F,<65,4.0,1,-0.5332
+Hospital A (reference),standard,F,<65,24.3,0,0.8813
+Hospital A (reference),standard,F,<65,0.5,1,1.5021
+Hospital A (reference),standard,M,<65,29.2,0,0.6748
+Hospital A (reference),standard,M,65-75,12.5,1,0.181
+Hospital A (reference),standard,M,<65,15.3,0,0.0509
+Hospital A (reference),standard,M,65-75,27.6,1,-0.3191
+Hospital A (reference),standard,F,<65,33.4,1,0.9838
+Hospital A (reference),standard,F,<65,50.4,0,-0.3829
+Hospital A (reference),standard,F,<65,26.5,1,0.8761
+Hospital A (reference),standard,M,<65,1.0,1,1.4386
+Hospital A (reference),standard,M,65-75,31.5,1,1.3483
+Hospital A (reference),standard,F,<65,3.3,1,1.5846
+Hospital A (reference),standard,M,<65,0.1,1,1.0962
+Hospital A (reference),standard,F,<65,12.4,1,-0.1279
+Hospital A (reference),standard,M,65-75,30.9,0,-0.7753
+Hospital A (reference),standard,M,65-75,2.1,1,0.5445
+Hospital A (reference),standard,M,<65,26.2,0,-2.7438
+Hospital A (reference),standard,F,65-75,0.2,1,-0.076
+Hospital A (reference),standard,M,65-75,5.6,1,-0.6345
+Hospital A (reference),standard,M,65-75,26.2,0,-0.8064
+Hospital A (reference),standard,M,65-75,2.4,1,0.7494
+Hospital A (reference),standard,M,<65,6.8,1,-1.4287
+Hospital A (reference),standard,M,65-75,17.7,0,-1.121
+Hospital A (reference),standard,M,>75,1.1,1,-0.4521
+Hospital A (reference),standard,M,<65,11.0,0,-0.1675
+Hospital A (reference),standard,M,<65,23.6,0,0.0367
+Hospital A (reference),standard,M,>75,16.2,1,-0.2863
+Hospital A (reference),standard,M,65-75,19.4,0,-0.282
+Hospital A (reference),standard,M,65-75,46.6,0,0.0346
+Hospital A (reference),standard,F,<65,11.6,1,0.0691
+Hospital A (reference),standard,F,<65,18.7,0,-1.0327
+Hospital A (reference),standard,M,65-75,3.1,1,0.7562
+Hospital A (reference),standard,M,65-75,38.3,0,-0.0401
+Hospital A (reference),standard,M,65-75,45.6,1,-2.3685
+Hospital A (reference),standard,F,>75,5.0,1,1.1943
+Hospital A (reference),standard,M,65-75,4.8,1,-1.2223
+Hospital A (reference),standard,M,>75,18.6,0,-2.0091
+Hospital A (reference),standard,M,<65,31.6,0,-0.3691
+Hospital A (reference),standard,M,>75,18.4,1,0.4713
+Hospital A (reference),standard,F,65-75,50.9,0,-2.4617
+Hospital A (reference),standard,F,>75,34.2,1,-0.2789
+Hospital A (reference),standard,F,<65,5.8,1,0.5505
+Hospital A (reference),standard,M,<65,3.4,1,1.9838
+Hospital A (reference),standard,F,>75,16.1,1,-1.0094
+Hospital A (reference),standard,M,65-75,1.2,1,-0.6034
+Hospital A (reference),standard,F,<65,43.4,0,-0.878
+Hospital A (reference),standard,M,65-75,1.2,1,2.3565
+Hospital A (reference),standard,M,65-75,19.8,0,-0.6708
+Hospital A (reference),standard,F,65-75,6.4,1,-0.061
+Hospital A (reference),standard,F,65-75,18.0,1,-0.0344
+Hospital A (reference),standard,F,<65,40.3,0,-0.8022
+Hospital A (reference),standard,F,>75,8.9,0,0.3863
+Hospital A (reference),standard,F,<65,19.9,0,-0.9413
+Hospital A (reference),standard,M,65-75,4.1,1,2.1039
+Hospital A (reference),standard,M,65-75,36.1,0,0.7835
+Hospital A (reference),standard,F,<65,35.8,1,-0.468
+Hospital A (reference),standard,F,65-75,15.7,0,1.7845
+Hospital A (reference),standard,F,<65,51.0,0,-1.3956
+Hospital A (reference),standard,M,65-75,5.0,1,1.3149
+Hospital A (reference),standard,F,<65,21.2,1,1.2421
+Hospital A (reference),standard,M,65-75,10.7,1,-0.5021
+Hospital A (reference),standard,F,<65,8.7,1,-0.1086
+Hospital A (reference),standard,F,65-75,1.1,1,-0.752
+Hospital A (reference),standard,F,65-75,1.9,1,0.4796
+Hospital A (reference),standard,M,>75,2.1,1,-0.5611
+Hospital A (reference),standard,M,<65,34.6,0,-1.8466
+Hospital A (reference),standard,F,<65,0.4,1,0.6539
+Hospital A (reference),standard,M,65-75,0.1,1,-0.4172
+Hospital A (reference),standard,F,<65,19.0,0,-0.3224
+Hospital A (reference),standard,F,<65,12.0,1,1.1989
+Hospital A (reference),standard,F,<65,1.0,1,1.9686
+Hospital A (reference),standard,F,<65,19.3,0,0.0488
+Hospital A (reference),standard,M,<65,43.8,0,-0.9084
+Hospital A (reference),standard,F,65-75,7.9,1,0.242
+Hospital A (reference),standard,F,65-75,12.8,0,0.2382
+Hospital A (reference),standard,M,>75,11.9,1,1.5026
+Hospital A (reference),standard,F,<65,15.6,0,-0.74
+Hospital A (reference),standard,M,>75,11.6,1,2.4138
+Hospital A (reference),standard,M,<65,11.1,1,0.0325
+Hospital A (reference),standard,F,65-75,18.4,1,-0.8056
+Hospital A (reference),standard,F,<65,30.0,1,-0.0785
+Hospital A (reference),standard,F,<65,6.5,0,-1.637
+Hospital A (reference),standard,M,<65,40.5,0,0.2176
+Hospital A (reference),standard,M,<65,30.5,0,-0.4488
+Hospital A (reference),standard,M,65-75,42.6,0,-0.6203
+Hospital A (reference),standard,F,>75,50.5,0,0.682
+Hospital A (reference),standard,F,65-75,14.8,0,0.0723
+Hospital A (reference),standard,F,>75,1.1,1,1.3411
+Hospital A (reference),standard,F,65-75,16.1,1,-0.9499
+Hospital A (reference),standard,F,65-75,8.9,1,0.4385
+Hospital A (reference),standard,F,<65,16.8,1,0.2376
+Hospital A (reference),standard,M,65-75,13.8,1,-0.1242
+Hospital A (reference),standard,F,65-75,51.8,1,-0.0615
+Hospital A (reference),standard,M,65-75,11.2,1,-0.1005
+Hospital A (reference),standard,F,65-75,7.7,0,-0.8906
+Hospital A (reference),standard,F,65-75,1.3,1,0.8288
+Hospital A (reference),standard,F,>75,23.1,1,-0.7736
+Hospital A (reference),standard,M,65-75,36.2,0,-0.5469
+Hospital A (reference),standard,F,<65,30.9,0,-0.4618
+Hospital A (reference),standard,F,65-75,5.9,1,0.9376
+Hospital A (reference),standard,M,65-75,16.1,0,0.0321
+Hospital A (reference),standard,M,<65,20.5,0,1.3982
+Hospital A (reference),standard,F,<65,8.3,1,0.6921
+Hospital A (reference),standard,M,<65,47.1,0,-0.8649
+Hospital A (reference),standard,F,65-75,1.3,1,1.2001
+Hospital A (reference),standard,F,65-75,5.3,1,-0.0859
+Hospital A (reference),standard,M,>75,14.7,0,0.7586
+Hospital A (reference),standard,F,<65,15.0,0,-3.1388
+Hospital A (reference),standard,F,65-75,4.0,1,1.3389
+Hospital A (reference),standard,M,>75,25.6,1,0.7801
+Hospital A (reference),standard,M,65-75,31.1,1,-1.7744
+Hospital A (reference),standard,F,65-75,11.0,1,0.2473
+Hospital A (reference),standard,F,65-75,4.4,1,-1.3101
+Hospital A (reference),standard,F,<65,4.9,1,0.2999
+Hospital A (reference),standard,M,>75,8.0,1,1.0184
+Hospital A (reference),standard,M,65-75,9.5,1,1.9156
+Hospital A (reference),standard,F,65-75,8.5,1,-0.165
+Hospital A (reference),standard,M,<65,11.3,0,-0.6521
+Hospital A (reference),standard,F,>75,34.6,1,0.5203
+Hospital A (reference),standard,M,<65,20.4,1,-0.8635
+Hospital A (reference),standard,F,>75,1.5,1,1.4596
+Hospital A (reference),standard,F,65-75,21.9,1,1.0487
+Hospital A (reference),standard,F,<65,17.3,1,-0.4857
+Hospital A (reference),standard,M,<65,4.9,1,1.0198
+Hospital A (reference),standard,M,65-75,9.8,0,0.4249
+Hospital A (reference),standard,M,>75,21.1,0,-0.3648
+Hospital A (reference),standard,F,>75,42.6,0,1.7635
+Hospital A (reference),standard,M,65-75,9.5,1,-0.4978
+Hospital A (reference),standard,F,65-75,1.7,1,0.8209
+Hospital A (reference),standard,M,>75,12.7,1,0.9931
+Hospital A (reference),standard,M,>75,22.4,1,1.0409
+Hospital A (reference),standard,F,65-75,8.1,1,2.6263
+Hospital A (reference),standard,M,65-75,17.5,0,0.9996
+Hospital A (reference),standard,M,65-75,6.0,0,-0.4669
+Hospital A (reference),standard,F,<65,19.3,0,-0.4301
+Hospital A (reference),standard,M,65-75,10.7,0,-0.6137
+Hospital A (reference),standard,F,>75,13.5,1,0.253
+Hospital A (reference),standard,M,<65,11.0,1,0.8011
+Hospital A (reference),standard,M,<65,47.3,0,-0.6481
+Hospital A (reference),standard,M,65-75,39.9,1,-0.0307
+Hospital A (reference),standard,F,<65,53.3,1,-0.2806
+Hospital A (reference),standard,F,<65,6.8,1,1.3854
+Hospital A (reference),standard,M,65-75,12.7,0,-1.1075
+Hospital A (reference),standard,F,<65,26.6,1,0.3662
+Hospital A (reference),standard,M,65-75,16.3,0,-1.2019
+Hospital A (reference),standard,F,<65,23.8,0,-0.3928
+Hospital A (reference),standard,M,65-75,5.1,1,1.5324
+Hospital A (reference),standard,F,<65,32.1,0,-0.9189
+Hospital A (reference),standard,F,<65,6.2,1,2.3115
+Hospital A (reference),standard,M,<65,42.5,0,-1.6144
+Hospital A (reference),standard,F,65-75,10.7,1,0.6329
+Hospital A (reference),standard,F,65-75,52.9,0,-1.1407
+Hospital A (reference),standard,F,65-75,6.6,0,-0.1969
+Hospital A (reference),standard,F,>75,23.3,0,0.2385
+Hospital A (reference),standard,M,65-75,27.9,0,0.4438
+Hospital A (reference),standard,M,65-75,35.6,1,-0.0576
+Hospital A (reference),standard,M,65-75,7.9,1,0.7248
+Hospital A (reference),standard,M,<65,23.9,0,-0.6357
+Hospital A (reference),standard,M,65-75,9.7,1,0.595
+Hospital A (reference),standard,F,65-75,38.6,1,-1.2573
+Hospital A (reference),standard,M,<65,11.7,1,-0.7586
+Hospital A (reference),standard,F,>75,51.0,0,-0.8808
+Hospital A (reference),standard,F,65-75,18.7,1,0.2272
+Hospital A (reference),standard,M,<65,6.3,1,2.5634
+Hospital A (reference),standard,F,65-75,21.5,1,-0.3081
+Hospital A (reference),standard,F,>75,10.2,1,1.5234
+Hospital A (reference),standard,M,65-75,22.0,1,-1.2719
+Hospital A (reference),standard,M,65-75,1.2,1,-0.7275
+Hospital A (reference),standard,M,>75,9.0,1,1.3411
+Hospital A (reference),standard,F,65-75,17.1,1,0.2305
+Hospital A (reference),standard,F,65-75,35.3,1,0.7032
+Hospital A (reference),standard,F,>75,0.9,1,2.0062
+Hospital A (reference),standard,F,65-75,7.2,0,-0.9129
+Hospital A (reference),standard,F,<65,12.8,1,1.0661
+Hospital A (reference),standard,F,<65,16.0,0,0.4082
+Hospital A (reference),standard,M,>75,56.5,0,-2.4554
+Hospital A (reference),standard,M,65-75,36.2,1,-0.9838
+Hospital A (reference),standard,M,<65,33.7,1,-0.6021
+Hospital A (reference),standard,F,65-75,10.4,1,0.1604
+Hospital A (reference),standard,F,<65,25.2,1,0.1974
+Hospital A (reference),standard,M,>75,9.7,0,-0.7047
+Hospital A (reference),standard,M,65-75,6.8,1,2.0407
+Hospital A (reference),standard,M,65-75,48.5,0,-1.0804
+Hospital A (reference),standard,M,65-75,19.2,1,-0.5355
+Hospital A (reference),standard,M,65-75,14.3,1,1.3431
+Hospital A (reference),standard,M,<65,20.4,1,-1.7042
+Hospital A (reference),standard,F,>75,3.5,1,0.7683
+Hospital A (reference),standard,F,>75,27.7,0,0.6134
+Hospital A (reference),standard,M,<65,47.5,0,0.6152
+Hospital A (reference),standard,F,<65,40.1,0,0.1034
+Hospital A (reference),standard,M,<65,10.4,0,0.5894
+Hospital A (reference),standard,M,<65,8.8,0,0.116
+Hospital A (reference),standard,M,65-75,1.8,1,1.271
+Hospital A (reference),standard,M,<65,7.6,1,0.251
+Hospital A (reference),standard,F,>75,33.2,0,-1.3141
+Hospital A (reference),standard,F,<65,1.2,1,-1.0278
+Hospital A (reference),standard,F,65-75,14.7,1,0.9578
+Hospital A (reference),standard,M,65-75,36.9,0,-2.8364
+Hospital A (reference),standard,F,<65,23.6,0,-1.7484
+Hospital A (reference),standard,F,>75,11.4,1,-0.2461
+Hospital A (reference),standard,M,>75,51.0,0,-0.1904
+Hospital A (reference),standard,F,65-75,6.7,0,1.2719
+Hospital A (reference),standard,F,<65,6.7,1,-0.5067
+Hospital A (reference),standard,F,<65,0.6,1,3.1575
+Hospital A (reference),standard,M,>75,3.8,1,0.5545
+Hospital A (reference),standard,F,65-75,12.6,1,1.1839
+Hospital A (reference),standard,M,<65,0.8,1,1.1657
+Hospital A (reference),standard,F,<65,29.6,1,0.3428
+Hospital A (reference),standard,M,<65,8.8,1,0.3403
+Hospital A (reference),standard,M,65-75,26.5,0,0.5255
+Hospital A (reference),standard,F,<65,32.6,0,-0.0142
+Hospital A (reference),standard,F,65-75,20.1,0,-0.6468
+Hospital A (reference),standard,F,>75,18.4,0,0.7591
+Hospital A (reference),standard,M,65-75,8.3,1,1.1501
+Hospital A (reference),standard,F,65-75,10.2,0,-0.8498
+Hospital A (reference),standard,F,>75,28.8,1,0.4787
+Hospital A (reference),standard,F,65-75,20.3,0,1.0572
+Hospital A (reference),standard,M,>75,14.9,1,1.2883
+Hospital A (reference),standard,F,<65,31.9,0,0.4276
+Hospital A (reference),standard,M,65-75,20.8,1,0.9269
+Hospital A (reference),standard,F,65-75,26.9,1,0.5191
+Hospital A (reference),standard,F,65-75,0.4,1,0.9308
+Hospital A (reference),standard,F,65-75,6.4,1,0.5297
+Hospital A (reference),standard,F,<65,46.1,0,-0.4299
+Hospital A (reference),standard,F,>75,45.4,0,0.1745
+Hospital A (reference),standard,M,>75,8.9,1,1.6196
+Hospital A (reference),standard,F,65-75,27.8,0,-0.9513
+Hospital A (reference),standard,F,<65,10.4,1,-0.7602
+Hospital A (reference),standard,F,<65,7.0,1,0.8308
+Hospital A (reference),standard,F,65-75,1.7,1,-0.6231
+Hospital A (reference),standard,F,<65,25.7,0,-0.4719
+Hospital A (reference),standard,M,65-75,6.0,1,0.9107
+Hospital A (reference),standard,M,65-75,31.6,0,-3.3683
+Hospital A (reference),standard,M,65-75,9.8,1,-0.5047
+Hospital A (reference),standard,F,65-75,25.8,0,-0.5916
+Hospital A (reference),standard,M,<65,34.5,0,0.0116
+Hospital A (reference),standard,F,<65,52.9,0,1.3774
+Hospital A (reference),standard,F,65-75,12.6,1,1.4295
+Hospital A (reference),standard,F,>75,13.3,1,0.5294
+Hospital A (reference),standard,F,<65,2.4,1,-0.0527
+Hospital A (reference),standard,F,<65,19.8,0,0.9918
+Hospital A (reference),standard,F,<65,53.0,0,-0.2694
+Hospital A (reference),standard,F,>75,17.2,0,0.3208
+Hospital A (reference),standard,M,<65,34.1,0,-1.6369
+Hospital A (reference),standard,F,<65,31.4,0,-0.655
+Hospital A (reference),standard,F,<65,21.1,0,0.9622
+Hospital A (reference),standard,F,>75,10.8,0,-0.1723
+Hospital A (reference),standard,F,<65,8.1,1,1.1243
+Hospital A (reference),standard,F,<65,56.6,0,-2.4871
+Hospital A (reference),standard,F,65-75,43.1,1,-0.3304
+Hospital A (reference),standard,M,<65,41.5,0,0.4447
+Hospital A (reference),standard,M,>75,14.4,1,1.063
+Hospital A (reference),standard,F,>75,19.3,0,-0.286
+Hospital A (reference),standard,M,<65,35.9,0,-0.827
+Hospital A (reference),standard,M,65-75,49.3,0,-0.978
+Hospital A (reference),standard,M,<65,59.9,0,-1.025
+Hospital A (reference),standard,F,65-75,14.8,0,-1.3589
+Hospital A (reference),standard,M,<65,34.6,1,-0.8456
+Hospital A (reference),standard,F,65-75,21.5,1,1.4565
+Hospital A (reference),standard,F,<65,27.4,0,-0.9384
+Hospital A (reference),standard,F,65-75,35.7,1,-1.1705
+Hospital A (reference),standard,F,<65,8.7,0,-0.5072
+Hospital A (reference),standard,M,<65,5.1,1,0.5798
+Hospital A (reference),standard,M,65-75,34.2,0,-1.3517
+Hospital A (reference),standard,M,<65,11.2,0,-0.7721
+Hospital A (reference),standard,M,<65,7.6,1,-0.0434
+Hospital A (reference),standard,F,<65,13.0,1,2.6393
+Hospital A (reference),standard,M,<65,6.7,1,0.2988
+Hospital A (reference),standard,M,<65,29.5,0,-0.1884
+Hospital A (reference),standard,M,65-75,31.3,0,-2.4123
+Hospital A (reference),standard,F,<65,34.8,0,-3.089
+Hospital A (reference),standard,F,>75,11.7,1,-0.3104
+Hospital A (reference),standard,M,>75,34.9,1,0.261
+Hospital A (reference),standard,F,<65,22.1,1,1.4714
+Hospital A (reference),standard,M,>75,30.7,0,1.2491
+Hospital A (reference),standard,F,65-75,35.8,1,0.1736
+Hospital A (reference),standard,F,>75,25.1,1,0.6187
+Hospital A (reference),standard,F,65-75,6.3,1,1.1996
+Hospital A (reference),standard,M,>75,33.2,1,-0.0163
+Hospital A (reference),standard,F,65-75,10.5,0,1.7085
+Hospital A (reference),standard,M,>75,15.6,1,1.8584
+Hospital A (reference),standard,M,65-75,34.0,0,0.1543
+Hospital A (reference),standard,M,>75,20.3,1,1.1075
+Hospital A (reference),standard,M,>75,41.7,0,0.6242
+Hospital A (reference),standard,F,<65,7.4,0,1.6701
+Hospital A (reference),standard,M,65-75,12.6,1,1.0296
+Hospital A (reference),standard,F,<65,11.0,0,-2.6755
+Hospital A (reference),standard,F,65-75,9.3,0,-0.0522
+Hospital A (reference),standard,F,<65,10.0,1,1.3444
+Hospital A (reference),standard,F,65-75,5.0,1,0.194
+Hospital A (reference),standard,M,65-75,7.1,1,-1.2692
+Hospital A (reference),standard,F,65-75,3.0,1,-0.6249
+Hospital A (reference),standard,M,65-75,16.8,0,-1.021
+Hospital A (reference),standard,M,65-75,33.5,1,0.3163
+Hospital A (reference),standard,M,<65,54.2,1,-0.9853
+Hospital A (reference),standard,F,65-75,6.8,0,1.0664
+Hospital A (reference),standard,F,>75,13.4,0,2.0109
+Hospital A (reference),standard,M,<65,5.5,1,2.3831
+Hospital A (reference),standard,F,<65,17.6,1,0.9912
+Hospital A (reference),standard,M,65-75,5.7,1,1.2517
+Hospital A (reference),standard,F,>75,23.3,1,0.6931
+Hospital A (reference),standard,F,65-75,13.4,1,0.8502
+Hospital A (reference),standard,M,65-75,16.7,0,-0.4359
+Hospital A (reference),standard,F,<65,49.0,0,0.607
+Hospital A (reference),standard,F,<65,21.3,0,-1.0285
+Hospital A (reference),standard,M,<65,46.8,0,-2.2026
+Hospital A (reference),standard,M,>75,16.2,1,1.9588
+Hospital A (reference),standard,M,<65,18.3,1,0.7146
+Hospital A (reference),standard,F,<65,9.8,0,-1.9687
+Hospital A (reference),standard,F,<65,34.4,1,0.0074
+Hospital A (reference),standard,F,<65,7.1,0,0.6777
+Hospital A (reference),standard,F,65-75,43.5,1,-0.0985
+Hospital A (reference),standard,F,>75,0.1,1,3.2071
+Hospital A (reference),standard,F,<65,8.0,0,-2.3116
+Hospital A (reference),standard,M,65-75,17.8,0,0.7704
+Hospital A (reference),standard,M,>75,15.4,0,-1.1555
+Hospital A (reference),standard,F,65-75,4.9,1,0.0709
+Hospital A (reference),standard,M,65-75,23.0,0,1.0207
+Hospital A (reference),standard,F,65-75,13.0,1,-0.5264
+Hospital A (reference),standard,F,65-75,4.1,1,2.5185
+Hospital A (reference),standard,M,>75,29.0,0,-1.1231
+Hospital A (reference),standard,F,>75,41.6,1,-1.2143
+Hospital A (reference),standard,F,65-75,41.3,1,-0.4075
+Hospital A (reference),standard,M,<65,18.9,0,-1.2166
+Hospital A (reference),standard,F,65-75,12.2,1,1.7773
+Hospital A (reference),standard,M,65-75,49.4,0,-1.0506
+Hospital A (reference),standard,F,>75,4.3,1,2.012
+Hospital A (reference),standard,F,65-75,22.2,0,-0.696
+Hospital A (reference),standard,M,<65,6.2,1,2.0586
+Hospital A (reference),standard,M,65-75,10.1,0,0.9894
+Hospital A (reference),standard,M,<65,18.7,0,0.2524
+Hospital A (reference),standard,F,>75,5.1,1,0.7057
+Hospital A (reference),standard,M,65-75,21.8,0,0.4135
+Hospital A (reference),standard,F,<65,3.2,1,2.626
+Hospital A (reference),standard,M,>75,1.7,1,2.1597
+Hospital A (reference),standard,F,65-75,1.9,1,-0.5722
+Hospital A (reference),standard,M,65-75,15.7,1,-0.0462
+Hospital A (reference),standard,F,>75,24.1,0,1.5073
+Hospital A (reference),standard,F,65-75,13.4,1,0.1153
+Hospital A (reference),standard,F,65-75,7.8,1,1.5419
+Hospital A (reference),standard,F,65-75,5.9,1,3.4449
+Hospital A (reference),standard,M,>75,38.5,0,-2.9956
+Hospital A (reference),standard,F,<65,14.7,1,-1.559
+Hospital A (reference),standard,F,65-75,26.4,0,1.2176
+Hospital A (reference),standard,M,>75,20.8,1,0.6176
+Hospital A (reference),standard,M,<65,48.0,0,-0.1148
+Hospital A (reference),standard,M,<65,56.5,0,0.0022
+Hospital A (reference),standard,M,>75,18.8,0,0.1853
+Hospital A (reference),standard,M,65-75,16.0,1,2.1544
+Hospital A (reference),standard,F,>75,22.3,0,-1.6512
+Hospital A (reference),standard,M,65-75,56.5,1,-0.3644
+Hospital A (reference),standard,M,65-75,3.9,1,1.5405
+Hospital A (reference),standard,F,<65,3.8,1,2.2937
+Hospital A (reference),standard,F,65-75,8.1,0,-0.2977
+Hospital A (reference),standard,F,65-75,21.3,0,-0.2895
+Hospital A (reference),standard,F,>75,36.3,0,-2.0035
+Hospital A (reference),standard,F,<65,35.7,0,-2.2044
+Hospital A (reference),standard,M,65-75,27.7,0,-1.758
+Hospital A (reference),standard,M,<65,24.2,0,1.1712
+Hospital A (reference),standard,M,65-75,9.3,1,0.9913
+Hospital A (reference),standard,F,65-75,8.1,1,1.0743
+Hospital A (reference),standard,M,>75,20.0,1,0.9645
+Hospital A (reference),standard,F,65-75,2.7,1,1.0543
+Hospital A (reference),standard,F,<65,53.2,0,-0.1166
+Hospital A (reference),standard,M,>75,17.3,0,-1.1752
+Hospital A (reference),standard,M,>75,19.6,1,0.4433
+Hospital A (reference),standard,M,<65,41.4,0,-0.6511
+Hospital A (reference),standard,M,65-75,37.8,0,-1.2092
+Hospital A (reference),standard,M,>75,36.9,0,0.0133
+Hospital A (reference),standard,F,>75,16.9,0,-0.0655
+Hospital A (reference),standard,F,>75,1.4,1,2.7465
+Hospital A (reference),standard,M,<65,41.2,0,-0.1058
+Hospital A (reference),standard,F,<65,16.4,1,0.6219
+Hospital A (reference),standard,M,65-75,13.4,0,-0.8209
+Hospital A (reference),standard,M,65-75,16.0,0,1.0878
+Hospital A (reference),standard,F,<65,40.1,1,0.3109
+Hospital A (reference),standard,M,>75,27.6,1,-0.7234
+Hospital A (reference),standard,M,65-75,7.6,0,1.1633
+Hospital A (reference),standard,M,>75,44.1,0,-1.283
+Hospital A (reference),standard,M,<65,0.9,1,0.9247
+Hospital A (reference),standard,F,65-75,8.6,1,-0.8298
+Hospital A (reference),standard,M,65-75,27.7,1,0.8149
+Hospital A (reference),standard,F,65-75,0.6,1,-0.3342
+Hospital A (reference),standard,M,<65,49.0,0,-0.6559
+Hospital A (reference),standard,F,<65,8.4,0,0.035
+Hospital A (reference),standard,F,>75,14.5,0,0.5533
+Hospital A (reference),standard,F,>75,35.2,0,-0.1416
+Hospital A (reference),standard,F,65-75,58.5,0,-2.2547
+Hospital A (reference),standard,F,<65,6.5,1,1.4886
+Hospital A (reference),standard,M,65-75,21.8,0,-0.3834
+Hospital A (reference),standard,F,<65,7.4,1,1.5681
+Hospital A (reference),standard,M,65-75,1.1,1,1.5782
+Hospital A (reference),standard,F,65-75,7.2,0,0.8954
+Hospital A (reference),standard,M,<65,22.1,0,-1.1257
+Hospital A (reference),standard,M,<65,42.0,1,0.5048
+Hospital A (reference),standard,F,<65,14.5,1,0.7461
+Hospital A (reference),standard,M,<65,0.8,1,1.3013
+Hospital A (reference),standard,F,65-75,13.0,0,-0.0509
+Hospital A (reference),standard,M,<65,28.7,0,-0.6699
+Hospital A (reference),standard,F,65-75,6.3,0,-1.66
+Hospital A (reference),standard,F,<65,35.5,0,1.0073
+Hospital A (reference),standard,M,<65,50.6,0,-1.5328
+Hospital A (reference),standard,M,<65,3.9,1,1.7737
+Hospital A (reference),standard,F,<65,16.9,1,0.647
+Hospital A (reference),standard,M,<65,0.1,1,1.5911
+Hospital A (reference),standard,M,65-75,27.9,1,0.417
+Hospital A (reference),standard,F,<65,46.9,1,0.2094
+Hospital A (reference),standard,M,65-75,39.0,0,-3.0722
+Hospital A (reference),standard,M,<65,4.2,1,2.1485
+Hospital A (reference),standard,F,65-75,2.9,1,0.8008
+Hospital A (reference),standard,M,<65,14.5,0,-2.0979
+Hospital A (reference),standard,F,<65,0.9,1,2.4058
+Hospital A (reference),standard,M,<65,13.9,1,0.4752
+Hospital A (reference),standard,F,<65,0.3,1,1.154
+Hospital A (reference),standard,M,65-75,8.2,1,0.5319
+Hospital A (reference),standard,M,<65,31.1,0,-1.9686
+Hospital A (reference),standard,F,<65,11.0,1,-1.1995
+Hospital A (reference),standard,M,65-75,0.6,1,1.0647
+Hospital A (reference),standard,F,65-75,52.2,0,-2.5217
+Hospital A (reference),standard,M,65-75,40.5,0,-1.4525
+Hospital A (reference),standard,M,<65,17.2,1,1.2319
+Hospital A (reference),standard,F,65-75,11.3,1,0.786
+Hospital A (reference),standard,F,65-75,43.9,0,0.6825
+Hospital A (reference),standard,M,65-75,32.8,0,-1.7009
+Hospital A (reference),standard,F,<65,20.1,1,-0.0797
+Hospital A (reference),standard,M,<65,7.5,1,1.1823
+Hospital A (reference),standard,M,>75,0.5,1,1.3604
+Hospital A (reference),standard,M,>75,7.1,1,-0.2849
+Hospital A (reference),standard,F,<65,9.7,1,-0.4761
+Hospital A (reference),standard,F,65-75,16.6,0,0.4419
+Hospital A (reference),standard,F,65-75,1.3,1,-0.8737
+Hospital A (reference),standard,F,<65,37.4,0,-0.7751
+Hospital A (reference),standard,F,>75,23.5,0,-1.5723
+Hospital A (reference),standard,M,<65,7.2,0,0.1763
+Hospital A (reference),standard,M,<65,16.0,0,-0.1923
+Hospital A (reference),standard,F,<65,3.2,1,0.0246
+Hospital A (reference),standard,M,65-75,2.3,1,0.3082
+Hospital A (reference),standard,F,65-75,13.8,1,1.1304
+Hospital A (reference),standard,F,<65,29.8,1,-0.2642
+Hospital A (reference),standard,F,<65,48.9,0,-2.5916
+Hospital A (reference),standard,M,65-75,2.6,1,-0.3501
+Hospital A (reference),standard,M,65-75,26.0,0,-0.2273
+Hospital A (reference),standard,M,>75,1.4,1,1.1606
+Hospital A (reference),standard,F,>75,34.3,0,0.3937
+Hospital A (reference),standard,F,<65,1.2,1,3.2111
+Hospital A (reference),standard,M,<65,4.1,1,0.4541
+Hospital A (reference),standard,F,65-75,6.7,1,1.2392
+Hospital A (reference),standard,M,>75,27.5,1,1.0144
+Hospital A (reference),standard,M,<65,41.5,1,0.1815
+Hospital A (reference),standard,M,<65,14.2,1,-0.2081
+Hospital A (reference),standard,F,65-75,35.8,0,-1.9052
+Hospital A (reference),standard,M,<65,7.1,1,-1.1126
+Hospital A (reference),standard,M,65-75,7.2,1,0.9962
+Hospital A (reference),standard,M,65-75,47.4,0,-0.4631
+Hospital A (reference),standard,M,>75,4.6,1,0.7345
+Hospital A (reference),standard,M,65-75,57.1,0,0.3905
+Hospital A (reference),standard,F,<65,40.7,1,1.305
+Hospital A (reference),standard,M,65-75,9.3,1,-0.8399
+Hospital A (reference),standard,F,<65,20.3,1,0.6777
+Hospital A (reference),standard,F,65-75,22.1,0,-2.2293
+Hospital A (reference),standard,M,<65,9.4,0,-0.4672
+Hospital A (reference),standard,M,<65,15.0,1,0.753
+Hospital A (reference),standard,F,<65,42.1,0,-1.7963
+Hospital A (reference),standard,M,65-75,53.4,0,0.109
+Hospital A (reference),standard,M,65-75,27.1,0,0.3094
+Hospital A (reference),standard,F,<65,17.7,0,-0.243
+Hospital A (reference),standard,F,>75,44.6,0,-2.8067
+Hospital A (reference),standard,F,>75,40.3,0,-1.0229
+Hospital A (reference),standard,M,<65,16.9,0,-0.7926
+Hospital A (reference),standard,F,65-75,30.2,0,-1.203
+Hospital A (reference),standard,M,>75,28.9,0,-1.1064
+Hospital A (reference),standard,M,<65,4.4,1,2.0374
+Hospital A (reference),standard,F,>75,13.7,1,1.4091
+Hospital A (reference),standard,M,<65,16.5,0,1.0542
+Hospital A (reference),standard,F,<65,1.4,1,1.0371
+Hospital A (reference),standard,F,65-75,19.6,0,-1.8497
+Hospital A (reference),standard,F,65-75,19.8,1,-0.3686
+Hospital A (reference),standard,M,>75,41.0,0,-2.5864
+Hospital A (reference),standard,M,<65,25.6,1,0.173
+Hospital A (reference),standard,M,65-75,25.7,0,-2.0357
+Hospital A (reference),standard,F,65-75,5.7,1,-0.3963
+Hospital A (reference),standard,F,>75,38.3,0,0.2856
+Hospital A (reference),standard,M,65-75,38.8,1,0.182
+Hospital A (reference),standard,F,65-75,33.5,0,-1.3581
+Hospital A (reference),standard,M,65-75,36.8,0,-1.041
+Hospital A (reference),standard,M,>75,6.3,0,0.8841
+Hospital A (reference),standard,F,>75,2.9,1,1.0963
+Hospital A (reference),standard,M,<65,59.7,0,-0.882
+Hospital A (reference),standard,F,<65,14.2,1,0.866
+Hospital A (reference),standard,F,<65,34.1,0,-0.558
+Hospital A (reference),standard,F,<65,31.3,0,-0.9745
+Hospital A (reference),standard,F,<65,40.1,0,-1.3673
+Hospital A (reference),standard,M,>75,54.5,0,-1.7093
+Hospital A (reference),standard,F,65-75,39.4,0,0.3741
+Hospital A (reference),standard,M,65-75,2.4,1,0.5183
+Hospital A (reference),standard,F,<65,3.5,1,1.9453
+Hospital A (reference),standard,F,>75,5.3,1,1.7188
+Hospital A (reference),standard,M,>75,8.6,1,-0.2088
+Hospital A (reference),standard,M,65-75,3.7,1,1.929
+Hospital A (reference),standard,M,65-75,33.2,1,-0.7965
+Hospital A (reference),standard,F,<65,3.2,1,1.3954
+Hospital A (reference),standard,F,65-75,12.2,1,-1.3424
+Hospital A (reference),standard,F,<65,1.3,1,-0.2335
+Hospital A (reference),standard,F,<65,11.3,1,-2.0766
+Hospital A (reference),standard,F,>75,11.2,0,-0.3277
+Hospital A (reference),standard,F,<65,7.0,1,2.8104
+Hospital A (reference),standard,M,65-75,10.8,1,-0.0227
+Hospital A (reference),standard,M,>75,6.4,0,0.3584
+Hospital A (reference),standard,F,65-75,20.8,1,-0.5652
+Hospital A (reference),standard,F,65-75,6.3,1,0.7131
+Hospital A (reference),standard,F,>75,10.7,0,-0.081
+Hospital A (reference),standard,F,<65,14.6,1,0.5646
+Hospital A (reference),standard,M,>75,5.2,1,2.152
+Hospital A (reference),standard,F,65-75,40.7,1,-0.1911
+Hospital A (reference),standard,M,<65,14.4,1,0.5389
+Hospital A (reference),standard,F,65-75,17.9,1,1.7299
+Hospital A (reference),standard,F,>75,45.2,0,0.7772
+Hospital A (reference),standard,M,>75,15.6,0,-0.8209
+Hospital A (reference),standard,F,65-75,15.2,1,0.5821
+Hospital A (reference),standard,F,65-75,5.9,1,0.4483
+Hospital A (reference),standard,M,>75,52.4,0,-1.3754
+Hospital A (reference),standard,F,>75,3.9,1,-0.3582
+Hospital A (reference),standard,M,>75,24.8,0,-0.3511
+Hospital A (reference),standard,M,<65,7.4,1,0.3034
+Hospital A (reference),standard,F,<65,9.3,0,1.1827
+Hospital A (reference),standard,F,<65,17.7,1,0.2423
+Hospital A (reference),standard,F,<65,0.8,1,2.1709
+Hospital A (reference),standard,F,65-75,3.2,1,2.8155
+Hospital A (reference),standard,M,65-75,11.3,1,-0.5894
+Hospital A (reference),standard,F,65-75,25.7,0,-1.502
+Hospital A (reference),standard,F,>75,0.1,1,1.2609
+Hospital A (reference),standard,F,65-75,10.9,0,-0.9196
+Hospital A (reference),standard,F,<65,39.1,0,-1.6124
+Hospital A (reference),standard,M,>75,18.2,1,0.8506
+Hospital A (reference),standard,F,>75,24.0,1,1.0965
+Hospital A (reference),standard,F,65-75,13.3,0,-0.147
+Hospital A (reference),standard,F,65-75,2.9,1,-0.5352
+Hospital A (reference),standard,M,>75,8.8,0,-3.124
+Hospital A (reference),standard,M,>75,9.3,1,1.027
+Hospital A (reference),standard,M,<65,11.8,0,0.4098
+Hospital A (reference),standard,F,<65,6.9,0,0.9781
+Hospital A (reference),standard,F,<65,31.5,1,-0.1887
+Hospital A (reference),standard,F,>75,17.4,1,0.1759
+Hospital A (reference),standard,F,>75,9.9,1,3.1115
+Hospital A (reference),standard,F,<65,7.5,1,0.8329
+Hospital A (reference),standard,F,65-75,24.4,0,0.1817
+Hospital A (reference),standard,F,>75,6.2,0,0.5697
+Hospital B,standard,M,65-75,17.3,0,0.6314
+Hospital B,standard,M,>75,6.1,1,0.9123
+Hospital B,standard,F,65-75,17.8,0,2.8618
+Hospital B,standard,F,>75,11.7,1,0.6311
+Hospital B,standard,M,<65,48.4,0,-0.4443
+Hospital B,standard,M,>75,10.4,0,0.0655
+Hospital B,standard,F,>75,28.1,0,-0.5883
+Hospital B,standard,M,<65,15.5,1,-0.4679
+Hospital B,standard,F,65-75,8.9,1,1.3722
+Hospital B,standard,F,65-75,5.2,1,-0.6509
+Hospital B,standard,F,65-75,25.0,0,-1.3206
+Hospital B,standard,M,>75,2.9,1,0.5353
+Hospital B,standard,F,65-75,32.2,1,0.251
+Hospital B,standard,F,<65,5.1,1,0.5003
+Hospital B,standard,F,<65,24.1,1,0.8392
+Hospital B,standard,F,65-75,2.0,1,2.5324
+Hospital B,standard,F,65-75,12.1,0,-0.2639
+Hospital B,standard,M,<65,8.6,1,0.3559
+Hospital B,standard,F,>75,25.9,1,0.7599
+Hospital B,standard,M,>75,6.8,0,-1.182
+Hospital B,standard,F,>75,7.5,1,0.3431
+Hospital B,standard,F,>75,13.9,1,-1.4768
+Hospital B,standard,M,<65,9.1,0,0.4613
+Hospital B,standard,M,65-75,37.6,0,-0.5855
+Hospital B,standard,M,>75,3.8,1,1.3576
+Hospital B,standard,M,65-75,47.5,0,0.6398
+Hospital B,standard,M,65-75,9.7,0,0.2861
+Hospital B,standard,F,<65,8.3,1,2.199
+Hospital B,standard,M,<65,33.0,0,-1.3895
+Hospital B,standard,M,65-75,52.1,0,-0.6496
+Hospital B,standard,M,<65,33.7,1,1.371
+Hospital B,standard,F,<65,25.2,0,-1.8843
+Hospital B,standard,M,65-75,33.6,1,1.2055
+Hospital B,standard,M,<65,13.0,1,-1.0267
+Hospital B,standard,F,<65,9.3,1,0.1342
+Hospital B,standard,F,>75,7.6,0,-0.7783
+Hospital B,standard,F,<65,0.4,1,-0.3145
+Hospital B,standard,F,<65,33.8,1,0.3073
+Hospital B,standard,F,65-75,15.1,1,1.7102
+Hospital B,standard,F,<65,10.3,1,0.1843
+Hospital B,standard,M,<65,1.5,1,0.4065
+Hospital B,standard,M,<65,35.5,0,-2.7033
+Hospital B,standard,M,65-75,1.1,1,1.5405
+Hospital B,standard,F,<65,30.6,0,-0.6143
+Hospital B,standard,M,>75,0.4,1,-1.0246
+Hospital B,standard,M,<65,29.9,0,-2.4163
+Hospital B,standard,M,65-75,28.4,1,-2.4136
+Hospital B,standard,M,65-75,37.1,0,1.4152
+Hospital B,standard,F,>75,0.5,1,1.2363
+Hospital B,standard,F,65-75,54.9,0,-0.1447
+Hospital B,standard,F,>75,18.4,1,1.4803
+Hospital B,standard,F,>75,24.8,0,-1.0608
+Hospital B,standard,F,65-75,53.7,0,-0.2863
+Hospital B,standard,F,>75,16.7,0,-1.6263
+Hospital B,standard,M,65-75,55.4,0,-0.3465
+Hospital B,standard,F,>75,25.6,1,0.4791
+Hospital B,standard,F,<65,28.2,1,-0.8703
+Hospital B,standard,M,>75,22.9,0,0.3843
+Hospital B,standard,F,>75,10.2,1,0.6842
+Hospital B,standard,F,65-75,37.0,1,1.0462
+Hospital B,standard,M,65-75,44.1,1,-1.431
+Hospital B,standard,F,65-75,6.7,0,0.515
+Hospital B,standard,F,>75,57.2,0,0.6287
+Hospital B,standard,F,65-75,9.3,0,-0.613
+Hospital B,standard,M,<65,16.5,0,-1.9137
+Hospital B,standard,F,<65,43.5,0,0.5203
+Hospital B,standard,F,<65,25.3,0,-0.0069
+Hospital B,standard,F,<65,32.6,1,-0.421
+Hospital B,standard,F,<65,20.0,1,0.7681
+Hospital B,standard,M,<65,10.4,0,0.0042
+Hospital B,standard,M,65-75,20.1,1,0.3608
+Hospital B,standard,F,65-75,28.2,1,0.4103
+Hospital B,standard,M,<65,41.6,0,0.1923
+Hospital B,standard,F,<65,14.7,0,-0.5806
+Hospital B,standard,M,<65,10.5,0,1.1686
+Hospital B,standard,F,<65,40.3,0,-2.1165
+Hospital B,standard,F,>75,54.0,1,1.4791
+Hospital B,standard,F,>75,14.0,0,-0.9918
+Hospital B,standard,M,<65,20.6,1,-1.9969
+Hospital B,standard,M,<65,6.6,1,2.0892
+Hospital B,standard,F,>75,12.4,0,-0.2865
+Hospital B,standard,F,65-75,37.4,0,-0.741
+Hospital B,standard,F,65-75,20.9,0,-2.0486
+Hospital B,standard,F,65-75,14.2,0,-0.5067
+Hospital B,standard,F,65-75,20.6,1,1.0273
+Hospital B,standard,M,65-75,9.0,1,1.2493
+Hospital B,standard,M,>75,28.3,1,-0.2255
+Hospital B,standard,M,65-75,46.5,0,-0.1035
+Hospital B,standard,M,65-75,26.0,0,-0.6155
+Hospital B,standard,M,>75,6.7,1,0.4878
+Hospital B,standard,F,65-75,7.7,0,0.1287
+Hospital B,standard,M,>75,29.0,1,-1.5935
+Hospital B,standard,M,<65,54.4,0,-1.8971
+Hospital B,standard,F,65-75,0.4,1,1.6232
+Hospital B,standard,M,>75,52.3,0,-2.7732
+Hospital B,standard,F,>75,8.2,0,-0.4265
+Hospital B,standard,F,<65,18.0,1,-0.1244
+Hospital B,standard,F,65-75,11.7,0,-0.2981
+Hospital B,standard,F,65-75,40.7,1,0.4281
+Hospital B,standard,F,<65,38.0,1,1.478
+Hospital B,standard,F,65-75,49.5,1,-0.694
+Hospital B,standard,F,65-75,4.9,1,1.0196
+Hospital B,standard,F,65-75,12.6,0,0.6769
+Hospital B,standard,F,<65,32.9,0,0.0439
+Hospital B,standard,M,<65,55.3,0,-2.218
+Hospital B,standard,M,>75,30.0,0,-1.3802
+Hospital B,standard,F,>75,46.9,1,-0.575
+Hospital B,standard,F,<65,19.6,1,0.389
+Hospital B,standard,F,65-75,8.8,1,0.4754
+Hospital B,standard,F,<65,0.8,1,0.9326
+Hospital B,standard,F,<65,17.0,1,0.7495
+Hospital B,standard,M,65-75,48.0,0,-1.5038
+Hospital B,standard,F,>75,15.8,0,0.6004
+Hospital B,standard,M,65-75,22.6,0,-0.0595
+Hospital B,standard,F,65-75,53.9,0,0.0115
+Hospital B,standard,F,65-75,58.0,0,-1.4502
+Hospital B,standard,M,65-75,29.8,1,-0.3977
+Hospital B,standard,M,<65,24.9,1,-0.4058
+Hospital B,standard,M,>75,11.9,1,0.7673
+Hospital B,standard,F,65-75,1.6,1,0.4165
+Hospital B,standard,F,65-75,12.5,1,0.4663
+Hospital B,standard,F,<65,10.0,1,-0.1653
+Hospital B,standard,F,>75,53.7,0,0.369
+Hospital B,standard,F,<65,13.9,1,0.1036
+Hospital B,standard,M,65-75,7.6,1,-1.0771
+Hospital B,standard,M,<65,17.2,0,-0.2331
+Hospital B,standard,F,<65,16.1,1,-0.2733
+Hospital B,standard,M,<65,10.5,0,0.9344
+Hospital B,standard,F,65-75,4.8,1,1.0585
+Hospital B,standard,M,65-75,19.8,0,-0.4032
+Hospital B,standard,F,<65,29.8,1,-0.0248
+Hospital B,standard,F,65-75,0.7,1,-1.1064
+Hospital B,standard,F,65-75,48.4,0,-0.4884
+Hospital B,standard,F,65-75,0.2,1,1.7402
+Hospital B,standard,M,65-75,15.8,0,0.8973
+Hospital B,standard,F,<65,6.2,1,-0.9792
+Hospital B,standard,M,>75,1.4,1,0.0077
+Hospital B,standard,M,<65,25.5,0,-0.8924
+Hospital B,standard,M,>75,13.4,0,-0.0893
+Hospital B,standard,M,<65,34.1,0,-1.1622
+Hospital B,standard,M,65-75,8.8,0,-0.1962
+Hospital B,standard,F,65-75,13.4,0,0.974
+Hospital B,standard,F,>75,1.5,1,0.3933
+Hospital B,standard,F,>75,15.1,1,1.4595
+Hospital B,standard,M,>75,36.8,1,-2.2656
+Hospital B,standard,F,>75,29.5,0,-0.4807
+Hospital B,standard,F,65-75,46.9,0,-0.9547
+Hospital B,standard,F,<65,16.1,0,0.05
+Hospital B,standard,F,>75,27.4,1,0.3009
+Hospital B,standard,M,65-75,4.2,1,1.9932
+Hospital B,standard,F,65-75,27.0,1,0.7897
+Hospital B,standard,F,>75,8.2,1,1.1299
+Hospital B,standard,F,>75,21.4,1,-0.1523
+Hospital B,standard,M,<65,11.5,0,-1.4958
+Hospital B,standard,M,>75,3.7,1,1.6841
+Hospital B,standard,M,65-75,35.8,0,-0.3172
+Hospital B,standard,F,65-75,17.0,1,-1.6602
+Hospital B,standard,F,<65,5.4,1,0.7286
+Hospital B,standard,M,>75,1.0,1,2.4267
+Hospital B,standard,F,65-75,9.6,1,0.259
+Hospital B,standard,F,65-75,0.1,1,1.5862
+Hospital B,standard,M,65-75,10.7,0,-1.5559
+Hospital B,standard,F,65-75,55.5,1,0.0606
+Hospital B,standard,M,<65,44.8,0,-0.179
+Hospital B,standard,F,65-75,7.6,0,-0.5927
+Hospital B,standard,M,<65,1.5,1,1.1634
+Hospital B,standard,M,65-75,53.5,0,-0.1552
+Hospital B,standard,M,65-75,8.8,1,0.8804
+Hospital B,standard,F,<65,16.0,0,-0.353
+Hospital B,standard,F,<65,6.7,0,-0.3173
+Hospital B,standard,M,65-75,4.5,1,-0.3491
+Hospital B,standard,M,65-75,26.6,0,-1.5449
+Hospital B,standard,F,<65,15.9,0,0.5793
+Hospital B,standard,F,65-75,43.6,0,-1.5427
+Hospital B,standard,F,<65,1.7,1,0.742
+Hospital B,standard,M,65-75,5.2,1,0.5118
+Hospital B,standard,F,<65,11.6,0,-0.1622
+Hospital B,standard,F,65-75,30.8,1,-1.7296
+Hospital B,standard,M,>75,12.2,1,-0.0565
+Hospital B,standard,M,65-75,10.7,0,1.8251
+Hospital B,standard,F,65-75,35.9,0,0.5924
+Hospital B,standard,F,<65,0.2,1,1.0189
+Hospital B,standard,M,<65,36.7,0,-0.6377
+Hospital B,standard,M,>75,33.9,0,-1.177
+Hospital B,standard,M,65-75,28.5,0,-0.6152
+Hospital B,standard,F,65-75,11.1,1,-0.0142
+Hospital B,standard,F,<65,30.1,0,-0.8257
+Hospital B,standard,M,65-75,3.6,1,-1.727
+Hospital B,standard,F,65-75,2.5,1,1.2644
+Hospital B,standard,F,>75,22.6,0,-1.4281
+Hospital B,standard,F,>75,6.5,0,-0.0401
+Hospital B,standard,F,65-75,31.2,1,-1.0086
+Hospital B,standard,F,65-75,13.0,1,1.0473
+Hospital B,standard,M,<65,8.8,0,-0.2676
+Hospital B,standard,M,65-75,23.4,0,-1.0112
+Hospital B,standard,F,<65,21.6,1,0.1249
+Hospital B,standard,F,<65,33.9,0,-0.2194
+Hospital B,standard,F,<65,0.9,1,0.6006
+Hospital B,standard,F,65-75,20.2,0,-0.2931
+Hospital B,standard,F,<65,12.1,1,0.716
+Hospital B,standard,M,<65,9.1,1,1.5168
+Hospital B,standard,M,65-75,35.2,0,-1.4142
+Hospital B,standard,F,65-75,17.7,0,-0.7019
+Hospital B,standard,M,>75,19.3,1,-1.6241
+Hospital B,standard,F,<65,48.1,1,0.5295
+Hospital B,standard,F,65-75,19.7,0,1.7861
+Hospital B,standard,F,>75,27.9,0,0.1063
+Hospital B,standard,M,<65,20.4,1,1.2693
+Hospital B,standard,F,65-75,19.5,1,0.9216
+Hospital B,standard,F,<65,31.9,0,-0.5506
+Hospital B,standard,F,65-75,6.0,1,0.3026
+Hospital B,standard,M,>75,48.4,0,-1.4328
+Hospital B,standard,M,65-75,14.6,1,-1.4356
+Hospital B,standard,M,65-75,13.4,1,1.3987
+Hospital B,standard,M,<65,47.2,0,-0.2613
+Hospital B,standard,M,65-75,17.3,1,-1.3745
+Hospital B,standard,M,65-75,34.1,0,-1.1561
+Hospital B,standard,F,<65,48.8,0,0.2264
+Hospital B,standard,M,65-75,32.0,0,-1.4074
+Hospital B,standard,F,65-75,45.8,0,-1.8893
+Hospital B,standard,F,65-75,15.3,0,-0.4753
+Hospital B,standard,F,<65,31.8,0,-1.3498
+Hospital B,standard,F,65-75,23.2,0,-0.7681
+Hospital B,standard,M,>75,0.1,1,1.3729
+Hospital B,standard,F,>75,31.9,1,-1.9552
+Hospital B,standard,F,>75,3.7,1,1.0956
+Hospital B,standard,F,65-75,37.8,0,-0.3602
+Hospital B,standard,M,65-75,45.9,1,-1.1851
+Hospital B,standard,M,<65,44.3,0,-0.8256
+Hospital B,standard,F,<65,9.6,1,-0.5989
+Hospital B,standard,M,65-75,16.2,1,1.3688
+Hospital B,standard,F,65-75,13.4,0,-0.9138
+Hospital B,standard,M,<65,38.6,1,1.2141
+Hospital B,standard,F,65-75,33.5,1,0.268
+Hospital B,standard,M,>75,8.7,1,1.7931
+Hospital B,standard,M,65-75,23.6,1,-0.8733
+Hospital B,standard,F,<65,20.1,1,-0.1904
+Hospital B,standard,M,65-75,13.5,1,0.131
+Hospital B,standard,F,<65,10.4,0,-0.402
+Hospital B,standard,F,>75,17.3,1,-1.11
+Hospital B,standard,F,>75,19.4,1,0.7101
+Hospital B,standard,F,65-75,35.1,0,0.2205
+Hospital B,standard,F,<65,15.2,1,-1.3554
+Hospital B,standard,M,>75,1.8,1,0.0149
+Hospital B,standard,F,>75,50.4,1,-0.1757
+Hospital B,standard,F,<65,31.4,0,-1.0815
+Hospital B,standard,F,<65,2.7,1,1.2561
+Hospital B,standard,F,65-75,30.2,0,-1.0384
+Hospital B,standard,M,>75,13.3,0,0.8895
+Hospital B,standard,M,>75,0.1,1,-0.4992
+Hospital B,standard,F,>75,1.5,1,1.0597
+Hospital B,standard,F,>75,40.8,0,-1.7818
+Hospital B,standard,M,>75,37.7,1,0.162
+Hospital B,standard,M,65-75,3.7,1,1.8532
+Hospital B,standard,F,<65,59.5,0,-0.6267
+Hospital B,standard,M,<65,6.1,1,1.6161
+Hospital B,standard,M,>75,46.8,0,0.1511
+Hospital B,standard,F,<65,24.6,0,-1.1555
+Hospital B,standard,F,65-75,0.5,1,1.295
+Hospital B,standard,F,65-75,37.2,0,-1.724
+Hospital B,standard,M,>75,9.4,1,-0.534
+Hospital B,standard,M,<65,10.3,0,-0.1232
+Hospital B,standard,F,65-75,6.1,1,0.8121
+Hospital B,standard,M,<65,2.4,1,1.5298
+Hospital B,standard,M,<65,6.3,1,-0.7772
+Hospital B,standard,M,<65,6.7,0,-1.4861
+Hospital B,standard,F,65-75,47.0,1,-0.9103
+Hospital B,standard,F,65-75,6.6,1,1.7088
+Hospital B,standard,M,65-75,3.4,1,0.402
+Hospital B,standard,M,<65,21.6,0,-3.047
+Hospital B,standard,F,65-75,3.0,1,2.6611
+Hospital B,standard,F,65-75,37.7,0,-0.7299
+Hospital B,standard,F,<65,57.2,0,-1.5744
+Hospital B,standard,F,65-75,16.2,0,-0.5949
+Hospital B,standard,F,<65,18.6,1,-0.2697
+Hospital B,standard,F,65-75,23.1,1,-0.8348
+Hospital B,standard,F,65-75,27.4,1,-1.2913
+Hospital B,standard,F,65-75,16.8,0,-0.3626
+Hospital B,standard,F,>75,19.1,1,-0.275
+Hospital B,standard,M,<65,1.4,1,0.7073
+Hospital B,standard,F,<65,12.0,0,-1.8182
+Hospital B,standard,M,>75,26.1,1,0.6945
+Hospital B,standard,F,<65,37.6,0,0.6108
+Hospital B,standard,F,<65,9.6,1,1.2923
+Hospital B,standard,F,65-75,38.1,0,-1.0935
+Hospital B,standard,F,<65,4.7,1,-0.8861
+Hospital B,standard,F,65-75,3.1,1,1.4865
+Hospital B,standard,F,>75,10.2,1,-0.6559
+Hospital B,standard,F,65-75,6.8,1,0.734
+Hospital B,standard,M,65-75,16.7,1,0.3148
+Hospital B,standard,M,<65,13.7,1,0.1
+Hospital B,standard,M,>75,8.1,0,-0.8423
+Hospital B,standard,F,<65,0.1,1,0.6811
+Hospital B,standard,M,65-75,20.6,0,0.1275
+Hospital B,standard,F,<65,28.5,0,0.8977
+Hospital B,standard,M,65-75,35.7,0,-1.1472
+Hospital B,standard,M,65-75,29.3,0,-0.6914
+Hospital B,standard,M,<65,8.8,1,0.0543
+Hospital B,standard,M,>75,11.3,1,1.4972
+Hospital B,standard,F,<65,16.5,1,-0.5311
+Hospital B,standard,M,<65,51.0,0,-0.3739
+Hospital B,standard,M,>75,10.4,1,0.4025
+Hospital B,standard,M,65-75,9.4,0,-0.7889
+Hospital B,standard,M,>75,1.6,1,-0.4516
+Hospital B,standard,M,65-75,2.6,1,1.5067
+Hospital B,standard,F,<65,11.9,0,-0.4464
+Hospital B,standard,M,65-75,45.4,1,-0.3932
+Hospital B,standard,M,65-75,55.2,0,-1.2451
+Hospital B,standard,F,65-75,18.6,1,1.09
+Hospital B,standard,M,<65,3.5,1,0.271
+Hospital B,standard,F,>75,42.1,0,-1.5759
+Hospital B,standard,M,<65,5.6,1,-1.2264
+Hospital B,standard,F,>75,5.0,1,0.8891
+Hospital B,standard,M,65-75,21.2,1,-0.7485
+Hospital B,standard,M,<65,41.3,0,-0.7223
+Hospital B,standard,M,<65,12.0,0,-0.417
+Hospital B,standard,M,65-75,26.2,0,0.0349
+Hospital B,standard,F,<65,26.2,1,1.0824
+Hospital B,standard,M,>75,2.2,1,0.3618
+Hospital B,standard,F,<65,55.0,0,-0.0466
+Hospital B,standard,F,65-75,7.2,1,1.4152
+Hospital B,standard,M,<65,40.2,0,0.0257
+Hospital B,standard,F,65-75,23.2,0,0.0937
+Hospital B,standard,M,<65,35.8,1,-0.0021
+Hospital B,standard,F,65-75,20.7,1,-0.4999
+Hospital B,standard,M,65-75,9.3,1,-1.547
+Hospital B,standard,F,65-75,1.6,1,1.4576
+Hospital B,standard,F,65-75,25.1,0,-1.7934
+Hospital B,standard,F,65-75,10.8,1,1.3456
+Hospital B,standard,F,<65,0.9,1,0.1766
+Hospital B,standard,F,>75,9.9,1,2.724
+Hospital B,standard,F,65-75,0.2,1,-1.0609
+Hospital B,standard,M,65-75,9.3,0,-0.6649
+Hospital B,standard,M,65-75,0.9,1,0.5579
+Hospital B,standard,F,<65,34.8,0,-0.9422
+Hospital B,standard,M,65-75,7.9,1,0.0885
+Hospital B,standard,F,65-75,29.3,1,-0.9654
+Hospital B,standard,F,>75,11.4,1,0.6772
+Hospital B,standard,F,65-75,31.0,0,-1.1035
+Hospital B,standard,M,<65,7.7,1,2.5413
+Hospital B,standard,M,>75,0.5,1,-0.0221
+Hospital B,standard,F,<65,19.2,1,0.7608
+Hospital B,standard,M,65-75,21.5,1,0.782
+Hospital B,standard,M,>75,6.9,1,0.2929
+Hospital B,standard,M,>75,39.5,0,-0.0317
+Hospital B,standard,M,<65,8.8,1,-0.9194
+Hospital B,standard,F,65-75,11.8,0,-0.2343
+Hospital B,standard,F,<65,18.8,1,-0.1526
+Hospital B,standard,M,65-75,37.5,0,-1.0141
+Hospital B,standard,M,65-75,12.4,0,-0.262
+Hospital B,standard,M,>75,9.1,1,1.0079
+Hospital B,standard,F,<65,19.7,0,-1.1021
+Hospital B,standard,F,<65,38.7,1,2.1449
+Hospital B,standard,M,<65,34.0,0,-0.1595
+Hospital B,standard,F,<65,12.5,0,0.3828
+Hospital B,standard,M,65-75,55.4,0,-1.6161
+Hospital B,standard,F,65-75,48.7,1,1.0965
+Hospital B,standard,M,<65,22.5,1,-0.22
+Hospital B,standard,M,65-75,14.4,0,-1.5828
+Hospital B,standard,M,65-75,2.9,1,0.5658
+Hospital B,standard,M,>75,10.4,0,-1.1136
+Hospital B,standard,M,>75,4.1,1,1.1965
+Hospital B,standard,F,<65,27.0,1,0.3103
+Hospital B,standard,M,>75,11.0,1,1.161
+Hospital B,standard,M,<65,17.2,0,-0.8761
+Hospital B,standard,F,<65,6.5,0,-1.712
+Hospital B,standard,M,<65,11.6,0,-2.1589
+Hospital B,standard,F,>75,4.6,1,-0.9981
+Hospital B,standard,F,65-75,3.1,1,1.898
+Hospital B,standard,F,<65,7.1,0,0.3753
+Hospital B,standard,F,65-75,25.7,0,-0.5656
+Hospital B,standard,F,65-75,15.9,1,-0.7814
+Hospital B,standard,M,65-75,18.0,1,1.1706
+Hospital B,standard,F,>75,24.8,0,-0.527
+Hospital B,standard,M,<65,22.4,1,1.14
+Hospital B,standard,F,<65,6.0,1,0.5919
+Hospital B,standard,M,65-75,13.0,0,0.6693
+Hospital B,standard,F,65-75,18.3,1,0.8372
+Hospital B,standard,M,>75,9.0,0,-0.6436
+Hospital B,standard,M,<65,25.7,0,-2.8598
+Hospital B,standard,M,65-75,10.6,1,1.3691
+Hospital B,standard,F,65-75,35.9,0,0.1323
+Hospital B,standard,F,<65,12.1,0,-1.6914
+Hospital B,standard,F,<65,6.8,1,0.4894
+Hospital B,standard,M,>75,10.4,1,2.3731
+Hospital B,standard,F,>75,11.1,1,1.5968
+Hospital B,standard,F,>75,9.2,1,1.4444
+Hospital B,standard,F,>75,31.0,0,-0.1978
+Hospital B,standard,M,65-75,16.0,0,-0.6926
+Hospital B,standard,M,65-75,14.3,1,0.7339
+Hospital B,standard,M,<65,8.3,1,1.1452
+Hospital B,standard,M,65-75,9.6,0,-0.6527
+Hospital B,standard,F,<65,19.3,1,0.3376
+Hospital B,standard,M,65-75,25.9,0,-0.9313
+Hospital B,standard,M,>75,23.9,0,-0.6528
+Hospital B,standard,F,>75,20.6,1,0.9139
+Hospital B,standard,F,>75,15.0,1,1.5778
+Hospital B,standard,F,65-75,3.7,1,1.0059
+Hospital B,standard,M,65-75,14.1,1,1.0555
+Hospital B,standard,F,<65,11.7,0,2.1585
+Hospital B,standard,M,>75,20.3,1,-0.0207
+Hospital B,standard,M,65-75,23.8,0,-0.5306
+Hospital B,standard,F,65-75,11.5,1,1.1274
+Hospital B,standard,F,<65,16.3,0,-0.1701
+Hospital B,standard,F,>75,12.3,0,0.3521
+Hospital B,standard,M,65-75,17.9,0,-0.5439
+Hospital B,standard,F,65-75,13.0,0,0.8114
+Hospital B,standard,F,<65,50.8,1,0.0084
+Hospital B,standard,F,>75,5.4,1,1.539
+Hospital B,standard,F,<65,2.3,1,2.1618
+Hospital B,standard,F,65-75,25.9,1,-0.2178
+Hospital B,standard,F,<65,7.4,1,-0.9886
+Hospital B,standard,M,<65,3.2,1,-0.4897
+Hospital B,standard,F,65-75,4.0,1,-0.4012
+Hospital B,standard,M,65-75,38.8,0,0.0714
+Hospital B,standard,M,65-75,29.3,0,-0.6395
+Hospital B,standard,F,65-75,8.4,1,0.5248
+Hospital B,standard,M,65-75,21.5,0,-2.4549
+Hospital B,standard,M,65-75,32.9,0,-2.7118
+Hospital B,standard,M,<65,6.8,1,-0.2127
+Hospital B,standard,F,>75,30.8,0,-0.1715
+Hospital B,standard,M,>75,0.7,1,1.4617
+Hospital B,standard,M,65-75,7.9,0,-0.3452
+Hospital B,standard,F,>75,45.8,1,0.684
+Hospital B,standard,M,<65,18.1,1,0.4547
+Hospital B,standard,F,>75,0.3,1,0.0328
+Hospital B,standard,F,<65,25.9,1,-0.0684
+Hospital B,standard,F,<65,16.9,0,-1.142
+Hospital B,standard,F,<65,32.8,1,-0.5137
+Hospital B,standard,M,65-75,25.6,0,0.2498
+Hospital B,standard,F,<65,20.1,0,-0.2038
+Hospital B,standard,F,65-75,32.3,1,0.7826
+Hospital B,standard,M,65-75,24.9,1,-1.1395
+Hospital B,standard,M,>75,11.9,0,-1.4395
+Hospital B,standard,F,65-75,49.5,0,-0.1732
+Hospital B,standard,F,65-75,24.1,0,-0.6318
+Hospital B,standard,F,65-75,24.7,1,0.3114
+Hospital B,standard,M,<65,16.9,0,-0.522
+Hospital B,standard,F,>75,4.9,1,0.8648
+Hospital B,standard,M,>75,39.3,0,-1.0498
+Hospital B,standard,M,>75,19.7,0,-1.239
+Hospital B,standard,M,65-75,18.3,0,-0.7164
+Hospital B,standard,M,<65,18.4,1,-0.1577
+Hospital B,standard,M,<65,54.2,0,-1.439
+Hospital B,standard,F,<65,1.1,1,0.5893
+Hospital B,standard,M,>75,5.5,1,-0.0311
+Hospital B,standard,M,<65,34.8,1,0.0499
+Hospital B,standard,F,<65,2.0,1,-0.0677
+Hospital B,standard,F,65-75,6.3,0,-0.1235
+Hospital B,standard,F,65-75,5.5,1,1.0057
+Hospital B,standard,F,<65,7.3,0,2.0943
+Hospital B,standard,M,<65,21.3,0,-1.0652
+Hospital B,standard,M,<65,18.6,0,0.6995
+Hospital B,standard,M,65-75,0.1,1,1.0483
+Hospital B,standard,M,65-75,10.8,0,-1.2426
+Hospital B,standard,M,65-75,45.0,0,0.103
+Hospital B,standard,F,>75,7.5,1,0.1841
+Hospital B,standard,F,<65,11.6,1,0.2978
+Hospital B,standard,F,<65,22.7,0,-2.3295
+Hospital B,standard,F,>75,57.7,0,-0.0309
+Hospital B,standard,F,<65,31.3,0,0.3164
+Hospital B,standard,F,<65,11.2,1,-0.9512
+Hospital B,standard,F,<65,37.8,1,0.6258
+Hospital B,standard,F,65-75,0.6,1,2.1633
+Hospital B,standard,F,<65,52.1,0,-0.1946
+Hospital B,standard,M,>75,10.1,1,0.5761
+Hospital B,standard,F,>75,18.5,1,-0.8676
+Hospital B,standard,M,<65,15.9,1,0.2621
+Hospital B,standard,M,<65,7.6,1,-1.3239
+Hospital B,standard,F,>75,40.2,1,0.1226
+Hospital B,standard,M,>75,30.4,0,-1.613
+Hospital B,standard,M,<65,31.4,0,-1.3262
+Hospital B,standard,M,<65,9.9,1,0.7026
+Hospital B,standard,M,65-75,24.4,0,0.5501
+Hospital B,standard,F,65-75,6.6,1,-0.3418
+Hospital B,standard,F,<65,26.4,0,-2.2076
+Hospital B,standard,F,>75,27.8,1,0.9412
+Hospital B,standard,M,65-75,4.4,1,1.4613
+Hospital B,standard,F,<65,3.8,1,1.1994
+Hospital B,standard,F,65-75,59.4,0,0.3752
+Hospital B,standard,F,<65,57.1,0,-1.4544
+Hospital B,standard,M,<65,44.1,0,-0.3982
+Hospital B,standard,M,>75,23.7,0,-1.086
+Hospital B,standard,F,>75,1.2,1,2.2674
+Hospital B,standard,F,>75,19.2,1,0.6464
+Hospital B,standard,F,>75,20.3,0,-0.8826
+Hospital B,standard,F,65-75,1.2,1,0.4398
+Hospital B,standard,M,>75,3.0,1,-0.0017
+Hospital B,standard,F,65-75,4.5,1,-0.2608
+Hospital B,standard,F,65-75,13.5,0,0.0257
+Hospital B,standard,F,65-75,4.2,1,0.1686
+Hospital B,standard,F,>75,11.6,0,0.5088
+Hospital B,standard,M,>75,23.6,0,0.1326
+Hospital B,standard,M,>75,6.6,0,0.367
+Hospital B,standard,F,65-75,6.6,1,0.5006
+Hospital B,standard,M,>75,6.4,0,-0.3203
+Hospital B,standard,M,<65,40.3,0,-1.4978
+Hospital B,standard,M,<65,27.0,0,0.4581
+Hospital B,standard,F,65-75,10.8,0,-0.872
+Hospital B,standard,F,<65,20.3,0,-1.3477
+Hospital C,low-dose,F,<65,22.7,1,1.0884
+Hospital C,low-dose,F,<65,50.6,0,0.1935
+Hospital C,low-dose,F,65-75,21.3,0,0.7241
+Hospital C,low-dose,M,>75,37.0,0,0.7059
+Hospital C,low-dose,M,<65,49.2,0,-0.457
+Hospital C,low-dose,M,65-75,9.5,1,-1.5607
+Hospital C,low-dose,F,65-75,5.3,1,1.0377
+Hospital C,low-dose,M,>75,5.3,1,0.8282
+Hospital C,low-dose,F,<65,5.1,1,0.8536
+Hospital C,low-dose,M,<65,0.8,1,-0.1527
+Hospital C,low-dose,M,>75,38.0,0,0.0671
+Hospital C,low-dose,M,65-75,1.6,1,0.1671
+Hospital C,low-dose,F,>75,1.8,1,1.9433
+Hospital C,low-dose,M,>75,51.0,0,-0.4335
+Hospital C,low-dose,M,<65,26.5,0,0.0858
+Hospital C,low-dose,F,<65,35.3,0,0.9715
+Hospital C,low-dose,F,65-75,25.5,0,-0.435
+Hospital C,low-dose,M,65-75,0.2,1,-0.4312
+Hospital C,low-dose,M,65-75,16.2,1,-2.135
+Hospital C,low-dose,F,<65,35.5,1,0.4202
+Hospital C,low-dose,F,<65,19.3,1,-0.6078
+Hospital C,low-dose,F,>75,8.1,1,-0.8226
+Hospital C,low-dose,M,65-75,26.6,0,-0.8582
+Hospital C,low-dose,F,65-75,29.3,1,-2.1249
+Hospital C,low-dose,M,65-75,56.6,0,-2.1272
+Hospital C,low-dose,F,>75,25.7,1,2.26
+Hospital C,low-dose,M,<65,50.2,0,-0.0794
+Hospital C,low-dose,F,<65,11.8,1,0.5117
+Hospital C,low-dose,M,65-75,16.3,0,1.3137
+Hospital C,low-dose,M,>75,18.9,1,-0.3574
+Hospital C,low-dose,F,>75,29.3,0,-2.1354
+Hospital C,low-dose,F,65-75,30.2,0,-1.1016
+Hospital C,low-dose,F,>75,4.4,1,0.146
+Hospital C,low-dose,M,<65,16.0,1,-0.0077
+Hospital C,low-dose,F,<65,12.3,1,-1.2807
+Hospital C,low-dose,M,<65,0.9,1,-0.3609
+Hospital C,low-dose,F,>75,23.9,0,-0.4757
+Hospital C,low-dose,F,>75,10.5,1,0.5989
+Hospital C,low-dose,F,>75,9.6,1,-0.7865
+Hospital C,low-dose,F,65-75,15.3,0,2.3333
+Hospital C,low-dose,F,<65,25.9,0,-0.2263
+Hospital C,low-dose,M,<65,39.8,0,0.2044
+Hospital C,low-dose,F,65-75,11.4,1,0.9031
+Hospital C,low-dose,M,>75,31.8,0,-1.148
+Hospital C,low-dose,F,>75,15.6,0,-0.3808
+Hospital C,low-dose,M,>75,33.6,0,0.8475
+Hospital C,low-dose,F,>75,12.5,1,0.2675
+Hospital C,low-dose,M,<65,15.5,1,0.8528
+Hospital C,low-dose,F,>75,13.7,1,-1.7825
+Hospital C,low-dose,F,<65,0.2,1,2.7574
+Hospital C,low-dose,M,<65,5.4,1,0.2638
+Hospital C,low-dose,M,<65,33.3,0,-1.197
+Hospital C,low-dose,M,<65,22.4,1,0.5286
+Hospital C,low-dose,F,<65,7.0,1,-0.776
+Hospital C,low-dose,F,65-75,8.3,1,0.0058
+Hospital C,low-dose,F,<65,45.9,0,-1.3894
+Hospital C,low-dose,M,65-75,7.3,1,1.5422
+Hospital C,low-dose,F,>75,17.3,0,-0.9294
+Hospital C,low-dose,M,>75,4.7,1,2.1967
+Hospital C,low-dose,M,65-75,23.9,0,-0.1374
+Hospital C,low-dose,F,>75,17.6,0,-1.542
+Hospital C,low-dose,M,65-75,15.9,0,0.499
+Hospital C,low-dose,F,<65,36.2,1,0.2499
+Hospital C,low-dose,F,>75,1.4,1,0.6214
+Hospital C,low-dose,M,65-75,41.7,1,-0.5775
+Hospital C,low-dose,M,65-75,5.7,1,1.0991
+Hospital C,low-dose,F,<65,13.7,1,-2.0638
+Hospital C,low-dose,F,<65,1.6,1,1.4766
+Hospital C,low-dose,M,<65,17.7,0,-1.6561
+Hospital C,low-dose,M,>75,39.4,1,0.295
+Hospital C,low-dose,F,<65,1.5,1,1.0147
+Hospital C,low-dose,M,<65,51.3,0,0.4494
+Hospital C,low-dose,F,>75,10.2,1,1.1159
+Hospital C,low-dose,M,65-75,1.3,1,1.4048
+Hospital C,low-dose,M,65-75,5.3,1,0.6075
+Hospital C,low-dose,M,<65,6.3,1,0.9957
+Hospital C,low-dose,M,<65,28.2,0,-0.3489
+Hospital C,low-dose,M,65-75,30.2,0,-1.6582
+Hospital C,low-dose,F,>75,11.0,0,-0.0621
+Hospital C,low-dose,F,>75,15.8,0,-0.4534
+Hospital C,low-dose,M,>75,21.0,0,-0.3736
+Hospital C,low-dose,M,<65,22.1,1,1.186
+Hospital C,low-dose,M,>75,19.1,1,0.9059
+Hospital C,low-dose,F,65-75,29.0,1,0.0903
+Hospital C,low-dose,M,<65,16.7,1,1.2223
+Hospital C,low-dose,F,<65,0.8,1,-1.7038
+Hospital C,low-dose,M,>75,1.6,1,0.1608
+Hospital C,low-dose,F,>75,20.5,1,-0.6812
+Hospital C,low-dose,F,<65,11.0,1,-0.0315
+Hospital C,low-dose,F,<65,25.1,0,-0.8898
+Hospital C,low-dose,M,>75,5.8,1,-0.7228
+Hospital C,low-dose,F,<65,18.3,0,-1.1434
+Hospital C,low-dose,M,65-75,0.6,1,2.011
+Hospital C,low-dose,M,>75,13.6,0,-0.6707
+Hospital C,low-dose,F,<65,35.1,0,1.354
+Hospital C,low-dose,F,>75,12.1,1,-2.6168
+Hospital C,low-dose,M,65-75,9.8,0,0.6187
+Hospital C,low-dose,M,65-75,22.9,0,-0.7722
+Hospital C,low-dose,F,<65,29.6,0,-1.7737
+Hospital C,low-dose,F,<65,6.2,0,-1.7459
+Hospital C,low-dose,F,65-75,3.1,1,0.5843
+Hospital C,low-dose,M,<65,26.0,0,0.9696
+Hospital C,low-dose,M,<65,26.2,1,-1.0379
+Hospital C,low-dose,F,>75,15.7,0,-0.9237
+Hospital C,low-dose,M,65-75,9.5,1,1.5898
+Hospital C,low-dose,M,<65,17.1,1,0.2364
+Hospital C,low-dose,F,65-75,12.4,0,1.5267
+Hospital C,low-dose,F,65-75,58.7,0,1.1406
+Hospital C,low-dose,M,65-75,6.7,1,1.3375
+Hospital C,low-dose,F,<65,9.3,1,1.5685
+Hospital C,low-dose,F,<65,0.3,1,0.6394
+Hospital C,low-dose,F,65-75,14.3,0,0.0327
+Hospital C,low-dose,F,65-75,18.6,0,0.3639
+Hospital C,low-dose,M,65-75,6.6,1,0.9167
+Hospital C,low-dose,M,65-75,7.8,1,-1.1905
+Hospital C,low-dose,F,65-75,38.0,0,-0.4421
+Hospital C,low-dose,M,>75,1.9,1,1.1973
+Hospital C,low-dose,M,>75,16.9,1,1.1857
+Hospital C,low-dose,F,<65,2.1,1,1.6426
+Hospital C,low-dose,F,>75,22.8,0,0.5617
+Hospital C,low-dose,M,65-75,10.2,1,-1.5549
+Hospital C,low-dose,M,<65,23.0,0,-1.7126
+Hospital C,low-dose,M,<65,11.2,0,0.341
+Hospital C,low-dose,F,>75,3.4,1,-0.6138
+Hospital C,low-dose,F,65-75,7.9,0,-0.169
+Hospital C,low-dose,M,<65,14.7,0,-0.4238
+Hospital C,low-dose,F,<65,14.0,0,1.6931
+Hospital C,low-dose,M,<65,6.3,1,-0.3215
+Hospital C,low-dose,F,<65,12.5,1,-0.0403
+Hospital C,low-dose,F,<65,22.5,0,0.6567
+Hospital C,low-dose,F,65-75,2.5,1,0.6951
+Hospital C,low-dose,F,<65,14.7,1,-0.0939
+Hospital C,low-dose,M,65-75,17.1,0,-1.5654
+Hospital C,low-dose,M,65-75,1.0,1,0.7781
+Hospital C,low-dose,F,65-75,3.3,1,0.0293
+Hospital C,low-dose,F,65-75,39.1,0,-1.5882
+Hospital C,low-dose,F,65-75,0.4,1,-0.1049
+Hospital C,low-dose,F,65-75,18.8,0,0.6352
+Hospital C,low-dose,M,<65,38.2,0,-0.8664
+Hospital C,low-dose,F,>75,24.9,1,0.0367
+Hospital C,low-dose,M,65-75,12.5,1,0.9708
+Hospital C,low-dose,M,65-75,12.7,1,0.4357
+Hospital C,low-dose,F,65-75,15.9,0,1.4959
+Hospital C,low-dose,M,65-75,1.1,1,1.0547
+Hospital C,low-dose,M,<65,27.3,1,-0.672
+Hospital C,low-dose,M,65-75,2.1,1,0.7792
+Hospital C,low-dose,M,>75,11.3,0,0.341
+Hospital C,low-dose,M,<65,11.7,0,0.7209
+Hospital C,low-dose,M,65-75,4.6,1,1.3012
+Hospital C,low-dose,F,<65,5.7,1,0.9288
+Hospital C,low-dose,F,>75,15.9,1,-1.7948
+Hospital C,low-dose,F,65-75,19.8,0,-3.4785
+Hospital C,low-dose,F,<65,3.0,1,0.7364
+Hospital C,low-dose,M,<65,47.2,0,-1.444
+Hospital C,low-dose,M,<65,21.4,0,-0.6969
+Hospital C,low-dose,F,65-75,28.4,0,-1.3692
+Hospital C,low-dose,M,65-75,28.4,0,0.5051
+Hospital C,low-dose,F,<65,13.4,1,-0.5599
+Hospital C,low-dose,M,65-75,48.7,0,-1.9298
+Hospital C,low-dose,F,65-75,24.4,1,-0.7727
+Hospital C,low-dose,M,>75,59.5,0,-1.0717
+Hospital C,low-dose,M,>75,8.3,0,-1.0167
+Hospital C,low-dose,F,65-75,51.7,0,-1.6774
+Hospital C,low-dose,M,65-75,9.8,1,-1.2185
+Hospital C,low-dose,M,65-75,24.8,0,1.3089
+Hospital C,low-dose,F,>75,8.7,0,1.2568
+Hospital C,low-dose,M,65-75,2.2,1,0.0416
+Hospital C,low-dose,M,<65,29.3,1,0.1168
+Hospital C,low-dose,M,<65,34.9,0,-0.1276
+Hospital C,low-dose,M,<65,24.1,1,0.6617
+Hospital C,low-dose,M,<65,41.6,0,-0.4436
+Hospital C,low-dose,F,>75,2.8,1,-0.1365
+Hospital C,low-dose,F,<65,21.1,1,1.3566
+Hospital C,low-dose,M,65-75,19.4,0,0.1393
+Hospital C,low-dose,F,65-75,50.9,0,-1.0404
+Hospital C,low-dose,F,65-75,7.0,0,-3.1425
+Hospital C,low-dose,F,65-75,19.0,1,-0.999
+Hospital C,low-dose,M,>75,33.0,0,0.2981
+Hospital C,low-dose,M,65-75,14.0,1,-1.6773
+Hospital C,low-dose,F,<65,24.1,0,-1.3054
+Hospital C,low-dose,F,65-75,24.6,0,0.0181
+Hospital C,low-dose,M,>75,27.9,0,0.6115
+Hospital C,low-dose,M,65-75,2.3,1,0.8246
+Hospital C,low-dose,F,<65,48.1,0,-1.5201
+Hospital C,low-dose,M,65-75,42.9,0,0.0261
+Hospital C,low-dose,F,>75,20.7,1,-0.7069
+Hospital C,low-dose,M,65-75,28.9,1,-0.9545
+Hospital C,low-dose,F,<65,16.9,0,-0.2639
+Hospital C,low-dose,M,>75,19.5,1,-0.8584
+Hospital C,low-dose,F,>75,1.8,1,0.1905
+Hospital C,low-dose,M,>75,44.7,0,-0.8461
+Hospital C,low-dose,M,<65,31.9,1,-0.2568
+Hospital C,low-dose,F,<65,16.8,0,0.7305
+Hospital C,low-dose,F,65-75,6.5,0,1.47
+Hospital C,low-dose,M,65-75,13.7,1,0.1667
+Hospital C,low-dose,M,<65,32.0,0,1.2837
+Hospital C,low-dose,F,65-75,30.2,1,-0.4478
+Hospital C,low-dose,F,<65,18.3,0,-0.7429
+Hospital C,low-dose,F,<65,13.2,0,0.7054
+Hospital C,low-dose,M,<65,14.4,1,-1.1096
+Hospital C,low-dose,M,<65,19.2,1,-0.5819
+Hospital C,low-dose,M,<65,8.3,1,0.2918
+Hospital C,low-dose,M,65-75,1.8,1,-0.8143
+Hospital C,low-dose,F,>75,8.9,1,1.9578
+Hospital C,low-dose,F,65-75,10.2,1,0.2225
+Hospital C,low-dose,F,65-75,20.0,0,-0.6025
+Hospital C,low-dose,F,<65,23.1,0,1.2121
+Hospital C,low-dose,M,>75,22.1,1,-0.2121
+Hospital C,low-dose,M,65-75,15.4,0,-1.4435
+Hospital C,low-dose,M,>75,14.2,0,-1.8119
+Hospital C,low-dose,F,65-75,7.3,1,-0.6596
+Hospital C,low-dose,F,<65,25.6,1,0.6038
+Hospital C,low-dose,F,65-75,30.5,0,-1.9167
+Hospital C,low-dose,M,<65,45.2,0,-1.2008
+Hospital C,low-dose,M,>75,24.8,1,2.5697
+Hospital C,low-dose,F,65-75,40.8,0,0.4584
+Hospital C,low-dose,M,65-75,44.3,1,0.6602
+Hospital C,low-dose,M,65-75,40.7,0,1.5398
+Hospital C,low-dose,M,>75,14.2,1,-0.7718
+Hospital C,low-dose,M,<65,3.7,1,0.0405
+Hospital C,low-dose,M,65-75,10.9,1,-0.1158
+Hospital C,low-dose,F,>75,10.3,1,0.2624
+Hospital C,low-dose,F,<65,25.8,0,0.2821
+Hospital C,low-dose,M,65-75,38.6,1,0.0655
+Hospital C,low-dose,M,65-75,8.7,1,-1.1896
+Hospital C,low-dose,M,<65,19.4,1,0.7556
+Hospital C,low-dose,F,65-75,24.8,1,1.3183
+Hospital C,low-dose,M,<65,16.1,1,1.2833
+Hospital C,low-dose,F,65-75,11.6,1,-1.4132
+Hospital C,low-dose,F,65-75,11.5,0,-1.6747
+Hospital C,low-dose,M,65-75,17.8,1,-0.8889
+Hospital C,low-dose,F,65-75,35.1,0,0.2953
+Hospital C,low-dose,F,<65,8.4,1,1.058
+Hospital C,low-dose,F,65-75,6.4,1,0.086
+Hospital C,low-dose,F,65-75,19.7,0,-1.6605
+Hospital C,low-dose,F,65-75,5.4,1,0.9348
+Hospital C,low-dose,F,>75,6.7,0,1.6336
+Hospital C,low-dose,F,65-75,6.5,0,1.3829
+Hospital C,low-dose,F,65-75,8.7,0,-0.2255
+Hospital C,low-dose,F,>75,31.2,0,-1.3168
+Hospital C,low-dose,M,<65,11.7,1,0.7737
+Hospital C,low-dose,F,<65,6.3,0,-0.8093
+Hospital C,low-dose,M,>75,37.0,0,0.0932
+Hospital C,low-dose,M,65-75,14.8,1,1.4376
+Hospital C,low-dose,F,<65,40.4,1,-1.8432
+Hospital C,low-dose,F,65-75,3.6,1,-1.3213
+Hospital C,low-dose,F,65-75,28.0,0,-0.2156
+Hospital C,low-dose,F,65-75,31.8,0,0.6712
+Hospital C,low-dose,F,<65,9.0,0,-0.1819
+Hospital C,low-dose,F,>75,22.5,1,0.7247
+Hospital C,low-dose,M,65-75,2.8,1,-1.2096
+Hospital C,low-dose,F,<65,10.7,1,-1.0124
+Hospital C,low-dose,F,<65,20.6,0,-0.6837
+Hospital C,low-dose,M,>75,6.1,0,-1.0551
+Hospital C,low-dose,F,65-75,3.1,1,1.0864
+Hospital C,low-dose,M,<65,29.8,0,-1.4791
+Hospital C,low-dose,F,65-75,1.0,1,-1.1026
+Hospital C,low-dose,F,<65,39.0,0,-0.3395
+Hospital C,low-dose,F,>75,28.9,0,1.6701
+Hospital C,low-dose,F,<65,7.3,1,1.1318
+Hospital C,low-dose,M,65-75,38.6,1,-1.0476
+Hospital C,low-dose,F,>75,6.3,1,-0.7613
+Hospital C,low-dose,F,>75,1.2,1,-0.393
+Hospital C,low-dose,M,<65,47.2,0,0.8614
+Hospital C,low-dose,M,65-75,1.6,1,1.3441
+Hospital C,low-dose,F,<65,5.3,1,-0.3177
+Hospital C,low-dose,M,<65,3.2,1,-0.9878
+Hospital C,low-dose,M,<65,53.5,0,-1.1653
+Hospital C,low-dose,M,<65,47.7,0,-0.8051
+Hospital C,low-dose,F,<65,1.6,1,-2.0257
+Hospital C,low-dose,M,65-75,2.1,1,0.1956
+Hospital C,low-dose,F,<65,47.2,0,-2.8451
+Hospital C,low-dose,M,65-75,45.8,0,1.1372
+Hospital C,low-dose,F,>75,7.8,0,0.25
+Hospital C,low-dose,F,>75,5.2,1,-0.0468
+Hospital C,low-dose,M,<65,11.3,0,-0.333
+Hospital C,low-dose,F,65-75,8.7,0,1.0657
+Hospital C,low-dose,M,65-75,30.8,0,-1.2631
+Hospital C,low-dose,F,>75,6.2,0,1.662
+Hospital C,low-dose,M,<65,7.1,1,1.0363
+Hospital C,low-dose,M,<65,32.0,0,-0.6262
+Hospital C,low-dose,M,>75,36.3,1,-0.0803
+Hospital C,low-dose,M,65-75,23.5,0,1.5952
+Hospital C,low-dose,F,>75,41.8,0,0.2157
+Hospital C,low-dose,F,65-75,13.9,0,-0.9074
+Hospital C,low-dose,F,>75,0.5,1,1.9197
+Hospital C,low-dose,F,<65,8.0,1,0.1484
+Hospital C,low-dose,M,65-75,49.2,0,0.4246
+Hospital C,low-dose,F,65-75,11.9,1,-0.5956
+Hospital C,low-dose,M,<65,51.9,0,1.282
+Hospital C,low-dose,F,65-75,9.4,0,-0.6973
+Hospital C,low-dose,F,>75,17.3,0,0.8779
+Hospital C,low-dose,F,<65,33.4,0,1.1234
+Hospital C,low-dose,F,65-75,33.9,0,-0.4731
+Hospital C,low-dose,F,65-75,51.6,0,1.2271
+Hospital C,low-dose,M,<65,1.6,1,-0.885
+Hospital C,low-dose,M,<65,38.0,0,0.9114
+Hospital C,low-dose,M,<65,50.4,0,0.053
+Hospital C,low-dose,M,65-75,25.8,1,-0.7496
+Hospital C,low-dose,M,<65,20.1,1,-0.0176
+Hospital C,low-dose,M,65-75,27.0,0,-2.0461
+Hospital C,low-dose,M,<65,10.3,0,-0.2629
+Hospital C,low-dose,F,<65,2.9,1,0.4564
+Hospital C,low-dose,M,<65,52.7,1,0.8634
+Hospital C,low-dose,F,<65,3.3,1,0.7637
+Hospital C,low-dose,M,<65,15.8,0,0.1436
+Hospital C,low-dose,M,<65,31.4,0,1.0313
+Hospital C,low-dose,M,<65,14.2,1,1.295
+Hospital C,low-dose,F,<65,18.8,1,0.3848
+Hospital C,low-dose,F,>75,19.0,0,0.5009
+Hospital C,low-dose,F,65-75,10.4,1,0.5017
+Hospital C,low-dose,F,>75,18.9,0,0.3361
+Hospital C,low-dose,F,65-75,14.8,0,-1.6455
+Hospital C,low-dose,M,65-75,30.0,1,1.9997
+Hospital C,low-dose,M,<65,37.8,0,0.9729
+Hospital C,low-dose,M,<65,58.8,0,0.1385
+Hospital C,low-dose,F,>75,39.2,1,1.3918
+Hospital C,low-dose,M,65-75,15.9,1,1.2068
+Hospital C,low-dose,M,65-75,39.7,0,-0.004
+Hospital C,low-dose,M,65-75,9.8,1,-0.0425
+Hospital C,low-dose,F,<65,0.0,1,0.251
+Hospital C,low-dose,M,65-75,24.7,1,0.5537
+Hospital C,low-dose,F,65-75,48.5,0,-1.8816
+Hospital C,low-dose,F,65-75,3.8,1,2.1341
+Hospital C,low-dose,M,>75,19.9,1,-2.1488
+Hospital C,low-dose,M,65-75,31.7,1,-1.5413
+Hospital C,low-dose,M,65-75,47.5,0,-0.9708
+Hospital C,low-dose,F,65-75,8.3,1,-0.6885
+Hospital C,low-dose,F,65-75,36.8,1,-1.9626
+Hospital C,low-dose,M,<65,10.2,0,-0.9156
+Hospital C,low-dose,M,>75,35.9,0,-0.4108
+Hospital C,low-dose,M,65-75,17.8,1,-0.2467
+Hospital C,low-dose,F,65-75,15.5,0,-0.0339
+Hospital C,low-dose,F,65-75,58.5,0,0.9033
+Hospital C,low-dose,F,<65,12.9,1,-0.972
+Hospital C,low-dose,F,65-75,3.9,1,-0.6001
+Hospital C,low-dose,M,>75,42.9,0,0.4923
+Hospital C,low-dose,F,>75,11.8,0,-1.2453
+Hospital C,low-dose,F,<65,6.0,1,-0.5084
+Hospital C,low-dose,F,>75,35.7,0,-0.1147
+Hospital C,low-dose,M,<65,17.9,0,1.8833
+Hospital C,low-dose,M,65-75,26.6,1,-0.4328
+Hospital C,low-dose,M,>75,10.3,1,-0.2444
+Hospital C,low-dose,F,65-75,39.0,1,-1.7898
+Hospital C,low-dose,F,<65,10.0,1,0.0419
+Hospital C,low-dose,M,>75,16.7,1,-0.3031
+Hospital C,low-dose,M,>75,51.2,0,-1.2064
+Hospital C,low-dose,M,<65,9.7,1,1.0619
+Hospital C,low-dose,F,65-75,49.6,0,0.1856
+Hospital C,low-dose,M,>75,58.5,0,-1.2382
+Hospital C,low-dose,M,65-75,12.1,1,-0.8369
+Hospital C,low-dose,F,65-75,6.0,1,0.7407
+Hospital C,low-dose,M,>75,10.6,0,0.2456
+Hospital C,low-dose,M,>75,15.7,0,-1.6166
+Hospital C,low-dose,M,<65,22.5,0,1.0579
+Hospital C,low-dose,F,<65,12.1,0,1.6666
+Hospital C,low-dose,F,65-75,43.6,0,0.7412
+Hospital C,low-dose,M,>75,16.7,0,0.6682
+Hospital C,low-dose,M,>75,8.2,0,1.8338
+Hospital C,low-dose,F,65-75,48.4,0,-0.1909
+Hospital C,low-dose,M,65-75,8.9,1,-0.1099
+Hospital C,low-dose,F,>75,23.5,1,1.2616
+Hospital C,low-dose,M,<65,55.0,0,2.032
+Hospital C,low-dose,F,<65,49.7,0,-0.0698
+Hospital C,low-dose,M,65-75,11.1,1,1.5257
+Hospital C,low-dose,M,65-75,4.3,1,-1.5913
+Hospital C,low-dose,M,65-75,7.8,1,0.1679
+Hospital C,low-dose,M,65-75,26.6,0,-0.0887
+Hospital C,low-dose,M,65-75,49.0,0,-0.6121
+Hospital C,low-dose,F,<65,32.9,1,-2.131
+Hospital C,low-dose,M,<65,35.7,0,-1.9556
+Hospital C,low-dose,M,65-75,16.0,0,-0.2597
+Hospital C,low-dose,M,65-75,44.3,0,-1.7906
+Hospital C,low-dose,F,65-75,25.1,0,-0.7059
+Hospital C,low-dose,M,65-75,9.3,0,0.1415
+Hospital C,low-dose,M,>75,26.9,0,-1.0394
+Hospital C,low-dose,M,<65,5.9,1,2.2974
+Hospital C,low-dose,F,<65,11.3,0,-0.5208
+Hospital C,low-dose,M,<65,42.2,0,0.1049
+Hospital C,low-dose,F,65-75,6.8,0,-0.3428
+Hospital C,low-dose,F,65-75,19.7,0,0.8656
+Hospital C,low-dose,F,>75,0.5,1,-1.0443
+Hospital C,low-dose,F,<65,0.7,1,0.7335
+Hospital C,low-dose,M,>75,14.3,0,-0.8429
+Hospital C,low-dose,M,<65,6.5,1,0.9544
+Hospital C,low-dose,M,<65,15.5,0,-0.4633
+Hospital C,low-dose,M,65-75,38.8,0,-1.8366
+Hospital C,low-dose,F,65-75,26.8,0,1.3715
+Hospital C,low-dose,M,<65,8.6,1,-1.5547
+Hospital C,low-dose,M,<65,15.0,1,-1.7108
+Hospital C,low-dose,F,>75,25.5,1,-0.6469
+Hospital C,low-dose,F,>75,15.1,0,0.7938
+Hospital C,low-dose,M,<65,25.0,0,-2.6402
+Hospital C,low-dose,M,<65,23.8,0,-0.9217
+Hospital C,low-dose,F,>75,0.7,1,-0.4325
+Hospital C,low-dose,M,<65,46.9,0,-2.7394
+Hospital C,low-dose,M,<65,18.9,0,-1.6536
+Hospital C,low-dose,F,65-75,15.7,1,1.3693
+Hospital C,low-dose,M,65-75,13.8,0,0.6891
+Hospital C,low-dose,F,<65,12.1,1,0.859
