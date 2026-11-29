@@ -24,6 +24,8 @@ Since January 2025 I have been conducting research collaboration with [Rhodes Un
 
 **Research interests:** medical image analysis · multimodal clinical AI · trustworthy and explainable AI · robustness and generalisation · representation learning · AI for global health.
 
+Try [Validation Lab]({{ '/validation-lab/' | relative_url }}) to compare model performance across hospitals, or browse my [projects and demos]({{ '/projects/' | relative_url }}).
+
 <div class="research-highlights">
 
 <div class="research-item">
