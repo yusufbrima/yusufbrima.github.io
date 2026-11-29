@@ -45,6 +45,15 @@ let example;
 let loadingExample = false;
 let view = 'roc';
 
+if ('IntersectionObserver' in window) {
+  const workflow = byId('workflow-steps');
+  const visibleFraction = 0.2;
+  const observer = new IntersectionObserver(([{ intersectionRatio }]) => {
+    workflow.classList.toggle('is-visible', intersectionRatio >= visibleFraction);
+  }, { threshold: visibleFraction });
+  observer.observe(workflow);
+}
+
 function chartCohorts() {
   const { sites, data } = active;
   if (select.value !== 'all') return [data.cohorts.find(({ id }) => id === select.value)];
