@@ -42,6 +42,7 @@ const buttons = [...document.querySelectorAll('[data-chart]')];
 const refreshPlot = connectPlot(canvas, byId('plot-tooltip'), byId('plot-marker'));
 let active;
 let example;
+let loadingExample = false;
 let view = 'roc';
 
 function chartCohorts() {
@@ -170,7 +171,8 @@ function mount(data, uploaded = false) {
   slider.value = data.thresholdMin === 0 ? 50 : 25;
   byId('range-min').textContent = `${data.thresholdMin}% · More alerts`;
   byId('range-max').textContent = `${data.thresholdMax}% · Fewer alerts`;
-  byId('cohort-size').textContent = `${profile.name} · ${count(data.cohorts[0].n)} records · ${uploaded ? 'Your CSV' : 'Synthetic example'}`;
+  const classes = task === 'multiclass' ? ` · ${count(data.labels.length)} classes` : '';
+  byId('cohort-size').textContent = `${profile.name}${classes} · ${count(data.cohorts[0].n)} records · ${uploaded ? 'Your CSV' : 'Synthetic example'}`;
   byId('sites-panel').hidden = sites.length === 0;
   byId('load-example').hidden = !uploaded && task === 'binary';
   byId('result-actions').hidden = false;
@@ -194,7 +196,15 @@ for (const button of buttons) {
   });
 }
 function showExample() {
-  if (example && (active?.uploaded || active?.task !== 'binary')) mount(example);
+  if (!example || (!byId('dashboard').hidden && !active?.uploaded && active?.task === 'binary')) return;
+  if (!fileInput.files.length) {
+    sourceRequest += 1;
+    openFile(null);
+    taskInput.value = 'binary';
+    updateUploadTask();
+  }
+  loadingExample = false;
+  mount(example);
 }
 byId('hero-example').addEventListener('click', showExample);
 byId('load-example').addEventListener('click', showExample);
@@ -207,10 +217,12 @@ fetch('./analysis.json')
   .then((data) => {
     example = data;
     renderFinding(data.cohorts.filter(({ id }) => id !== 'all'));
-    if (!active) mount(data);
+    if (!active && !loadingExample && !fileInput.files.length) mount(data);
   })
   .catch((error) => {
-    if (!active) byId('load-status').textContent = 'The example results could not load. You can still validate your own CSV.';
+    if (!active && !loadingExample && !fileInput.files.length) {
+      byId('load-status').textContent = 'The example results could not load. You can still validate your own CSV.';
+    }
     console.error(error);
   });
 
@@ -319,7 +331,14 @@ function updateUploadTask() {
   if (header) mapColumns();
 }
 
-function openFile(file, exampleTask = null) {
+function showResultsStatus(message) {
+  byId('load-status').textContent = message;
+  byId('load-status').hidden = false;
+  byId('dashboard').hidden = true;
+  byId('result-actions').hidden = true;
+}
+
+function openFile(file, sample = null) {
   worker?.terminate();
   worker = undefined;
   header = undefined;
@@ -332,7 +351,10 @@ function openFile(file, exampleTask = null) {
   try {
     worker = new Worker('./validator.js');
   } catch {
-    uploadStatus('This browser could not start the local validator. Reload the page to try again.', true);
+    const message = 'This browser could not start the local validator. Reload the page to try again.';
+    uploadStatus(message, true);
+    if (sample) showResultsStatus(message);
+    loadingExample = false;
     return;
   }
   const current = worker;
@@ -345,25 +367,31 @@ function openFile(file, exampleTask = null) {
       mapColumns();
       mappingForm.hidden = false;
       uploadStatus(`${count(data.rows)} rows loaded. Check the column mapping and run validation.`);
-      if (exampleTask === taskInput.value) runValidation();
+      if (sample) runValidation(false);
     } else if (data.type === 'result') {
-      mount(data.analysis, !exampleTask);
+      loadingExample = false;
+      mount(data.analysis, !sample);
       uploadStatus(`Validation complete. ${count(data.analysis.cohorts[0].n)} records evaluated.`);
-      byId('results-title').focus();
+      if (!sample || sample.focusReport) byId('results-title').focus();
     } else {
       uploadStatus(data.message, true);
+      if (sample && loadingExample) showResultsStatus(data.message);
+      loadingExample = false;
     }
   };
   current.onerror = () => {
     if (worker !== current) return;
     mappingForm.hidden = true;
     taskInput.disabled = false;
-    uploadStatus('The local validator could not start. Reload the page to try again.', true);
+    const message = 'The local validator could not start. Reload the page to try again.';
+    uploadStatus(message, true);
+    if (sample) showResultsStatus(message);
+    loadingExample = false;
   };
   current.postMessage({ type: 'open', file });
 }
 
-function runValidation() {
+function runValidation(lockTask = true) {
   if (!worker || mappingForm.hidden || mappingForm.disabled) return;
   const task = taskInput.value;
   const columnIndex = (field) => field.value === '' ? null : Number(field.value);
@@ -376,14 +404,14 @@ function runValidation() {
   })) : [];
   mapping.features = byId('include-features').checked;
   mappingForm.disabled = true;
-  taskInput.disabled = true;
+  taskInput.disabled = lockTask;
   uploadStatus('Running validation…');
   worker.postMessage({ type: 'validate', mapping });
 }
 
 taskInput.addEventListener('change', () => {
-  sourceRequest += 1;
   updateUploadTask();
+  if (!fileInput.files.length) loadExample(false);
 });
 byId('add-class').addEventListener('click', () => {
   addClassRow();
@@ -391,27 +419,45 @@ byId('add-class').addEventListener('click', () => {
 });
 fileInput.addEventListener('change', () => {
   sourceRequest += 1;
+  if (loadingExample) showResultsStatus('Run validation to see results for your CSV.');
+  loadingExample = false;
   openFile(fileInput.files[0]);
 });
 byId('upload-form').addEventListener('submit', (event) => {
   event.preventDefault();
   runValidation();
 });
-byId('sample-run').addEventListener('click', async () => {
+async function loadExample(focusReport) {
   const task = taskInput.value;
   const request = ++sourceRequest;
+  fileInput.value = '';
+  openFile(null);
+  if (!focusReport && task === 'binary' && example) {
+    loadingExample = false;
+    mount(example);
+    return;
+  }
+  loadingExample = true;
+  byId('cohort-size').textContent = taskProfiles[task].name;
+  showResultsStatus(`Loading the ${taskProfiles[task].name.toLowerCase()} example…`);
   uploadStatus('Loading the example CSV…');
   try {
     const response = await fetch(`./${samples[task]}`);
     if (!response.ok) throw new Error(`Example returned ${response.status}`);
     const content = await response.blob();
     if (request !== sourceRequest) return;
-    fileInput.value = '';
-    openFile(new File([content], samples[task], { type: 'text/csv' }), task);
+    openFile(new File([content], samples[task], { type: 'text/csv' }), { focusReport });
   } catch {
-    if (request === sourceRequest) uploadStatus('The example CSV could not load. Try again or choose your own file.', true);
+    if (request !== sourceRequest) return;
+    loadingExample = false;
+    const message = 'The example CSV could not load. Try again or choose your own file.';
+    uploadStatus(message, true);
+    showResultsStatus(message);
   }
-});
+}
+byId('sample-run').addEventListener('click', () => loadExample(true));
+updateUploadTask();
+if (taskInput.value !== 'binary' && !fileInput.files.length) loadExample(false);
 
 function reportChart(chart, index, interactions) {
   const config = plotConfig(chart);
